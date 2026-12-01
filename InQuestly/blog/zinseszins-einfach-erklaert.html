@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zinseszins einfach erklärt: Formel und Beispiel | InQuestly</title>
+<meta name="description" content="Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html">
+<meta property="og:title" content="Zinseszins einfach erklärt: Formel und Beispiel | InQuestly">
+<meta property="og:description" content="Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/blog/og-zinseszins-einfach-erklaert.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>/* InQuestly Blog im Look der Website (Store-Look v67): Weiß und Violett, runde Überschriften, App-Bilder im Handyrahmen. Keine fremden Dateien. */
+@font-face { font-family: "IQ Nunito"; src: url("../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+/* Kopfzeile wie auf der Startseite */
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+
+/* Artikel */
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+
+/* Häufige Fragen */
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+
+/* Quiz-Kasten nach dem Artikeltext */
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+
+/* Quellen und Autor */
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+
+/* Aufruf zur App */
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+/* Ruhige Variante: helle Fläche, violetter Knopf */
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+
+/* Weiterlesen */
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+
+/* Übersicht */
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+
+/* Börsenlexikon: Buchstabenleiste bleibt unter der Kopfzeile stehen */
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+
+/* Fuß wie auf der Startseite */
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel", "description": "Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "de-DE", "image": "https://fotiadisapps.de/InQuestly/blog/og-zinseszins-einfach-erklaert.jpg", "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html", "keywords": "Zinseszins, Zinseszins einfach erklärt, Zinseszins berechnen, Zinseszins Formel, Zinseszinseffekt, 72er-Regel, Sparplan, früh anfangen", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "name": "Fotiadis Apps", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel", "item": "https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist der Zinseszins einfach erklärt?", "acceptedAnswer": {"@type": "Answer", "text": "Zinsen, die auf bereits erhaltene Zinsen anfallen, weil diese angelegt bleiben. Dadurch wächst Geld mit der Zeit immer schneller."}}, {"@type": "Question", "name": "Wie berechnet man den Zinseszins?", "acceptedAnswer": {"@type": "Answer", "text": "Endkapital = Startkapital × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €."}}, {"@type": "Question", "name": "Was ist die 72er-Regel?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Faustregel für die Verdopplungszeit: 72 geteilt durch den Zinssatz in Prozent. Bei 6 % verdoppelt sich Geld also in etwa 12 Jahren."}}, {"@type": "Question", "name": "Gibt es den Zinseszins auch bei Aktien und ETFs?", "acceptedAnswer": {"@type": "Answer", "text": "Streng genommen gibt es dort keine Zinsen. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden im Depot bleiben. Eine bestimmte Rendite ist dabei nicht garantiert."}}, {"@type": "Question", "name": "Wann lohnt sich der Zinseszins am meisten?", "acceptedAnswer": {"@type": "Answer", "text": "Je früher du anfängst, desto stärker wirkt er. Kleine Beträge über lange Zeit bringen oft mehr als große Beträge über kurze Zeit."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="../">Die App</a><a href="./">Blog</a><a href="../quiz.html">Börsen-Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Gratis laden</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Brotkrumen"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Geldanlage</p>
+  <h1>Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel</h1>
+  <p class="meta">Von Stathis Fotiadis am 1. Dezember 2026. Lesezeit 4 Minuten.</p>
+  <p class="lead">Beim Zinseszins bringen Erträge selbst wieder Erträge. Am Anfang merkt man davon wenig, über Jahrzehnte macht er den größten Unterschied. Mit Formel, Tabellen und Rechenbeispielen.</p>
+  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#ein-einfaches-beispiel">Ein einfaches Beispiel</a></li><li><a href="#zins-und-zinseszins-im-vergleich">Zins und Zinseszins im Vergleich</a></li><li><a href="#die-formel">Die Formel</a></li><li><a href="#die-72er-regel">Die 72er-Regel</a></li><li><a href="#zinseszins-mit-sparplan-frueh-anfangen-zaehlt">Zinseszins mit Sparplan: Früh anfangen zählt</a></li><li><a href="#was-den-zinseszins-bremst">Was den Zinseszins bremst</a></li><li><a href="#zinseszins-in-inquestly-lernen">Zinseszins in InQuestly lernen</a></li></ol></nav>
+  <figure class="appbild"><img src="bild-zinseszins-einfach-erklaert.jpg" alt="Die Lernkarte „Der Zinseszins“ aus der Lektion „Zinseszins &amp; Sparplan“ im Gratis-Kurs „Investieren 101“ von InQuestly." width="540" height="1174" loading="lazy"><figcaption>Die Lernkarte „Der Zinseszins“ aus der Lektion „Zinseszins &amp; Sparplan“ im Gratis-Kurs „Investieren 101“ von InQuestly.</figcaption></figure>
+  <div class="text">
+<p>Den <strong>Zinseszins</strong> gibt es, wenn du Zinsen nicht abhebst, sondern angelegt lässt. Im nächsten Jahr bekommst du dann Zinsen auf dein Startkapital und zusätzlich auf die Zinsen aus dem Vorjahr. Dein Geld wächst dadurch nicht gleichmäßig, sondern jedes Jahr ein bisschen schneller.</p>
+<h2 id="ein-einfaches-beispiel">Ein einfaches Beispiel</h2>
+<p>Du legst 1.000 € zu 5 % Zinsen pro Jahr an und lässt die Zinsen stehen:</p>
+<div class="tabelle"><table><thead><tr><th>Jahr</th><th>Zinsen im Jahr</th><th>Kontostand am Jahresende</th></tr></thead><tbody><tr><td>1</td><td>50,00 €</td><td>1.050,00 €</td></tr><tr><td>2</td><td>52,50 €</td><td>1.102,50 €</td></tr><tr><td>3</td><td>55,13 €</td><td>1.157,63 €</td></tr></tbody></table></div>
+<p>Im zweiten Jahr gibt es 2,50 € mehr Zinsen als im ersten, denn die 50 € aus dem ersten Jahr werden mitverzinst. Das wirkt klein. Über viele Jahre wird aus diesem Effekt aber der größte Teil des Vermögens.</p>
+<h2 id="zins-und-zinseszins-im-vergleich">Zins und Zinseszins im Vergleich</h2>
+<p>Das zweite Beispiel: 10.000 € mit 7 % pro Jahr. Beim einfachen Zins werden die Erträge jedes Jahr ausgezahlt und nicht wieder angelegt. Die Tabelle zeigt dann Kapital plus ausgezahlte Zinsen. Beim Zinseszins bleiben die Erträge angelegt:</p>
+<div class="tabelle"><table><thead><tr><th>Laufzeit</th><th>Einfacher Zins</th><th>Mit Zinseszins</th></tr></thead><tbody><tr><td>10 Jahre</td><td>17.000 €</td><td>19.672 €</td></tr><tr><td>20 Jahre</td><td>24.000 €</td><td>38.697 €</td></tr><tr><td>30 Jahre</td><td>31.000 €</td><td>76.123 €</td></tr></tbody></table></div>
+<p>Nach 30 Jahren liegt der Unterschied bei über 45.000 €, also bei mehr als dem Vierfachen des Startkapitals. Der Zinseszins braucht vor allem eines: Zeit.</p>
+<h2 id="die-formel">Die Formel</h2>
+<p><strong>Endkapital = Startkapital × (1 + Zinssatz)^Jahre</strong></p>
+<p>Den Zinssatz setzt du als Dezimalzahl ein, 7 % also als 0,07. Für das Beispiel oben gilt 10.000 € × 1,07^10 = 19.671,51 €. „Hoch 10“ heißt: zehnmal mit 1,07 malnehmen. Jede Tabellenkalkulation rechnet das mit der Formel =10000*1,07^10.</p>
+<p>Wie oft die Zinsen gutgeschrieben werden, spielt eine kleinere Rolle. Werden die 7 % monatlich anteilig verzinst, werden aus 10.000 € in zehn Jahren 20.097 € statt 19.672 €.</p>
+<h2 id="die-72er-regel">Die 72er-Regel</h2>
+<p>Wie lange dauert es, bis sich Geld verdoppelt? Eine Faustregel: <strong>72 geteilt durch den Zinssatz in Prozent</strong>.</p>
+<div class="tabelle"><table><thead><tr><th>Zinssatz</th><th>Nach der 72er-Regel</th><th>Genau gerechnet</th></tr></thead><tbody><tr><td>3 %</td><td>24 Jahre</td><td>23,4 Jahre</td></tr><tr><td>6 %</td><td>12 Jahre</td><td>11,9 Jahre</td></tr><tr><td>8 %</td><td>9 Jahre</td><td>9,0 Jahre</td></tr></tbody></table></div>
+<p>Die Regel funktioniert auch in die andere Richtung: Bei 2 % Inflation halbiert sich die Kaufkraft von Bargeld nach der Faustregel in etwa 36 Jahren.</p>
+<h2 id="zinseszins-mit-sparplan-frueh-anfangen-zaehlt">Zinseszins mit Sparplan: Früh anfangen zählt</h2>
+<p>Mit einem Sparplan zahlst du jeden Monat einen festen Betrag ein. Der Zinseszins wirkt dann auf jede einzelne Rate. Ein vereinfachtes Beispiel mit 100 € im Monat und angenommenen 7 % pro Jahr, vor Kosten und Steuern:</p>
+<ul><li><strong>Anna</strong> spart von 25 bis 35 jeden Monat 100 €, also zehn Jahre lang. Danach zahlt sie nichts mehr ein, lässt das Geld aber bis 65 liegen.</li><li><strong>Ben</strong> fängt mit 35 an und spart dann 30 Jahre lang jeden Monat 100 €, bis 65.</li></ul>
+<div class="tabelle"><table><thead><tr><th></th><th>Eingezahlt</th><th>Depotwert mit 65 (gerundet)</th></tr></thead><tbody><tr><td>Anna</td><td>12.000 €</td><td>140.500 €</td></tr><tr><td>Ben</td><td>36.000 €</td><td>122.000 €</td></tr></tbody></table></div>
+<p>Anna zahlt ein Drittel von Bens Summe ein und hat am Ende trotzdem mehr. Den Unterschied machen allein die zehn Jahre Vorsprung. Wer von 25 bis 65 durchgehend 100 € im Monat spart, kommt rechnerisch auf rund 262.000 €. Wie du den Einstieg planst, zeigt der Artikel <a href="investieren-lernen.html">Investieren lernen</a>.</p>
+<aside class="hinweis"><p>Die 7 % sind eine Annahme für breite Aktienindizes über lange Zeiträume, keine Garantie. Einzelne Jahre können deutlich im Minus liegen. Bei Aktien und ETFs gibt es streng genommen keine Zinsen: Der gleiche Effekt entsteht, wenn Kursgewinne und Dividenden im Depot bleiben.</p></aside>
+<h2 id="was-den-zinseszins-bremst">Was den Zinseszins bremst</h2>
+<ul><li><strong>Kosten:</strong> Sie wirken genauso stark, nur gegen dich. 100 € im Monat ergeben über 30 Jahre bei 7 % rund 122.000 €. Kostet die Anlage 0,2 % pro Jahr, bleiben rund 117.300 €. Bei 1,5 % pro Jahr sind es nur noch rund 91.400 €.</li><li><strong>Steuern:</strong> Kapitalerträge über dem Sparerpauschbetrag von 1.000 € pro Jahr (2.000 € bei Zusammenveranlagung) werden mit 25 % Abgeltungsteuer besteuert. Dazu kommen der Solidaritätszuschlag und gegebenenfalls Kirchensteuer. Bei einem thesaurierenden ETF bleiben die Erträge im Fonds und wachsen weiter mit. Mehr dazu im Artikel <a href="etf-einfach-erklaert.html">Was ist ein ETF?</a></li><li><strong>Inflation:</strong> Am Ende zählt, was du dir von deinem Geld kaufen kannst. 7 % Rendite bei 2 % Inflation sind real etwa 5 %.</li><li><strong>Entnahmen:</strong> Jeder Euro, den du zwischendurch abhebst, fehlt danach mitsamt allen künftigen Erträgen.</li></ul>
+<h2 id="zinseszins-in-inquestly-lernen">Zinseszins in InQuestly lernen</h2>
+<p>Die Lektion „Zinseszins &amp; Sparplan“ gehört zum kostenlosen Kurs „Investieren 101“. In rund fünf Minuten siehst du mit Lernkarten und Quiz, wie Sparrate, Zeit und Rendite zusammenwirken. Was du vor dem ersten Sparplan klären solltest, etwa den Notgroschen, erklärt der Artikel <a href="geld-anlegen-lernen.html">Geld anlegen lernen</a>.</p>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Was ist der Zinseszins einfach erklärt?</summary><p>Zinsen, die auf bereits erhaltene Zinsen anfallen, weil diese angelegt bleiben. Dadurch wächst Geld mit der Zeit immer schneller.</p></details>
+<details><summary>Wie berechnet man den Zinseszins?</summary><p>Endkapital = Startkapital × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €.</p></details>
+<details><summary>Was ist die 72er-Regel?</summary><p>Eine Faustregel für die Verdopplungszeit: 72 geteilt durch den Zinssatz in Prozent. Bei 6 % verdoppelt sich Geld also in etwa 12 Jahren.</p></details>
+<details><summary>Gibt es den Zinseszins auch bei Aktien und ETFs?</summary><p>Streng genommen gibt es dort keine Zinsen. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden im Depot bleiben. Eine bestimmte Rendite ist dabei nicht garantiert.</p></details>
+<details><summary>Wann lohnt sich der Zinseszins am meisten?</summary><p>Je früher du anfängst, desto stärker wirkt er. Kleine Beträge über lange Zeit bringen oft mehr als große Beträge über kurze Zeit.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Börsen-Quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Teste dich:</b> Börsen-Quiz im Browser, 2 Minuten</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  
+  <aside class="autor">
+  <img src="../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> entwickelt InQuestly, eine App zum Börse lernen ohne echtes Geld. Der Blog erklärt die Grundlagen dazu verständlich und mit Beispielen. <a href="ueber-uns.html">Wie die Artikel entstehen</a></p>
+</aside>
+  <p class="hinweis-klein">Dieser Artikel dient der Bildung und ist keine Anlageberatung. Beispiele sind vereinfacht und ohne Steuern dargestellt.</p>
+  <aside class="cta">
+  <img src="../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Üben statt nur lesen</h2>
+  <p>In <strong>InQuestly</strong> lernst du solche Dinge in 5 Minuten am Tag: kurze Lektionen mit Quiz, Chart-Training und Prognosen gegen Freunde, ohne echtes Geld.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Im App Store laden</a> <span class="klein">Gratis für iPhone, mit In-App-Käufen</span></div>
+</aside>
+  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="investieren-lernen.html">Investieren lernen: Der Fahrplan für Einsteiger</a></li><li><a href="dividende-einfach-erklaert.html">Dividende einfach erklärt: Rendite, Ex-Tag und Steuern</a></li><li><a href="geld-anlegen-lernen.html">Geld anlegen lernen: So startest du ohne Vorwissen</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../haftungsausschluss.html">Haftungsausschluss</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="lexikon.html">Börsenlexikon</a><a href="ueber-uns.html">Über uns</a><a href="feed.xml">RSS</a><a href="../quiz.html">Börsen-Quiz</a><a href="../presse.html">Presse</a><a href="../schule.html">Für Lehrkräfte</a>
+</div></footer>
+</body>
+</html>
