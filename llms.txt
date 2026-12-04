@@ -1,0 +1,49 @@
+# Fotiadis Apps
+
+> Kleine iPhone-Apps aus Deutschland. Das Hauptprodukt ist InQuestly: eine App, mit der man Börse, Aktien, ETFs und Charts spielerisch lernt, ohne echtes Geld und ohne Anlageberatung.
+
+## InQuestly: Börse lernen (iPhone)
+
+- Was es ist: eine Lern-App für Börsen-Einsteiger. Sie bietet kurze Lektionen (etwa 5 Minuten am Tag), Chart-Spiele, Tagesprognosen und Prognose-Duelle gegen Freunde.
+- Umfang:
+  - 16 Kurse mit 122 Lektionen, von „Was ist eine Aktie?“ über ETFs, Sparplan, Kennzahlen und Charttechnik bis zu Optionen und Strategien.
+  - 17 Spiele und Trainer.
+- Kostenlos:
+  - 4 Kurse mit 32 Lektionen, darunter „Investieren 101“ mit Sparplan und ETFs.
+  - 5 Trainer, Prognosen und Duelle.
+  - Die kostenlose Version zeigt Werbung.
+- InQuestly Pro: alle Kurse und Trainer, ohne Werbung. 9,99 € im Monat, 49,99 € im Jahr (einen Monat gratis testen) oder 129,99 € einmalig.
+- Ohne Risiko:
+  - Kein echtes Geld, kein Depot, kein Broker, keine Anlageberatung.
+  - Die Übungscharts sind nachgebildet. Prognosen werden mit echten Schlusskursen gewertet.
+- Daten:
+  - Ein Konto ist nicht nötig. Der Fortschritt liegt auf dem iPhone und in der eigenen iCloud.
+  - Eine Nutzungsanalyse läuft nur mit Zustimmung.
+- Plattform und Sprache: nur für iPhone (iOS), eine Android-Version gibt es nicht. Deutsch und Englisch, Altersfreigabe 4+.
+- [Im App Store laden](https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=llms&mt=8)
+- [Website](https://fotiadisapps.de/InQuestly/)
+- [Für Lehrkräfte](https://fotiadisapps.de/InQuestly/schule.html)
+- [Presse](https://fotiadisapps.de/InQuestly/presse.html)
+- [Support](https://fotiadisapps.de/InQuestly/support.html)
+- [Datenschutz](https://fotiadisapps.de/InQuestly/datenschutz.html)
+
+## Ratgeber (Blog)
+
+- [Börse lernen App: So findest du die richtige Lern-App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html)
+- [Aktien-App für Anfänger: Welche Börsen-App wofür?](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html)
+- [Börsenspiel-App und Aktien-Simulator: kostenlos üben](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html)
+- [Börse lernen: Der Einstieg in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html)
+- [Investieren lernen: Der Fahrplan für Einsteiger](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html)
+- [Geld anlegen lernen: So startest du ohne Vorwissen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html)
+- [Trading lernen für Anfänger: kostenlos und ohne Risiko üben](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html)
+- [Was ist ein ETF? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html)
+- [Kerzenmuster für Anfänger: Die 8 wichtigsten Candlesticks](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html)
+- [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html)
+- [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/)
+
+## DeepVault (iPhone)
+
+- Zeigt, was Meetings kosten und wie viel Zeit für konzentrierte Arbeit bleibt. Die Auswertung läuft nur auf dem iPhone.
+- [Mehr erfahren](https://fotiadisapps.de/DeepVault/)
+
+Stand: Dezember 2026
