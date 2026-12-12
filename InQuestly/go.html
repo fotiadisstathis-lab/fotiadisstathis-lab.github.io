@@ -9,6 +9,7 @@
 <meta name="apple-itunes-app" content="app-id=6834527194">
 <link rel="icon" href="favicon.svg">
 <link rel="apple-touch-icon" href="icon-180.png">
+<script src="inapp.js" defer></script>
 <meta property="og:site_name" content="InQuestly">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Du wurdest herausgefordert!">
@@ -131,6 +132,9 @@ h1 { font: 900 clamp(1.9rem, 8vw, 2.3rem)/1.05 var(--rund); letter-spacing: -0.0
     };
   var $ = function (id) { return document.getElementById(id); };
   var setze = function (id, t) { $(id).textContent = t; };
+  /* Kampagne: ?ct=… (nur a–z, 0–9, Bindestrich, höchstens 40 Zeichen) ersetzt ct=einladung im Store-Link; sonst bleibt alles wie bisher */
+  var ct = q.get('ct');
+  if (ct && /^[a-z0-9-]{1,40}$/.test(ct)) { var st = $('store'); st.href = st.href.replace(/([?&]ct=)einladung(?=&|$)/, '$1' + ct); }
   document.documentElement.lang = en ? 'en' : 'de';
   setze('h', T.h); setze('s', T.s); setze('storeT', T.store); setze('storeK', T.storeK); setze('open', T.open); setze('f', T.f); setze('mehr', T.mehr); setze('ds', T.ds); setze('imp', T.imp);
   ['s1', 's2', 's3'].forEach(function (id) { var li = $(id), sp = document.createElement('span'), b = document.createElement('b'); b.textContent = T[id][0]; sp.appendChild(b); sp.appendChild(document.createTextNode(T[id][1])); li.textContent = ''; li.appendChild(sp); });

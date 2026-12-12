@@ -2,6 +2,8 @@
    TikTok & Co. blockieren auf dem iPhone den Sprung in den App Store. Zuverlässig ist nur ihr Menü „•••“ → „Im Browser öffnen“.
    Deshalb zeigt die Seite nur das: einen Pfeil nach oben rechts und zwei kurze Schritte. Die Adresse bekommt ?laden=1,
    und Safari öffnet dann von selbst den App Store. Keine Cookies, nichts wird gespeichert, keine Anfragen an Dritte.
+   laden=N merkt sich, welcher Store-Link angetippt wurde (1 = erster), damit dessen Kampagne (ct=…) erhalten bleibt.
+   Eingebunden auf index.html, quiz.html, go.html, presse.html, schule.html und allen Blog-Seiten (../inapp.js).
    Sichtprüfung im normalen Browser: ?inapp=tiktok */
 (() => {
   'use strict';
@@ -19,6 +21,8 @@
     const a = el && el.closest ? el.closest('a[href]') : null;
     return a && /^https:\/\/apps\.apple\.com\//.test(a.href) ? a : null;
   };
+  const storeLinks = () => [...document.links].filter(l => storeLink(l));
+  const nr = /^[1-9][0-9]?$/.test(qs.get('laden') || '') ? Number(qs.get('laden')) : 0;
 
   const CSS = `
 .iab { position: fixed; inset: 0; z-index: 100; }
@@ -69,11 +73,11 @@
   };
 
   // Zurück in Safari (nach „Im Browser öffnen“): App Store öffnen, für alle Fälle mit Knopf
-  if (!inApp && qs.get('laden') === '1') {
+  if (!inApp && nr) {
     qs.delete('laden');
     const rest = qs.toString();
     history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
-    const a = [...document.links].find(l => storeLink(l));
+    const alle = storeLinks(), a = alle[nr - 1] || alle[0];
     if (!a) return;
     bauen(`<div class="iab-grund" data-zu></div><div class="iab-blatt" role="dialog" aria-modal="true" aria-labelledby="iab-titel" tabindex="-1">
 <button class="iab-zu" type="button" data-zu aria-label="${T.zu}"></button><h2 id="iab-titel">${T.fast}</h2><a class="iab-knopf" data-weiter href="#">${T.knopf}</a></div>`);
@@ -85,7 +89,7 @@
   }
   if (!inApp) return;
 
-  const auf = () => {
+  const auf = link => {
     if (!feld) {
       bauen(`<div class="iab-grund"></div><div class="iab-tipp" role="dialog" aria-modal="true" aria-label="${T.hilfe}" tabindex="-1">
 <svg class="iab-pfeil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>
@@ -94,7 +98,8 @@
     }
     // Die Adresse merkt sich den Wunsch: Öffnet man sie über „•••“ in Safari, geht es dort direkt in den App Store
     const ziel = new URL(location.href);
-    ziel.searchParams.delete('inapp'); ziel.searchParams.set('laden', '1');
+    const i = storeLinks().indexOf(link);
+    ziel.searchParams.delete('inapp'); ziel.searchParams.set('laden', String(i >= 0 && i < 99 ? i + 1 : 1));
     if (!probe) history.replaceState(null, '', ziel.pathname + ziel.search + ziel.hash);
     document.documentElement.classList.add('iab-zeigt');   // eigene Kopfzeile ausblenden, damit der Pfeil frei auf „•••“ zeigt
     zeigen('.iab-tipp');
@@ -102,6 +107,6 @@
   document.addEventListener('click', e => {
     const a = storeLink(e.target);
     if (!a || (feld && feld.contains(a))) return;
-    e.preventDefault(); auf();
+    e.preventDefault(); auf(a);
   }, true);
 })();
