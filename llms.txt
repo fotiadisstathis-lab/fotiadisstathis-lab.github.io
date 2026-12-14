@@ -30,23 +30,65 @@
 - [Datenschutz](https://fotiadisapps.de/InQuestly/datenschutz.html)
 - Kanäle: [TikTok @inquestlyapp](https://www.tiktok.com/@inquestlyapp), [YouTube @InQuestlyApp](https://www.youtube.com/@InQuestlyApp), [Instagram @inquestlyapp](https://www.instagram.com/inquestlyapp/)
 
-## Ratgeber (Blog)
+## Ratgeber: Einstieg
 
-- [Börse lernen App: So findest du die richtige Lern-App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html)
-- [Aktien-App für Anfänger: Welche Börsen-App wofür?](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html)
-- [Börsenspiel-App und Aktien-Simulator: kostenlos üben](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html)
-- [Börse lernen: Der Einstieg in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html)
-- [Investieren lernen: Der Fahrplan für Einsteiger](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html)
-- [Geld anlegen lernen: So startest du ohne Vorwissen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html)
-- [Trading lernen für Anfänger: kostenlos und ohne Risiko üben](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html)
-- [Was ist ein ETF? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html)
-- [Kerzenmuster für Anfänger: Die 8 wichtigsten Candlesticks](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html)
-- [Chartmuster erkennen: Die 7 wichtigsten Formationen](https://fotiadisapps.de/InQuestly/blog/chartmuster.html)
-- [Kerzenchart lesen: So verstehst du jede Kerze](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html)
-- [CRV berechnen: Chance-Risiko-Verhältnis einfach erklärt](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html)
-- [Positionsgröße berechnen: Die 1-Prozent-Regel](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html)
-- [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html)
-- [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/)
+- [Börse lernen: Der Einstieg in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html): Börse und Aktien lernen ohne Vorwissen: die 7 wichtigsten Schritte von Aktie und ETF über Risiko und Kosten bis zum Chart, einfach erklärt.
+- [Börsenspiel-App und Aktien-Simulator: kostenlos üben](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html): Börsenspiel-App, Aktien-Simulator oder Lernspiel? So übst du Aktien kostenlos, ohne echtes Geld und ohne Anmeldung. Daran erkennst du ein gutes Börsenspiel.
+- [Aktien-App für Anfänger: Welche Börsen-App wofür?](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html): Aktien-App, Börsen-App oder Lern-App? Was Broker-, Kurs- und Lern-Apps können, worauf Anfänger achten sollten und in welcher Reihenfolge du startest.
+- [Börse lernen App: So findest du die richtige Lern-App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html): Börse und Aktien per App lernen: Worauf es bei einer guten Lern-App ankommt, welche Arten von Börsen-Apps es gibt und wie du ohne echtes Geld übst.
+- [Bulle und Bär: Was die Begriffe an der Börse bedeuten](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html): Bulle und Bär einfach erklärt: Was bullish und bearish bedeutet, ab wann man von Bullen- und Bärenmarkt spricht und woher die Symbole der Börse kommen.
+- [Finanzbildung: Warum sie fehlt und wie du sie nachholst](https://fotiadisapps.de/InQuestly/blog/finanzbildung.html): Finanzbildung einfach erklärt: Was Finanzkompetenz bedeutet, wie es um Schule und Jugendliche steht und wie du dein Finanzwissen kostenlos nachholst.
+- [Was ist eine Aktie? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html): Was ist eine Aktie? Einfach erklärt: Anteil am Unternehmen, Kursentstehung, Kursgewinn und Dividende, Risiken und Unterschied zum ETF, mit Rechenbeispielen.
+- [Wie funktioniert die Börse? Einfach erklärt mit Beispiel](https://fotiadisapps.de/InQuestly/blog/wie-funktioniert-die-boerse.html): Wie funktioniert die Börse? Einfach erklärt: Orderbuch, Geld- und Briefkurs, Spread, Xetra-Handelszeiten, Handelsplätze und der Weg einer Order.
+
+## Ratgeber: Geldanlage
+
+- [Investieren lernen: Der Fahrplan für Einsteiger](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html): Investieren lernen ohne Vorwissen: Notgroschen, Ziele, Risiko, ETF und Sparplan, Zinseszins, Kosten und Steuern, Schritt für Schritt mit Rechenbeispiel.
+- [Was ist der DAX? Einfach erklärt für Einsteiger](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html): Was ist der DAX? Die 40 größten deutschen Börsenunternehmen in einem Index: Berechnung, Gewichtung, Performanceindex und DAX-ETF einfach erklärt.
+- [Was ist ein ETF? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html): Was ist ein ETF und wie funktioniert er? Index, Kosten (TER), thesaurierend oder ausschüttend, Sparplan und Risiken: ETFs einfach erklärt, mit Rechenbeispiel.
+- [Geld anlegen lernen: So startest du ohne Vorwissen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html): Geld anlegen lernen ohne Vorwissen: Kassensturz, Notgroschen, Sparrate, ETF-Sparplan, Risiko, Kosten und typische Anfängerfehler einfach erklärt.
+- [Dividende einfach erklärt: Rendite, Ex-Tag und Steuern](https://fotiadisapps.de/InQuestly/blog/dividende-einfach-erklaert.html): Was ist eine Dividende? Dividendenrendite berechnen, Ex-Tag und Zahltag, Steuern mit Sparerpauschbetrag und die typische Dividendenfalle, einfach erklärt.
+- [Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html): Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.
+
+## Ratgeber: Charttechnik
+
+- [Chartmuster erkennen: Die 7 wichtigsten Formationen einfach erklärt](https://fotiadisapps.de/InQuestly/blog/chartmuster.html): Chartmuster erkennen: Schulter-Kopf-Schulter, Doppelboden, Flagge, Wimpel, Dreieck und Rechteck mit Kursziel, plus Übersicht über 60 Formationen.
+- [Kurslücken (Gaps): Die vier Gap-Typen einfach erklärt](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html): Was ist eine Kurslücke, welche vier Gap-Typen gibt es und wird jede Lücke geschlossen? Common, Breakaway, Runaway und Exhaustion Gap erklärt.
+- [Kerzenmuster für Anfänger: Die 8 wichtigsten Candlesticks](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html): Hammer, Doji, Engulfing, Morgenstern & Co.: die 8 wichtigsten Kerzenmuster einfach erklärt, mit Bildern, Bedeutung und Übersicht aller 34 Muster.
+- [Doji-Kerze: Bedeutung und die 4 wichtigsten Arten](https://fotiadisapps.de/InQuestly/blog/doji-kerze.html): Was bedeutet eine Doji-Kerze? Standard-Doji, Long-Legged, Libelle und Grabstein einfach erklärt, mit Beispiel, Bestätigung und typischen Fehlern.
+- [Hammer-Kerze: Bedeutung, Farbe und Trading](https://fotiadisapps.de/InQuestly/blog/hammer-kerze.html): Was bedeutet eine Hammer-Kerze? So erkennst du den Hammer, warum die Farbe zweitrangig ist, wie die Bestätigung aussieht und wann er Hanging Man heißt.
+- [Kerzenchart lesen: So verstehst du jede Kerze](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html): Kerzenchart lesen lernen: Was Körper, Docht und Farbe bedeuten, wie du Eröffnung, Hoch, Tief und Schluss abliest und welche Zeiteinheit passt.
+- [Schulter-Kopf-Schulter-Formation: erkennen und Kursziel berechnen](https://fotiadisapps.de/InQuestly/blog/schulter-kopf-schulter.html): Die Schulter-Kopf-Schulter-Formation einfach erklärt: Nackenlinie, Bestätigung, Kursziel mit Rechenbeispiel, umgekehrte SKS und typische Fehler.
+- [Unterstützung und Widerstand einfach erklärt (mit Beispielen)](https://fotiadisapps.de/InQuestly/blog/unterstuetzung-widerstand.html): Was sind Unterstützung und Widerstand im Chart? So zeichnest du die Zonen richtig ein, erkennst echte Ausbrüche und vermeidest typische Fehler.
+- [Doppeltop und Doppelboden: Formationen erkennen und Kursziel berechnen](https://fotiadisapps.de/InQuestly/blog/doppeltop-doppelboden.html): Doppeltop und Doppelboden einfach erklärt: So erkennst du die M- und die W-Formation, wann sie bestätigt sind und wie du das Kursziel berechnest.
+- [Engulfing-Kerze: Bedeutung, Erkennen und typische Fehler](https://fotiadisapps.de/InQuestly/blog/engulfing-kerze.html): Engulfing-Kerze einfach erklärt: So erkennst du Bullish und Bearish Engulfing, was das Muster aussagt und warum es ohne Bestätigung oft täuscht.
+- [Elliott-Wellen einfach erklärt: Regeln, Korrekturen und Fibonacci](https://fotiadisapps.de/InQuestly/blog/elliott-wellen.html): Elliott-Wellen einfach erklärt: 5 Impuls- und 3 Korrekturwellen, die drei Regeln, Zickzack, Flat und Dreieck, Fibonacci-Verhältnisse und Kritik, mit Beispiel.
+- [Fibonacci-Retracement einfach erklärt: Level einzeichnen und berechnen](https://fotiadisapps.de/InQuestly/blog/fibonacci-retracement.html): Fibonacci-Retracement einfach erklärt: woher die Level von 23,6 bis 78,6 % kommen, wie du sie richtig einzeichnest und berechnest, mit Beispielen.
+- [Shooting Star Kerze: So erkennst und deutest du die Sternschnuppe](https://fotiadisapps.de/InQuestly/blog/shooting-star-kerze.html): Shooting Star Kerze (Sternschnuppe): Merkmale, Bedeutung nach einem Anstieg, Bestätigung, Unterschied zu umgekehrtem Hammer und Grabstein-Doji, mit Beispiel.
+- [Smart Money Concepts einfach erklärt: Order Block, Fair Value Gap und Liquidität](https://fotiadisapps.de/InQuestly/blog/smart-money-concepts.html): Smart Money Concepts (SMC) einfach erklärt: Liquidity Grab, Order Block, Fair Value Gap und Market Structure Shift, mit Beispielen und kritischem Blick.
+- [Wyckoff-Methode einfach erklärt: Akkumulation, Spring und Distribution](https://fotiadisapps.de/InQuestly/blog/wyckoff-methode.html): Die Wyckoff-Methode einfach erklärt: drei Gesetze, vier Marktphasen, Akkumulation mit Spring, Distribution mit UTAD, Phasen A bis E, Volumen und Kritik.
+
+## Ratgeber: Indikatoren & Kennzahlen
+
+- [KGV einfach erklärt: Wann ist eine Aktie günstig?](https://fotiadisapps.de/InQuestly/blog/kgv-einfach-erklaert.html): Was ist das KGV (Kurs-Gewinn-Verhältnis), wie berechnest du es und was sagt es über eine Aktie? Mit Formel, Rechenbeispiel und typischen Fehlern.
+- [RSI einfach erklärt: Überkauft, überverkauft und Divergenz](https://fotiadisapps.de/InQuestly/blog/rsi-einfach-erklaert.html): Was zeigt der RSI-Indikator? Formel, Einstellung (14 Tage), die Grenzen 70 und 30, Divergenzen und typische Fehler, einfach erklärt mit Rechenbeispiel.
+- [Gleitender Durchschnitt: SMA, EMA und die 200-Tage-Linie einfach erklärt](https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html): Gleitender Durchschnitt einfach erklärt: So berechnest du SMA und EMA, was die 200-Tage-Linie zeigt und was Golden Cross und Death Cross bedeuten.
+- [Bollinger-Bänder einfach erklärt: Squeeze, %B und Strategie](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html): Was zeigen Bollinger-Bänder? Aufbau aus SMA 20 und zwei Standardabweichungen, Squeeze, Walking the Band, %B und Bandbreite, erklärt mit Rechenbeispiel.
+- [MACD einfach erklärt: Signallinie, Histogramm und Nulllinie](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html): Was zeigt der MACD? Aufbau aus EMA 12, EMA 26 und Signallinie, Kreuzungen, Histogramm, Nulllinie, Divergenz und Grenzen, erklärt mit Rechenbeispiel.
+
+## Ratgeber: Trading & Risiko
+
+- [CRV berechnen: Chance-Risiko-Verhältnis einfach erklärt](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html): Was ist das Chance-Risiko-Verhältnis (CRV), wie berechnest du es und warum verlangen viele Trader mindestens 2:1? Mit Formel, Beispiel und typischen Fehlern.
+- [Positionsgröße berechnen: Die 1-Prozent-Regel erklärt](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html): Wie viele Aktien solltest du kaufen? So berechnest du die Positionsgröße mit der 1-Prozent-Regel, mit Formel, Rechenbeispiel und Verlustserien-Tabelle.
+- [Trading lernen für Anfänger: kostenlos und ohne Risiko üben](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html): Trading lernen als Anfänger: So übst du zuerst ohne echtes Geld. Grundlagen, Charts, Risiko, Trading-Plan und kostenlos üben ohne echtes Geld.
+- [Kann man Aktienkurse vorhersagen? Was Prognosen leisten](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html): Kann man Aktienkurse oder den DAX vorhersagen? Warum Prognosen so schwer sind, was Charttechnik leistet und wie du Prognosen ohne Geld übst.
+- [Trading üben ohne echtes Geld: 10 Übungen mit Lösungen](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html): Trading üben ohne echtes Geld: 10 Übungen mit Lösungen zu Kerzen, Orderarten, Stop-Loss und Positionsgröße, dazu Demokonto und Paper-Trading im Vergleich.
+
+## Ratgeber: Nachschlagen
+
+- [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html): 177 Börsenbegriffe von Aktie bis Zinseszins, kurz erklärt.
+- [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/): Übersicht über alle 39 Ratgeber-Artikel.
+- [Vollständige Textfassung](https://fotiadisapps.de/llms-full.txt): alle Artikel und das Börsenlexikon als reiner Text.
 
 ## DeepVault (iPhone)
 
