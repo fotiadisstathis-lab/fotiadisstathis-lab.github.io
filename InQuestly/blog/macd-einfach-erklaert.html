@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MACD einfach erklärt: Signallinie und Histogramm | InQuestly</title>
+<meta name="description" content="Was zeigt der MACD? Aufbau aus EMA 12, EMA 26 und Signallinie, Kreuzungen, Histogramm, Nulllinie, Divergenz und Grenzen, erklärt mit Rechenbeispiel.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html">
+<meta property="og:title" content="MACD einfach erklärt: Signallinie und Histogramm | InQuestly">
+<meta property="og:description" content="Was zeigt der MACD? Aufbau aus EMA 12, EMA 26 und Signallinie, Kreuzungen, Histogramm, Nulllinie, Divergenz und Grenzen, erklärt mit Rechenbeispiel.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/blog/og-macd-einfach-erklaert.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../inapp.js" defer></script>
+<style>/* InQuestly Blog im Look der Website (Store-Look v67): Weiß und Violett, runde Überschriften, App-Bilder im Handyrahmen. Keine fremden Dateien. */
+@font-face { font-family: "IQ Nunito"; src: url("../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+/* Kopfzeile wie auf der Startseite */
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+
+/* Artikel */
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+
+/* Häufige Fragen */
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+
+/* Quiz-Kasten nach dem Artikeltext */
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+
+/* Quellen und Autor */
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+
+/* Aufruf zur App */
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+/* Ruhige Variante: helle Fläche, violetter Knopf */
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+
+/* Weiterlesen */
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+
+/* Übersicht */
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+
+/* Börsenlexikon: Buchstabenleiste bleibt unter der Kopfzeile stehen */
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+
+/* Fuß wie auf der Startseite */
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "MACD einfach erklärt: Signallinie, Histogramm und Nulllinie", "description": "Was zeigt der MACD? Aufbau aus EMA 12, EMA 26 und Signallinie, Kreuzungen, Histogramm, Nulllinie, Divergenz und Grenzen, erklärt mit Rechenbeispiel.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "de-DE", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/blog/og-macd-einfach-erklaert.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html", "keywords": "MACD, MACD einfach erklärt, MACD Indikator, MACD Signallinie, MACD Histogramm, MACD Einstellung, MACD Divergenz, Indikatoren Trading", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "MACD einfach erklärt: Signallinie, Histogramm und Nulllinie", "item": "https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist der MACD einfach erklärt?", "acceptedAnswer": {"@type": "Answer", "text": "Der MACD ist die Differenz zweier exponentieller gleitender Durchschnitte, meist EMA 12 und EMA 26. Dazu kommen eine Signallinie und ein Histogramm, die zeigen, ob der Schwung zu- oder abnimmt."}}, {"@type": "Question", "name": "Wofür steht MACD?", "acceptedAnswer": {"@type": "Answer", "text": "Für Moving Average Convergence Divergence, also das Zusammen- und Auseinanderlaufen gleitender Durchschnitte."}}, {"@type": "Question", "name": "Was bedeutet es, wenn der MACD die Signallinie kreuzt?", "acceptedAnswer": {"@type": "Answer", "text": "Kreuzt die MACD-Linie die Signallinie von unten nach oben, gilt das als bullisches Signal, von oben nach unten als bärisches. Sicher ist keines von beiden, in Seitwärtsphasen gibt es viele Fehlsignale."}}, {"@type": "Question", "name": "Welche MACD-Einstellung ist die beste?", "acceptedAnswer": {"@type": "Answer", "text": "Am verbreitetsten ist der Standard 12, 26, 9. Eine Einstellung, die immer am besten funktioniert, gibt es nicht."}}, {"@type": "Question", "name": "Was zeigt das MACD-Histogramm?", "acceptedAnswer": {"@type": "Answer", "text": "Den Abstand zwischen MACD-Linie und Signallinie. Wachsende Balken zeigen zunehmenden Schwung, schrumpfende Balken nachlassenden Schwung."}}, {"@type": "Question", "name": "Was bedeutet ein MACD über null?", "acceptedAnswer": {"@type": "Answer", "text": "Der EMA 12 liegt über dem EMA 26, der kurzfristige Schwung zeigt nach oben. Unter null ist es umgekehrt."}}, {"@type": "Question", "name": "Ist der MACD besser als der RSI?", "acceptedAnswer": {"@type": "Answer", "text": "Keiner ist besser. Der MACD zeigt eher Trend und Schwung, der RSI eher Übertreibungen. Viele Trader nutzen beide zusammen mit dem Chartbild."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="../">Die App</a><a href="./">Blog</a><a href="../quiz.html">Börsen-Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Gratis laden</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Brotkrumen"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Indikatoren &amp; Kennzahlen</p>
+  <h1>MACD einfach erklärt: Signallinie, Histogramm und Nulllinie</h1>
+  <p class="meta">Von Stathis Fotiadis am 14. Dezember 2026. Lesezeit 5 Minuten.</p>
+  <p class="lead">Der MACD gehört neben dem RSI zu den bekanntesten Indikatoren. Er zeigt, ob der kurzfristige Schwung eines Kurses zu- oder abnimmt. Hier lernst du, wie er aufgebaut ist, welche Signale Trader nutzen und wo seine Grenzen liegen.</p>
+  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#so-ist-der-macd-aufgebaut">So ist der MACD aufgebaut</a></li><li><a href="#ein-rechenbeispiel">Ein Rechenbeispiel</a></li><li><a href="#die-vier-wichtigsten-macd-signale">Die vier wichtigsten MACD-Signale</a></li><li><a href="#die-grenzen-des-macd">Die Grenzen des MACD</a></li><li><a href="#macd-oder-rsi">MACD oder RSI?</a></li><li><a href="#typische-fehler-mit-dem-macd">Typische Fehler mit dem MACD</a></li><li><a href="#den-macd-ueben-in-inquestly">Den MACD üben in InQuestly</a></li></ol></nav>
+  
+  <div class="text">
+<p>Der <strong>MACD</strong> (Moving Average Convergence Divergence) misst den Abstand zwischen zwei gleitenden Durchschnitten. Laufen sie auseinander, nimmt der Schwung zu, nähern sie sich an, lässt er nach. Entwickelt wurde der Indikator Ende der 1970er-Jahre von Gerald Appel.</p>
+<aside class="hinweis"><p>Wichtig vorweg: Der MACD wird aus vergangenen Kursen berechnet und läuft dem Kurs deshalb immer hinterher. Er zeigt den Schwung einer Bewegung, keine Zukunft.</p></aside>
+<h2 id="so-ist-der-macd-aufgebaut">So ist der MACD aufgebaut</h2>
+<p>Der Indikator besteht aus drei Teilen:</p>
+<ul><li><strong>MACD-Linie:</strong> die Differenz aus dem exponentiellen gleitenden Durchschnitt über 12 Perioden (EMA 12) und dem über 26 Perioden (EMA 26).</li><li><strong>Signallinie:</strong> ein EMA über 9 Perioden der MACD-Linie, also eine geglättete Version davon.</li><li><strong>Histogramm:</strong> die Balken zeigen den Abstand zwischen MACD-Linie und Signallinie.</li></ul>
+<p>Ein <strong>EMA</strong> ist ein gleitender Durchschnitt, der die jüngsten Kurse stärker gewichtet als ältere. Wie gleitende Durchschnitte grundsätzlich funktionieren, erklärt der Artikel <a href="gleitender-durchschnitt.html">Gleitender Durchschnitt</a>. Die Standardeinstellung des MACD lautet deshalb <strong>12, 26, 9</strong>.</p>
+<h2 id="ein-rechenbeispiel">Ein Rechenbeispiel</h2>
+<p>Im Tageschart einer Aktie liegt der EMA 12 bei 105,40 € und der EMA 26 bei 103,90 €.</p>
+<ol><li><strong>MACD-Linie:</strong> 105,40 − 103,90 = 1,50. Der kurzfristige Durchschnitt liegt über dem langfristigen, der Schwung zeigt nach oben.</li><li><strong>Signallinie:</strong> Der EMA 9 der MACD-Werte der letzten Tage liegt bei 1,10.</li><li><strong>Histogramm:</strong> 1,50 − 1,10 = 0,40. Der Balken ist positiv, die MACD-Linie liegt also über der Signallinie.</li></ol>
+<p>Wird der Balken an den Folgetagen kleiner, etwa 0,40, dann 0,25, dann 0,10, verliert der Anstieg an Schwung, obwohl die Linien sich noch nicht gekreuzt haben.</p>
+<h2 id="die-vier-wichtigsten-macd-signale">Die vier wichtigsten MACD-Signale</h2>
+<div class="tabelle"><table><thead><tr><th>Signal</th><th>Was passiert</th><th>Mögliche Bedeutung</th></tr></thead><tbody><tr><td>Signallinien-Kreuz nach oben</td><td>MACD-Linie kreuzt die Signallinie von unten</td><td>bullisch, der Schwung dreht nach oben</td></tr><tr><td>Signallinien-Kreuz nach unten</td><td>MACD-Linie kreuzt die Signallinie von oben</td><td>bärisch, der Schwung dreht nach unten</td></tr><tr><td>Nulllinien-Kreuz</td><td>MACD wechselt das Vorzeichen, der EMA 12 kreuzt den EMA 26</td><td>Trendsignal, später, aber verlässlicher</td></tr><tr><td>Divergenz</td><td>Kurs macht ein höheres Hoch, MACD ein tieferes Hoch</td><td>der Anstieg verliert an Kraft</td></tr></tbody></table></div>
+<p><strong>Die Nulllinie als Filter:</strong> Liegt der MACD über null, notiert der EMA 12 über dem EMA 26. Viele Trader handeln Signallinien-Kreuze deshalb nur in Richtung der Nulllinie: Kaufsignale darüber, Verkaufssignale darunter. So filtern sie einen Teil der Fehlsignale gegen den Trend heraus.</p>
+<p><strong>Das Histogramm als Frühwarnung:</strong> Schrumpfende Balken zeigen, dass die Bewegung an Schwung verliert, oft schon bevor sich die Linien kreuzen.</p>
+<p><strong>Divergenzen:</strong> Sie funktionieren wie beim <a href="rsi-einfach-erklaert.html">RSI</a>. Eine Divergenz ist ein Warnsignal, aber noch kein Verkaufssignal. In starken Trends kann sie lange bestehen.</p>
+<h2 id="die-grenzen-des-macd">Die Grenzen des MACD</h2>
+<ul><li><strong>Er hinkt hinterher.</strong> Der MACD besteht aus Durchschnitten. Wenn ein Kreuz erscheint, ist ein Teil der Bewegung oft schon vorbei.</li><li><strong>Seitwärtsphasen erzeugen Fehlsignale.</strong> Pendelt der Kurs ohne Trend, kreuzen sich die Linien ständig hin und her.</li><li><strong>Es gibt keine festen Grenzen.</strong> Anders als der RSI kennt der MACD keine Marken wie 70 oder 30. Ein MACD von 5 ist bei einer 50-€-Aktie viel, bei einer 2.000-€-Aktie wenig. Vergleiche ihn nur mit seiner eigenen Vergangenheit.</li></ul>
+<h2 id="macd-oder-rsi">MACD oder RSI?</h2>
+<div class="tabelle"><table><thead><tr><th></th><th>MACD</th><th>RSI</th></tr></thead><tbody><tr><td>Was er misst</td><td>Abstand zweier Durchschnitte, Trend und Schwung</td><td>Verhältnis von Gewinnen zu Verlusten</td></tr><tr><td>Skala</td><td>offen, in Kurspunkten</td><td>0 bis 100</td></tr><tr><td>Typische Signale</td><td>Kreuzungen, Nulllinie, Divergenz</td><td>überkauft über 70, überverkauft unter 30, Divergenz</td></tr><tr><td>Stärke</td><td>Trendphasen</td><td>Übertreibungen und nachlassender Schwung</td></tr></tbody></table></div>
+<p>Beide ergänzen sich, und die <a href="bollinger-baender.html">Bollinger-Bänder</a> zeigen zusätzlich, wie stark der Kurs gerade schwankt. Keines dieser Werkzeuge ersetzt den Blick auf den Chart selbst, auf <a href="unterstuetzung-widerstand.html">Unterstützung und Widerstand</a> und auf ein festes Risiko pro Trade.</p>
+<h2 id="typische-fehler-mit-dem-macd">Typische Fehler mit dem MACD</h2>
+<ul><li><strong>Jedes Kreuz handeln,</strong> auch mitten in einer Seitwärtsphase.</li><li><strong>Die Einstellung so lange ändern,</strong> bis die Vergangenheit perfekt passt. Das sagt über die Zukunft nichts.</li><li><strong>Den Stop vergessen.</strong> Ein Indikatorsignal ersetzt keinen Plan für den Fall, dass es scheitert. Wie du das Risiko begrenzt, zeigt der Artikel <a href="positionsgroesse-berechnen.html">Positionsgröße berechnen</a>.</li></ul>
+<h2 id="den-macd-ueben-in-inquestly">Den MACD üben in InQuestly</h2>
+<p>Die Gratis-Lektion „Indikatoren: erster Überblick“ im Kurs Charttechnik &amp; Muster erklärt gleitende Durchschnitte, RSI, Volumen und Divergenzen. Den MACD selbst lernst du in der Lektion „MACD“ im Kurs „Indikatoren lesen“, der zu InQuestly Pro gehört: mit Signallinien-Kreuz, Nulllinie, Histogramm und Übungscharts. Im Indikator-Labor, ebenfalls Pro, liest du MACD, RSI und Bollinger-Bänder an Übungscharts.</p>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Was ist der MACD einfach erklärt?</summary><p>Der MACD ist die Differenz zweier exponentieller gleitender Durchschnitte, meist EMA 12 und EMA 26. Dazu kommen eine Signallinie und ein Histogramm, die zeigen, ob der Schwung zu- oder abnimmt.</p></details>
+<details><summary>Wofür steht MACD?</summary><p>Für Moving Average Convergence Divergence, also das Zusammen- und Auseinanderlaufen gleitender Durchschnitte.</p></details>
+<details><summary>Was bedeutet es, wenn der MACD die Signallinie kreuzt?</summary><p>Kreuzt die MACD-Linie die Signallinie von unten nach oben, gilt das als bullisches Signal, von oben nach unten als bärisches. Sicher ist keines von beiden, in Seitwärtsphasen gibt es viele Fehlsignale.</p></details>
+<details><summary>Welche MACD-Einstellung ist die beste?</summary><p>Am verbreitetsten ist der Standard 12, 26, 9. Eine Einstellung, die immer am besten funktioniert, gibt es nicht.</p></details>
+<details><summary>Was zeigt das MACD-Histogramm?</summary><p>Den Abstand zwischen MACD-Linie und Signallinie. Wachsende Balken zeigen zunehmenden Schwung, schrumpfende Balken nachlassenden Schwung.</p></details>
+<details><summary>Was bedeutet ein MACD über null?</summary><p>Der EMA 12 liegt über dem EMA 26, der kurzfristige Schwung zeigt nach oben. Unter null ist es umgekehrt.</p></details>
+<details><summary>Ist der MACD besser als der RSI?</summary><p>Keiner ist besser. Der MACD zeigt eher Trend und Schwung, der RSI eher Übertreibungen. Viele Trader nutzen beide zusammen mit dem Chartbild.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Börsen-Quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Teste dich:</b> Börsen-Quiz im Browser, 2 Minuten</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  <section class="quellen" aria-label="Quellen"><h2>Quellen und Stand</h2><ul><li>Gerald Appel: Technical Analysis – Power Tools for Active Investors, 2005</li></ul><p>Stand: 14. Dezember 2026.</p></section>
+  <aside class="autor">
+  <img src="../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> entwickelt InQuestly, eine App zum Börse lernen ohne echtes Geld. Der Blog erklärt die Grundlagen dazu verständlich und mit Beispielen. <a href="ueber-uns.html">Wie die Artikel entstehen</a></p>
+</aside>
+  <p class="hinweis-klein">Dieser Artikel dient der Bildung und ist keine Anlageberatung. Beispiele sind vereinfacht und ohne Steuern dargestellt.</p>
+  <aside class="cta">
+  <img src="../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Üben statt nur lesen</h2>
+  <p>In <strong>InQuestly</strong> lernst du solche Dinge in 5 Minuten am Tag: kurze Lektionen mit Quiz, Chart-Training und Prognosen gegen Freunde, ohne echtes Geld.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Im App Store laden</a> <span class="klein">Gratis für iPhone, mit In-App-Käufen</span></div>
+</aside>
+  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="bollinger-baender.html">Bollinger-Bänder einfach erklärt: Squeeze, %B und Strategie</a></li><li><a href="rsi-einfach-erklaert.html">RSI einfach erklärt: Überkauft, überverkauft und Divergenz</a></li><li><a href="gleitender-durchschnitt.html">Gleitender Durchschnitt: SMA, EMA und die 200-Tage-Linie einfach erklärt</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../haftungsausschluss.html">Haftungsausschluss</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="lexikon.html">Börsenlexikon</a><a href="ueber-uns.html">Über uns</a><a href="feed.xml">RSS</a><a href="../quiz.html">Börsen-Quiz</a><a href="../presse.html">Presse</a><a href="../schule.html">Für Lehrkräfte</a>
+</div></footer>
+</body>
+</html>

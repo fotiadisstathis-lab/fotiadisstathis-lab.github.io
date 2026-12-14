@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trading üben ohne Geld: 10 Übungen mit Lösungen | InQuestly</title>
+<meta name="description" content="Trading üben ohne echtes Geld: 10 Übungen mit Lösungen zu Kerzen, Orderarten, Stop-Loss und Positionsgröße, dazu Demokonto und Paper-Trading im Vergleich.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/blog/trading-ueben.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/blog/trading-ueben.html">
+<meta property="og:title" content="Trading üben ohne Geld: 10 Übungen mit Lösungen | InQuestly">
+<meta property="og:description" content="Trading üben ohne echtes Geld: 10 Übungen mit Lösungen zu Kerzen, Orderarten, Stop-Loss und Positionsgröße, dazu Demokonto und Paper-Trading im Vergleich.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/blog/og-trading-ueben.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../inapp.js" defer></script>
+<style>/* InQuestly Blog im Look der Website (Store-Look v67): Weiß und Violett, runde Überschriften, App-Bilder im Handyrahmen. Keine fremden Dateien. */
+@font-face { font-family: "IQ Nunito"; src: url("../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+/* Kopfzeile wie auf der Startseite */
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+
+/* Artikel */
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+
+/* Häufige Fragen */
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+
+/* Quiz-Kasten nach dem Artikeltext */
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+
+/* Quellen und Autor */
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+
+/* Aufruf zur App */
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+/* Ruhige Variante: helle Fläche, violetter Knopf */
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+
+/* Weiterlesen */
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+
+/* Übersicht */
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+
+/* Börsenlexikon: Buchstabenleiste bleibt unter der Kopfzeile stehen */
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+
+/* Fuß wie auf der Startseite */
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Trading üben ohne echtes Geld: 10 Übungen mit Lösungen", "description": "Trading üben ohne echtes Geld: 10 Übungen mit Lösungen zu Kerzen, Orderarten, Stop-Loss und Positionsgröße, dazu Demokonto und Paper-Trading im Vergleich.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "de-DE", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/blog/og-trading-ueben.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/trading-ueben.html", "keywords": "Trading üben, Trading üben ohne Geld, Trading ohne echtes Geld, Trading Übungen, Paper Trading, Demokonto, Trading lernen kostenlos, Trading Simulator", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "Trading üben ohne echtes Geld: 10 Übungen mit Lösungen", "item": "https://fotiadisapps.de/InQuestly/blog/trading-ueben.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann man Trading ohne echtes Geld üben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Mit einem Demokonto beim Broker, mit Paper-Trading oder mit einer Lern-App, die einzelne Fähigkeiten wie Kerzen lesen, Stop setzen und Positionsgröße berechnen trainiert."}}, {"@type": "Question", "name": "Was ist Paper-Trading?", "acceptedAnswer": {"@type": "Answer", "text": "Du schreibst Trades mit Einstieg, Stop, Ziel und Positionsgröße auf, als hättest du sie ausgeführt, und wertest sie später aus. Es kostet nichts, verlangt aber Ehrlichkeit beim Aufschreiben."}}, {"@type": "Question", "name": "Ist ein Demokonto sinnvoll?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, um Ordermaske und Orderarten kennenzulernen. Es bildet aber weder die Gefühle bei echtem Geld noch alle Probleme bei der Ausführung ab."}}, {"@type": "Question", "name": "Wie lange sollte man Trading üben?", "acceptedAnswer": {"@type": "Answer", "text": "Eine feste Zeit gibt es nicht. Sinnvoll ist, so lange zu üben, bis die Grundlagen sitzen und ein Journal mit vielen Übungs-Trades zeigt, wo deine Fehler liegen."}}, {"@type": "Question", "name": "Wie viele Trader verlieren Geld?", "acceptedAnswer": {"@type": "Answer", "text": "Die meisten. Laut BaFin machten 74,2 % der Privatanleger, die mit Turbo-Zertifikaten handelten, Verlust (Auswertung 2019–2023, veröffentlicht 2025)."}}, {"@type": "Question", "name": "Ist InQuestly ein Trading-Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. InQuestly ist eine Lern-App mit Lektionen, Quiz und Chart-Spielen an nachgebildeten Kursverläufen. Freies Kaufen und Verkaufen mit Spielgeld gibt es nicht."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="../">Die App</a><a href="./">Blog</a><a href="../quiz.html">Börsen-Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Gratis laden</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Brotkrumen"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Trading &amp; Risiko</p>
+  <h1>Trading üben ohne echtes Geld: 10 Übungen mit Lösungen</h1>
+  <p class="meta">Von Stathis Fotiadis am 14. Dezember 2026. Lesezeit 7 Minuten.</p>
+  <p class="lead">Wer Trading lernen will, sollte zuerst ohne echtes Geld üben. Hier findest du drei Wege dazu und zehn Übungen mit Lösungen, von der Kerze über den Stop-Loss bis zur Positionsgröße. Rechne erst selbst, dann schau in die Lösung.</p>
+  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#drei-wege-trading-ohne-geld-zu-ueben">Drei Wege, Trading ohne Geld zu üben</a></li><li><a href="#10-uebungen-mit-loesungen">10 Übungen mit Lösungen</a></li><li><a href="#so-uebst-du-sinnvoll-ein-plan-fuer-vier-wochen">So übst du sinnvoll: ein Plan für vier Wochen</a></li><li><a href="#typische-fehler-beim-ueben">Typische Fehler beim Üben</a></li><li><a href="#trading-ueben-mit-inquestly">Trading üben mit InQuestly</a></li></ol></nav>
+  <figure class="appbild"><img src="bild-trading-ueben.jpg" alt="Übungsfrage in InQuestly: Wie hoch ist das Chance-Risiko-Verhältnis?" width="540" height="1174" loading="lazy"><figcaption>Übungsfrage in InQuestly: Wie hoch ist das Chance-Risiko-Verhältnis?</figcaption></figure>
+  <div class="text">
+<p>In Videos sieht Trading leicht aus: Chart öffnen, Linie ziehen, kaufen. In Wirklichkeit entscheiden Kleinigkeiten wie Spread, Orderart und Positionsgröße darüber, ob ein Fehler 20 € kostet oder 2.000 €. Das Gute daran: Genau diese Kleinigkeiten kannst du komplett ohne Geld üben.</p>
+<aside class="hinweis"><p>Die meisten privaten Trader verlieren Geld. 74,2 % der Privatanleger, die mit Turbo-Zertifikaten handelten, machten Verlust, im Schnitt lag das Ergebnis je Anleger bei minus 6.358 € (BaFin, Auswertung 2019–2023, veröffentlicht 2025). Üben ist keine Erfolgsgarantie, aber es macht Anfängerfehler billig.</p></aside>
+<h2 id="drei-wege-trading-ohne-geld-zu-ueben">Drei Wege, Trading ohne Geld zu üben</h2>
+<div class="tabelle"><table><thead><tr><th>Weg</th><th>Was du übst</th><th>Grenze</th></tr></thead><tbody><tr><td>Demokonto beim Broker</td><td>Ordermaske, Orderarten, Ablauf eines Trades</td><td>Spielgeld fühlt sich nicht echt an, Ausführungen sind oft zu glatt</td></tr><tr><td>Paper-Trading</td><td>Eigene Trades nach festen Regeln aufschreiben und auswerten</td><td>Verlangt Disziplin, niemand prüft deine Fehler</td></tr><tr><td>Lern-App mit Übungen</td><td>Wissen, Rechnen, Muster erkennen, schnelle Entscheidungen</td><td>Kein freier Handel, du trainierst einzelne Fähigkeiten</td></tr></tbody></table></div>
+<p><strong>Demokonto:</strong> Viele Broker bieten ein Konto mit virtuellem Guthaben an. Dort lernst du die Ordermaske kennen, bevor du dich mit echtem Geld vertippst. Der Haken: Mit 100.000 € Spielgeld handelt man anders als mit 1.000 € vom eigenen Konto, und Aufträge werden oft glatter ausgeführt als im echten Markt.</p>
+<p><strong>Paper-Trading:</strong> Du notierst Einstieg, Stop, Ziel und Positionsgröße, als hättest du den Trade wirklich gemacht, und wertest ihn später aus. Das kostet nichts und ist ehrlich, solange du jeden Trade aufschreibst, auch die peinlichen.</p>
+<p><strong>Lern-App:</strong> Statt frei zu handeln, trainierst du die Bausteine: Kerzen lesen, Muster erkennen, Stop und Positionsgröße berechnen. So lernst du die Regeln, bevor du sie im Paper-Trading anwendest.</p>
+<h2 id="10-uebungen-mit-loesungen">10 Übungen mit Lösungen</h2>
+<p>Rechne jede Aufgabe zuerst selbst, mit Stift oder Taschenrechner. Erst dann liest du die Lösung.</p>
+<h3>Übung 1: Eine Kerze ablesen</h3>
+<p>Eine Tageskerze hat diese Werte: Eröffnung 100 €, Hoch 108 €, Tief 97 €, Schluss 105 €. Welche Farbe hat sie, und wo liegen Körper und Dochte?</p>
+<p><strong>Lösung:</strong> Die Kerze ist grün, weil der Schluss über der Eröffnung liegt. Der Körper reicht von 100 bis 105 €, der obere Docht bis 108 €, der untere bis 97 €. Die Käufer haben den Tag gewonnen, mussten oben aber Gewinne abgeben. Mehr dazu im Artikel <a href="kerzenchart-lesen.html">Kerzenchart lesen</a>.</p>
+<h3>Übung 2: Den Spread berechnen</h3>
+<p>Der Geldkurs (Bid) liegt bei 99,90 €, der Briefkurs (Ask) bei 100,10 €. Wie groß ist der Spread?</p>
+<p><strong>Lösung:</strong> 100,10 € − 99,90 € = 0,20 €, bezogen auf den Kaufkurs rund 0,2 %. Wer sofort kauft und gleich wieder verkauft, liegt also schon 0,20 € je Aktie im Minus, noch vor Gebühren.</p>
+<h3>Übung 3: Die richtige Orderart wählen</h3>
+<p>a) Du willst eine Aktie kaufen, aber höchstens 50 € zahlen. b) Du willst erst kaufen, wenn der Kurs über 100 € ausbricht. Welche Orderart passt jeweils?</p>
+<p><strong>Lösung:</strong> a) Eine Limit-Order mit Limit 50 €: Sie wird nur zu 50 € oder günstiger ausgeführt. b) Ein Stop-Buy bei 100 €: Die Order wird erst aktiv, wenn der Kurs über diese Marke steigt.</p>
+<h3>Übung 4: Stop-Loss bei einer Kurslücke</h3>
+<p>Du hältst eine Aktie zu 100 €, dein Stop-Loss liegt bei 90 €. Über Nacht kommen schlechte Nachrichten, die Aktie eröffnet bei 80 €. Was passiert? Und was wäre mit einem Stop-Limit (Stop 90 €, Limit 88 €)?</p>
+<p><strong>Lösung:</strong> Der Stop-Loss wird zur Market-Order und verkauft zu rund 80 €, nicht zu 90 €. Das Stop-Limit wird zwar ausgelöst, findet bei 80 € aber keinen Käufer, der mindestens 88 € zahlt. Du hältst die Aktie weiter. Warum solche Lücken entstehen, erklärt der Artikel <a href="kursluecken-gap-typen.html">Kurslücken und Gap-Typen</a>.</p>
+<h3>Übung 5: Das Chance-Risiko-Verhältnis</h3>
+<p>Einstieg 100 €, Stop 95 €, Ziel 115 €. Wie hoch ist das Chance-Risiko-Verhältnis (CRV)?</p>
+<p><strong>Lösung:</strong> Das Risiko beträgt 5 €, die Chance 15 €. 15 ÷ 5 = 3, das CRV liegt also bei 3 : 1. Wie du das CRV sinnvoll nutzt, steht im Artikel <a href="chance-risiko-verhaeltnis.html">Chance-Risiko-Verhältnis</a>.</p>
+<h3>Übung 6: Die Positionsgröße</h3>
+<p>Dein Kapital beträgt 10.000 €, du riskierst 1 % pro Trade. Einstieg 20 €, Stop 18 €. Wie viele Aktien kaufst du?</p>
+<p><strong>Lösung:</strong> 1 % von 10.000 € sind 100 € Risiko. Je Aktie riskierst du 20 € − 18 € = 2 €. 100 € ÷ 2 € = 50 Aktien, die Position ist also 1.000 € wert. Die Formel im Detail: <a href="positionsgroesse-berechnen.html">Positionsgröße berechnen</a>.</p>
+<h3>Übung 7: Der Erwartungswert</h3>
+<p>Eine Strategie trifft in 40 % der Fälle. Gewinner bringen im Schnitt 300 €, Verlierer kosten im Schnitt 100 €. Ist sie im Plus?</p>
+<p><strong>Lösung:</strong> 0,4 × 300 € − 0,6 × 100 € = 120 € − 60 € = +60 € je Trade. Auch mit weniger als der Hälfte Treffern kann eine Strategie im Plus sein, wenn die Gewinne deutlich größer sind als die Verluste. In der Praxis drücken Gebühren und Spreads das Ergebnis.</p>
+<h3>Übung 8: Die Verlust-Mathematik</h3>
+<p>Ein Depot fällt um 20 %, ein anderes um 50 %. Wie viel Prozent Gewinn braucht jedes, um wieder bei null zu sein?</p>
+<p><strong>Lösung:</strong> Nach −20 % brauchst du +25 %, nach −50 % sogar +100 %. Aus 5.000 € müssen wieder 10.000 € werden. Deshalb steht der Schutz des Kapitals über jeder Gewinnidee.</p>
+<h3>Übung 9: Ein Fibonacci-Retracement</h3>
+<p>Eine Aktie steigt von 100 € auf 150 €. Wo liegen die Rücksetzer-Marken bei 38,2 %, 50 % und 61,8 %?</p>
+<p><strong>Lösung:</strong> Die Bewegung beträgt 50 €. 38,2 % ergeben 150 € − 19,10 € = 130,90 €, 50 % ergeben 125 €, 61,8 % ergeben 150 € − 30,90 € = 119,10 €. Wie Trader diese Marken nutzen, zeigt der Artikel <a href="fibonacci-retracement.html">Fibonacci-Retracement</a>.</p>
+<h3>Übung 10: Trades in R messen</h3>
+<p>Du riskierst pro Trade 200 €, das ist 1 R. Trade A bringt 500 € Gewinn, Trade B wird am Stop ausgestoppt. Wie lautet das Ergebnis in R?</p>
+<p><strong>Lösung:</strong> Trade A: 500 € ÷ 200 € = +2,5 R. Trade B: −1 R. Zusammen +1,5 R. In R gemessen kannst du Trades vergleichen, egal wie groß die Position war. Das ist die Grundlage für ein Trading-Journal.</p>
+<h2 id="so-uebst-du-sinnvoll-ein-plan-fuer-vier-wochen">So übst du sinnvoll: ein Plan für vier Wochen</h2>
+<ol><li><strong>Woche 1:</strong> Kerzen, Orderarten und Spread. Löse die Übungen 1 bis 4, bis du sie ohne Nachschauen kannst.</li><li><strong>Woche 2:</strong> Charts lesen: Trend, <a href="unterstuetzung-widerstand.html">Unterstützung und Widerstand</a> und die wichtigsten <a href="chartmuster.html">Chartmuster</a>.</li><li><strong>Woche 3:</strong> Risiko: Stop, CRV und Positionsgröße für jeden Übungs-Trade aufschreiben, wie in den Übungen 5 bis 8.</li><li><strong>Ab Woche 4:</strong> Paper-Trading mit festen Regeln und Journal. Nach etwa 50 Übungs-Trades siehst du, was bei dir funktioniert und was nicht.</li></ol>
+<p>Erst danach entscheidest du, ob du überhaupt mit echtem Geld handeln willst. Ein Plan aus vier Wochen ist kein Ausweis, dass du bereit bist. Er zeigt dir aber, wo deine Fehler liegen.</p>
+<h2 id="typische-fehler-beim-ueben">Typische Fehler beim Üben</h2>
+<ul><li><strong>Nur die Gewinner aufschreiben.</strong> Ein Journal ohne Verluste ist wertlos.</li><li><strong>Mit Spielgeld riesige Positionen handeln,</strong> die du mit eigenem Geld nie eingehen würdest. Übe mit einer Kontogröße, die zu dir passt.</li><li><strong>Nach zwei Verlusten die Strategie wechseln.</strong> Zwei Trades sagen nichts, fünfzig schon eher.</li><li><strong>Gebühren und Spread weglassen.</strong> Gerade bei vielen kleinen Trades fressen sie den Gewinn.</li></ul>
+<h2 id="trading-ueben-mit-inquestly">Trading üben mit InQuestly</h2>
+<p>InQuestly ist eine Lern-App fürs iPhone. Ein klassischer Simulator mit freiem Kaufen und Verkaufen ist sie nicht: Du trainierst die Fähigkeiten, die du für jeden Trade brauchst.</p>
+<ul><li><strong>Gratis:</strong> vier Kurse, darunter Börsen-Basics und Charttechnik &amp; Muster, mit Lernkarten und Quizfragen. Dazu fünf Trainer: Markt-Charts, Bulle oder Bär, Muster-Detektiv, Blitzrunde und Fehler-Training. Im Prognose-Duell trittst du mit einer Kursprognose gegen Freunde an, gewertet wird mit echten Schlusskursen.</li><li><strong>Pro:</strong> unter anderem der Trade-Planer, in dem du Stop, Ziel und Positionsgröße übst, der Strategie-Backtest und die Kurse zu Kerzenmustern, Indikatoren und Risikomanagement.</li></ul>
+<p>Die Kursverläufe in den Trainern sind nachgebildet. Gespielt wird um Punkte, nie um Geld.</p>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Kann man Trading ohne echtes Geld üben?</summary><p>Ja. Mit einem Demokonto beim Broker, mit Paper-Trading oder mit einer Lern-App, die einzelne Fähigkeiten wie Kerzen lesen, Stop setzen und Positionsgröße berechnen trainiert.</p></details>
+<details><summary>Was ist Paper-Trading?</summary><p>Du schreibst Trades mit Einstieg, Stop, Ziel und Positionsgröße auf, als hättest du sie ausgeführt, und wertest sie später aus. Es kostet nichts, verlangt aber Ehrlichkeit beim Aufschreiben.</p></details>
+<details><summary>Ist ein Demokonto sinnvoll?</summary><p>Ja, um Ordermaske und Orderarten kennenzulernen. Es bildet aber weder die Gefühle bei echtem Geld noch alle Probleme bei der Ausführung ab.</p></details>
+<details><summary>Wie lange sollte man Trading üben?</summary><p>Eine feste Zeit gibt es nicht. Sinnvoll ist, so lange zu üben, bis die Grundlagen sitzen und ein Journal mit vielen Übungs-Trades zeigt, wo deine Fehler liegen.</p></details>
+<details><summary>Wie viele Trader verlieren Geld?</summary><p>Die meisten. Laut BaFin machten 74,2 % der Privatanleger, die mit Turbo-Zertifikaten handelten, Verlust (Auswertung 2019–2023, veröffentlicht 2025).</p></details>
+<details><summary>Ist InQuestly ein Trading-Simulator?</summary><p>Nein. InQuestly ist eine Lern-App mit Lektionen, Quiz und Chart-Spielen an nachgebildeten Kursverläufen. Freies Kaufen und Verkaufen mit Spielgeld gibt es nicht.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Börsen-Quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Teste dich:</b> Börsen-Quiz im Browser, 2 Minuten</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  <section class="quellen" aria-label="Quellen"><h2>Quellen und Stand</h2><ul><li>BaFin, Auswertung zu Turbo-Zertifikaten für die Jahre 2019 bis 2023, veröffentlicht 2025</li></ul><p>Stand: 14. Dezember 2026.</p></section>
+  <aside class="autor">
+  <img src="../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> entwickelt InQuestly, eine App zum Börse lernen ohne echtes Geld. Der Blog erklärt die Grundlagen dazu verständlich und mit Beispielen. <a href="ueber-uns.html">Wie die Artikel entstehen</a></p>
+</aside>
+  <p class="hinweis-klein">Dieser Artikel dient der Bildung und ist keine Anlageberatung. Beispiele sind vereinfacht und ohne Steuern dargestellt.</p>
+  <aside class="cta">
+  <img src="../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Üben statt nur lesen</h2>
+  <p>In <strong>InQuestly</strong> lernst du solche Dinge in 5 Minuten am Tag: kurze Lektionen mit Quiz, Chart-Training und Prognosen gegen Freunde, ohne echtes Geld.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Im App Store laden</a> <span class="klein">Gratis für iPhone, mit In-App-Käufen</span></div>
+</aside>
+  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="trading-lernen.html">Trading lernen für Anfänger: kostenlos und ohne Risiko üben</a></li><li><a href="aktienkurse-vorhersagen.html">Kann man Aktienkurse vorhersagen? Was Prognosen leisten</a></li><li><a href="chance-risiko-verhaeltnis.html">CRV berechnen: Chance-Risiko-Verhältnis einfach erklärt</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../haftungsausschluss.html">Haftungsausschluss</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="lexikon.html">Börsenlexikon</a><a href="ueber-uns.html">Über uns</a><a href="feed.xml">RSS</a><a href="../quiz.html">Börsen-Quiz</a><a href="../presse.html">Presse</a><a href="../schule.html">Für Lehrkräfte</a>
+</div></footer>
+</body>
+</html>
