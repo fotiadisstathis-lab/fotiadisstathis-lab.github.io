@@ -11,6 +11,7 @@
 - Kostenlos:
   - 4 Kurse mit 32 Lektionen, darunter „Investieren 101“ mit Sparplan und ETFs.
   - 5 Trainer, Prognosen und Duelle.
+  - Jeden Tag 4 neue Lektionen (mit Pro 8).
   - Keine Werbung, auch nicht in der Gratis-Version.
 - InQuestly Pro: alle Kurse und Trainer, doppeltes Lerntempo und unbegrenzte Energie. 9,99 € im Monat, 49,99 € im Jahr (einen Monat gratis testen) oder 129,99 € einmalig.
 - Ohne Risiko:
@@ -22,10 +23,12 @@
 - Plattform und Sprache: nur für iPhone (iOS), eine Android-Version gibt es nicht. Deutsch und Englisch, Altersfreigabe 4+.
 - [Im App Store laden](https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=llms&mt=8)
 - [Website](https://fotiadisapps.de/InQuestly/)
+- [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html)
 - [Für Lehrkräfte](https://fotiadisapps.de/InQuestly/schule.html)
 - [Presse](https://fotiadisapps.de/InQuestly/presse.html)
 - [Support](https://fotiadisapps.de/InQuestly/support.html)
 - [Datenschutz](https://fotiadisapps.de/InQuestly/datenschutz.html)
+- Kanäle: [TikTok @inquestlyapp](https://www.tiktok.com/@inquestlyapp), [YouTube @InQuestlyApp](https://www.youtube.com/@InQuestlyApp), [Instagram @inquestlyapp](https://www.instagram.com/inquestlyapp/)
 
 ## Ratgeber (Blog)
 
@@ -38,6 +41,10 @@
 - [Trading lernen für Anfänger: kostenlos und ohne Risiko üben](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html)
 - [Was ist ein ETF? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html)
 - [Kerzenmuster für Anfänger: Die 8 wichtigsten Candlesticks](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html)
+- [Chartmuster erkennen: Die 7 wichtigsten Formationen](https://fotiadisapps.de/InQuestly/blog/chartmuster.html)
+- [Kerzenchart lesen: So verstehst du jede Kerze](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html)
+- [CRV berechnen: Chance-Risiko-Verhältnis einfach erklärt](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html)
+- [Positionsgröße berechnen: Die 1-Prozent-Regel](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html)
 - [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html)
 - [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/)
 
