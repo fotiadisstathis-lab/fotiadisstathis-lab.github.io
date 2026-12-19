@@ -2,7 +2,7 @@
 
 > Alle Ratgeber-Artikel und das Börsenlexikon von fotiadisapps.de als reiner Text, dazu Fakten und häufige Fragen zur iPhone-App InQuestly. Die Kurzfassung steht unter https://fotiadisapps.de/llms.txt. Alle Inhalte dienen der Bildung und sind keine Anlageberatung.
 
-Stand: 14. Dezember 2026
+Stand: 19. Dezember 2026
 
 ## Fakten zur App InQuestly
 
@@ -143,7 +143,7 @@ Warum Wissen über Geld in der Schule oft zu kurz kommt und wie du es nachholst,
 ## Börsenspiel-App und Aktien-Simulator: kostenlos üben
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/boersenspiel.html
-Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 14. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 19. Dezember 2026.
 
 Börse lernen geht auch spielerisch. Welche Arten von Börsenspielen es gibt, was ein gutes Spiel ausmacht und warum Spielgeld nicht alles ersetzt.
 
@@ -166,6 +166,20 @@ Viele wollen die Börse verstehen, ohne gleich echtes Geld zu riskieren. Genau d
 - **Es zeigt Risiko.** Verluste, Kosten und Fehlsignale gehören dazu. Ein Spiel, in dem man nur gewinnt, bereitet schlecht auf die echte Börse vor.
 - **Es hält dich bei der Stange.** Kurze Runden, Serien und Ligen helfen beim Dranbleiben. Regelmäßiges Üben wirkt besser als ein langer Abend.
 - **Es startet ohne Hürden.** Gut ist, wenn du ohne Konto, ohne E-Mail und ohne Depot loslegen kannst.
+
+### Planspiel-Plattformen vergleichen: darauf kommt es an
+
+Welche Plattform die beste ist, hängt davon ab, was du lernen willst. Mit diesen fünf Fragen vergleichst du Börsenspiele, Planspiele und Simulatoren:
+
+| Frage | Warum sie zählt |
+|---|---|
+| Brauche ich ein Konto oder eine E-Mail? | Ohne Anmeldung kannst du sofort testen, ob dir das Spiel liegt. |
+| Gibt es nach jeder Entscheidung eine Erklärung? | Nur so lernst du, warum ein Kurs gestiegen oder gefallen ist. |
+| Werden Kosten und Risiko gezeigt? | Gebühren, Spreads und Verluste gehören zur echten Börse dazu. |
+| Kann ich gegen andere antreten? | Ranglisten, Duelle und Wettbewerbe helfen beim Dranbleiben. |
+| Was ist gratis, was kostet extra? | Viele Angebote haben einen kostenlosen Teil und ein Abo. |
+
+Für Schulklassen passt ein Planspiel mit festem Zeitraum. Wer ein Depot mit Spielgeld führen will, nimmt einen Börsensimulator. Wer Charts, Begriffe und Risiko verstehen will, kommt mit einem Lernspiel am schnellsten voran.
 
 ### Aktien-Simulator ohne Anmeldung
 
@@ -199,6 +213,8 @@ InQuestly verbindet kurze Lektionen mit Spielen, ganz ohne echtes Geld:
 Welche Muster du dabei kennen solltest, erklärt der Artikel [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html). Warum sich Kurse trotzdem nicht sicher vorhersagen lassen, steht im Artikel [Kann man Aktienkurse vorhersagen?](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html). Wenn du erst testen willst, wie viel du schon weißt, spiel das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html).
 
 ### Häufige Fragen
+
+**Was ist das beste Börsenspiel?** Das hängt vom Ziel ab: Planspiele eignen sich für Wettbewerbe in der Schule, Börsensimulatoren für das Üben von Orders mit Spielgeld, Lernspiele für Wissen über Charts und Risiko. Achte auf Erklärungen, Kosten und einen Start ohne Hürden.
 
 **Gibt es ein Börsenspiel als App?** Ja. Es gibt Börsenspiel-Apps mit Spielgeld-Depot und Lern-Apps mit Spielen. In InQuestly sind zum Beispiel „Bulle oder Bär?“, der Muster-Detektiv und Prognose-Duelle mit Freunden enthalten.
 
@@ -354,7 +370,7 @@ Wer erst testen will, wie viel er schon weiß, kann das [Börsen-Quiz im Browser
 ## Bulle und Bär: Was die Begriffe an der Börse bedeuten
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html
-Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 28. November 2026.
+Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 19. Dezember 2026.
 
 Der Bulle steht für steigende, der Bär für fallende Kurse. Was die Begriffe genau bedeuten, ab wann man von einem Bärenmarkt spricht und warum die Bilder so gut passen.
 
@@ -366,7 +382,7 @@ Ganz sicher ist das nicht. Die bekannteste Erklärung führt nach London ins fr�
 
 ### Bullish und bearish
 
-Wer **bullish** ist, erwartet steigende Kurse, zum Beispiel für eine Aktie, einen Index oder den ganzen Markt. Wer **bearish** ist, rechnet mit fallenden Kursen. Die Begriffe beschreiben eine Erwartung, keine Gewissheit. Im Chart spricht man auch von bullischen oder bärischen Signalen, etwa bei [Kerzenmustern](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html) oder [Chartmustern](https://fotiadisapps.de/InQuestly/blog/chartmuster.html).
+Wer **bullish** ist, erwartet steigende Kurse, zum Beispiel für eine Aktie, einen Index oder den ganzen Markt. Wer **bearish** ist, rechnet mit fallenden Kursen. Die Begriffe beschreiben eine Erwartung, keine Gewissheit. Auf Deutsch sagt man auch **bullisch** und **bärisch**: Eine bärische Börse ist ein Markt, in dem viele mit fallenden Kursen rechnen. Im Chart spricht man von bullischen oder bärischen Signalen, etwa bei [Kerzenmustern](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html) oder [Chartmustern](https://fotiadisapps.de/InQuestly/blog/chartmuster.html).
 
 ### Bullenmarkt, Bärenmarkt und Korrektur
 
@@ -429,11 +445,11 @@ Quellen: S&P Dow Jones Indices, Schlusskurse des S&P 500: Hoch am 9. Oktober 200
 ## Finanzbildung: Warum sie fehlt und wie du sie nachholst
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/finanzbildung.html
-Rubrik: Einstieg. Veröffentlicht am 28. November 2026, aktualisiert am 12. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 28. November 2026, aktualisiert am 19. Dezember 2026.
 
 Viele lernen erst spät, wie Geld funktioniert. Was Finanzbildung umfasst, wo Schule und Politik gerade stehen und wie Jugendliche und Erwachsene die Lücke selbst schließen.
 
-**Finanzbildung** ist das Wissen und Können, mit Geld gute Entscheidungen zu treffen: vom ersten Taschengeld über den Handyvertrag bis zur Altersvorsorge. Viele eignen es sich erst spät an, oft dann, wenn der erste Arbeitsvertrag, die erste Steuererklärung oder ein Kredit ansteht.
+**Finanzbildung** (auch finanzielle Bildung oder finanzielle Allgemeinbildung) ist das Wissen und Können, mit Geld gute Entscheidungen zu treffen: vom ersten Taschengeld über den Handyvertrag bis zur Altersvorsorge. Viele eignen es sich erst spät an, oft dann, wenn der erste Arbeitsvertrag, die erste Steuererklärung oder ein Kredit ansteht.
 
 Am 18. November 2026 hat das Bundeskabinett die erste Finanzbildungsstrategie des Bundes beschlossen. Warten musst du darauf aber nicht. Finanzwissen lässt sich in jedem Alter nachholen, vieles davon kostenlos.
 
@@ -2941,14 +2957,14 @@ In InQuestly erklärt die Lektion „Indikatoren: erster Überblick“ im Gratis
 
 **Kann man nur mit dem RSI traden?** Nicht sinnvoll. Der RSI ist ein Werkzeug unter vielen und funktioniert am besten zusammen mit Trend, Unterstützung und Widerstand und einem festen Risiko pro Trade.
 
-## Gleitender Durchschnitt: SMA, EMA und die 200-Tage-Linie einfach erklärt
+## Gleitender Durchschnitt (Moving Average): SMA, EMA und 200-Tage-Linie einfach erklärt
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html
-Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 28. November 2026, aktualisiert am 14. Dezember 2026.
+Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 28. November 2026, aktualisiert am 19. Dezember 2026.
 
 Der gleitende Durchschnitt glättet den Kursverlauf und macht Trends sichtbar. Wie er berechnet wird, was die 200-Tage-Linie bedeutet und wo seine Grenzen liegen.
 
-Ein **gleitender Durchschnitt** (englisch Moving Average) ist der Durchschnittskurs der letzten Tage, der jeden Tag neu berechnet wird. Er „gleitet“ mit dem Chart mit und glättet die täglichen Schwankungen. So wird sichtbar, in welche Richtung sich ein Kurs im Mittel bewegt. Er gehört zu den ältesten und am weitesten verbreiteten Indikatoren der Charttechnik.
+Ein **gleitender Durchschnitt** (englisch **Moving Average**, kurz MA, im Deutschen oft GD) ist der Durchschnittskurs der letzten Tage, der jeden Tag neu berechnet wird. Er „gleitet“ mit dem Chart mit und glättet die täglichen Schwankungen. So wird sichtbar, in welche Richtung sich ein Kurs im Mittel bewegt. Er gehört zu den ältesten und am weitesten verbreiteten Indikatoren der Charttechnik.
 
 ### Einfacher gleitender Durchschnitt (SMA)
 
@@ -3007,6 +3023,8 @@ Kombiniert wird der Durchschnitt deshalb oft mit anderen Werkzeugen, etwa dem [R
 In InQuestly lernst du im Gratis-Kurs Charttechnik & Muster, wie Trends und Indikatoren funktionieren. Weitere Indikatoren wie [MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html) und [Bollinger-Bänder](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html) vertieft der Kurs „Indikatoren lesen“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel.
 
 ### Häufige Fragen
+
+**Was heißt Moving Average auf Deutsch?** Gleitender Durchschnitt, oft kurz GD. Gemeint ist dasselbe: der Durchschnittskurs der letzten n Tage. SMA steht für den einfachen, EMA für den exponentiellen gleitenden Durchschnitt.
 
 **Was ist ein gleitender Durchschnitt?** Der Durchschnittskurs der letzten n Tage, der jeden Tag neu berechnet wird. Er glättet Schwankungen und macht die Trendrichtung sichtbar.
 
@@ -3316,7 +3334,7 @@ Für langfristige Anleger mit Sparplan oder ETF gilt die Regel so nicht, weil do
 ## Trading lernen für Anfänger: kostenlos und ohne Risiko üben
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/trading-lernen.html
-Rubrik: Trading & Risiko. Veröffentlicht am 24. November 2026, aktualisiert am 14. Dezember 2026.
+Rubrik: Trading & Risiko. Veröffentlicht am 24. November 2026, aktualisiert am 19. Dezember 2026.
 
 Trading sieht in Videos leicht aus. In Wirklichkeit entscheidet nicht der eine geniale Trade, sondern ein Plan, der Verluste klein hält. So lernst du es Schritt für Schritt.
 
@@ -3384,6 +3402,20 @@ Bevor du echtes Geld riskierst, solltest du Entscheidungen viele Male geübt hab
 
 Besonders riskant sind Hebelprodukte wie CFDs oder Knock-out-Zertifikate: Sie vervielfachen Gewinne und Verluste. Für Einsteiger sind sie keine Übungswiese.
 
+### Trading-Übungen für Anfänger
+
+Fünf Übungen, die du ohne Konto und ohne echtes Geld machen kannst. Jede dauert nur wenige Minuten:
+
+| Übung | So geht es | Was du trainierst |
+|---|---|---|
+| Trend bestimmen | Einen Tageschart ansehen und sagen: steigend, fallend oder seitwärts? | den großen Zusammenhang sehen |
+| Marken einzeichnen | Zwei Unterstützungen und zwei Widerstände markieren | Kauf- und Verkaufszonen finden |
+| Kerze benennen | Die letzte Kerze lesen: Hammer, Doji, Engulfing oder keine Formation? | Signale erkennen |
+| Stop und Ziel rechnen | Für einen gedachten Einstieg Stop und Ziel festlegen und das CRV ausrechnen | Risiko vor Gewinn planen |
+| Journal führen | Jede gedachte Entscheidung mit Grund aufschreiben und eine Woche später prüfen | ehrlich aus Fehlern lernen |
+
+Die ausführliche Fassung mit zehn Übungen und Lösungen steht im Artikel [Trading üben ohne Geld](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html).
+
 ### Lern-App, Simulator oder Demokonto?
 
 | Weg | Was du lernst | Grenzen |
@@ -3396,6 +3428,10 @@ Besonders riskant sind Hebelprodukte wie CFDs oder Knock-out-Zertifikate: Sie ve
 Am sinnvollsten ist diese Reihenfolge: erst verstehen, dann üben, dann mit kleinen Beträgen und festen Regeln starten. Worauf du bei einer Lern-App achten solltest, steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html), Börsenspiele und Simulatoren vergleicht der Artikel [Börsenspiel-App und Aktien-Simulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 ### Häufige Fragen
+
+**Kann man Trading online lernen?** Ja. Grundlagen, Charttechnik und Risikomanagement lassen sich gut online lernen, etwa mit Lern-Apps, Artikeln und Übungen ohne echtes Geld. Wichtig ist, das Gelernte oft zu üben, bevor echtes Geld fließt.
+
+**Welche Trading-Übungen gibt es für Anfänger?** Trend bestimmen, Unterstützung und Widerstand einzeichnen, Kerzen benennen, Stop und Ziel rechnen und ein Journal führen. Alle fünf gehen ohne Konto.
 
 **Wie fange ich mit Trading an, ohne gleich echtes Geld zu riskieren?** Zuerst ohne echtes Geld üben: Grundlagen lernen, Charts trainieren und Risiko planen. Danach mit kleinen Beträgen, ohne Hebel und mit festem Stop starten. Einzelne Verluste gehören dazu, sie sollten nur klein bleiben.
 

@@ -72,7 +72,7 @@
 
 - [KGV einfach erklärt: Wann ist eine Aktie günstig?](https://fotiadisapps.de/InQuestly/blog/kgv-einfach-erklaert.html): Was ist das KGV (Kurs-Gewinn-Verhältnis), wie berechnest du es und was sagt es über eine Aktie? Mit Formel, Rechenbeispiel und typischen Fehlern.
 - [RSI einfach erklärt: Überkauft, überverkauft und Divergenz](https://fotiadisapps.de/InQuestly/blog/rsi-einfach-erklaert.html): Was zeigt der RSI-Indikator? Formel, Einstellung (14 Tage), die Grenzen 70 und 30, Divergenzen und typische Fehler, einfach erklärt mit Rechenbeispiel.
-- [Gleitender Durchschnitt: SMA, EMA und die 200-Tage-Linie einfach erklärt](https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html): Gleitender Durchschnitt einfach erklärt: So berechnest du SMA und EMA, was die 200-Tage-Linie zeigt und was Golden Cross und Death Cross bedeuten.
+- [Gleitender Durchschnitt (Moving Average): SMA, EMA und 200-Tage-Linie einfach erklärt](https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html): Moving Average heißt auf Deutsch gleitender Durchschnitt: So berechnest du SMA und EMA, was die 200-Tage-Linie zeigt und was Golden Cross und Death Cross bedeuten.
 - [Bollinger-Bänder einfach erklärt: Squeeze, %B und Strategie](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html): Was zeigen Bollinger-Bänder? Aufbau aus SMA 20 und zwei Standardabweichungen, Squeeze, Walking the Band, %B und Bandbreite, erklärt mit Rechenbeispiel.
 - [MACD einfach erklärt: Signallinie, Histogramm und Nulllinie](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html): Was zeigt der MACD? Aufbau aus EMA 12, EMA 26 und Signallinie, Kreuzungen, Histogramm, Nulllinie, Divergenz und Grenzen, erklärt mit Rechenbeispiel.
 
