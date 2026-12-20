@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elliott Wave Theory Explained for Beginners | InQuestly</title>
+<meta name="description" content="What is Elliott wave theory? The five-wave impulse and the A-B-C correction, the three rules that must never be broken, Fibonacci ratios between waves, and the main criticism.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/en/blog/elliott-wave-theory.html">
+<link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/blog/elliott-wellen.html">
+<link rel="alternate" hreflang="en" href="https://fotiadisapps.de/InQuestly/en/blog/elliott-wave-theory.html">
+<link rel="alternate" hreflang="x-default" href="https://fotiadisapps.de/InQuestly/en/blog/elliott-wave-theory.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="InQuestly">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/en/blog/elliott-wave-theory.html">
+<meta property="og:title" content="Elliott Wave Theory Explained for Beginners | InQuestly">
+<meta property="og:description" content="What is Elliott wave theory? The five-wave impulse and the A-B-C correction, the three rules that must never be broken, Fibonacci ratios between waves, and the main criticism.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/en/blog/og-elliott-wave-theory.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg"><link rel="apple-touch-icon" href="../../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/en/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../../inapp.js" defer></script>
+<style>
+@font-face { font-family: "IQ Nunito"; src: url("../../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Elliott Wave Theory Explained: 5 Waves, 3 Rules and Corrections", "description": "What is Elliott wave theory? The five-wave impulse and the A-B-C correction, the three rules that must never be broken, Fibonacci ratios between waves, and the main criticism.", "datePublished": "2026-12-20T12:00:00+01:00", "dateModified": "2026-12-20T12:00:00+01:00", "inLanguage": "en", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/en/blog/og-elliott-wave-theory.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/en/blog/elliott-wave-theory.html", "keywords": "Elliott wave theory, Elliott wave, Elliott waves explained, Elliott wave rules, impulse wave, corrective wave, ABC correction, wave 3, Elliott wave Fibonacci, wave counting, Ralph Nelson Elliott, wave principle", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/en/blog/about.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/en/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/en/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Elliott Wave Theory Explained: 5 Waves, 3 Rules and Corrections", "item": "https://fotiadisapps.de/InQuestly/en/blog/elliott-wave-theory.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Elliott wave theory in simple terms?", "acceptedAnswer": {"@type": "Answer", "text": "A theory that markets move in five waves with the trend and three waves against it, driven by the alternating optimism and pessimism of investors."}}, {"@type": "Question", "name": "What are the three rules of Elliott wave theory?", "acceptedAnswer": {"@type": "Answer", "text": "Wave 2 never retraces more than all of wave 1, wave 3 is never the shortest of waves 1, 3 and 5, and wave 4 does not overlap the price territory of wave 1."}}, {"@type": "Question", "name": "Which Elliott wave is the strongest?", "acceptedAnswer": {"@type": "Answer", "text": "Usually wave 3. It is often the longest wave and must never be the shortest of the three impulse waves."}}, {"@type": "Question", "name": "What is an A-B-C correction?", "acceptedAnswer": {"@type": "Answer", "text": "The three-wave countermovement that follows a five-wave impulse. Wave A moves against the trend, B is a partial rebound, and C completes the correction."}}, {"@type": "Question", "name": "Does Elliott wave theory work?", "acceptedAnswer": {"@type": "Answer", "text": "It can help to structure a chart, but wave counts are subjective and often revised. There is no robust evidence that it predicts prices reliably."}}, {"@type": "Question", "name": "Who invented Elliott wave theory?", "acceptedAnswer": {"@type": "Answer", "text": "Ralph Nelson Elliott, an American accountant, in the 1930s. He published it in 1938 as The Wave Principle."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="../quiz.html">Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Breadcrumbs"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Chart analysis</p>
+  <h1>Elliott Wave Theory Explained: 5 Waves, 3 Rules and Corrections</h1>
+  <p class="meta">By Stathis Fotiadis, 20 December 2026. 4 min read.</p>
+  <p class="meta">Also available in: <a href="../../blog/elliott-wellen.html" hreflang="de" lang="de">Deutsch</a></p>
+  <p class="lead">Elliott wave theory describes markets as a rhythm of five waves with the trend and three against it. The structure, the three rules that must never be broken, the Fibonacci ratios and why wave counts are so controversial.</p>
+  <nav class="inhalt" aria-label="Contents"><b>Contents</b><ol><li><a href="#the-structure-impulse-and-correction">The structure: impulse and correction</a></li><li><a href="#the-three-rules-that-must-never-be-broken">The three rules that must never be broken</a></li><li><a href="#elliott-and-fibonacci">Elliott and Fibonacci</a></li><li><a href="#corrective-patterns">Corrective patterns</a></li><li><a href="#criticism-why-wave-counts-are-controversial">Criticism: why wave counts are controversial</a></li><li><a href="#practise-elliott-waves-in-inquestly">Practise Elliott waves in InQuestly</a></li></ol></nav>
+  
+  <div class="text">
+<p><strong>Elliott wave theory</strong> describes price movements as a recurring rhythm: the market moves in <strong>five waves</strong> in the direction of the trend and in <strong>three waves</strong> against it. Ralph Nelson Elliott developed the idea in the 1930s and published it in 1938 as The Wave Principle. Robert Prechter and A. J. Frost made it popular from 1978 onwards.</p>
+<aside class="hinweis"><p>In short: waves 1, 3 and 5 move with the trend, waves 2 and 4 against it. After the five-wave impulse comes an A-B-C correction. Three rules decide whether a count is valid.</p></aside>
+<figure class="textbild"><img src="bild-elliott-waves.jpg" alt="Elliott waves: five-wave impulse 1 to 5 followed by an A-B-C correction" width="720" height="405" loading="lazy"><figcaption>Elliott waves: five-wave impulse 1 to 5 followed by an A-B-C correction</figcaption></figure>
+<h2 id="the-structure-impulse-and-correction">The structure: impulse and correction</h2>
+<div class="tabelle"><table><thead><tr><th>Wave</th><th>Direction</th><th>Typical character</th></tr></thead><tbody><tr><td>1</td><td>with the trend</td><td>often weak, many still doubt the turn</td></tr><tr><td>2</td><td>against the trend</td><td>retraces a large part of wave 1, fear returns</td></tr><tr><td>3</td><td>with the trend</td><td>usually the longest and strongest, the crowd joins in</td></tr><tr><td>4</td><td>against the trend</td><td>often sideways and choppy</td></tr><tr><td>5</td><td>with the trend</td><td>the last push, often with fading momentum</td></tr><tr><td>A, B, C</td><td>against the trend</td><td>the correction of the whole impulse</td></tr></tbody></table></div>
+<p>The waves are <strong>fractal</strong>: each wave consists of smaller waves of the same kind. Wave 1 of a large impulse is itself made of five smaller waves, a correction of three smaller ones.</p>
+<h2 id="the-three-rules-that-must-never-be-broken">The three rules that must never be broken</h2>
+<ol><li><strong>Wave 2 never retraces more than 100% of wave 1.</strong> If the price falls below the start of wave 1, the count is wrong.</li><li><strong>Wave 3 is never the shortest</strong> of waves 1, 3 and 5.</li><li><strong>Wave 4 does not overlap the price territory of wave 1</strong> in a normal impulse.</li></ol>
+<p>Everything else, such as typical lengths and shapes, is a guideline, not a rule.</p>
+<h2 id="elliott-and-fibonacci">Elliott and Fibonacci</h2>
+<p>Elliott practitioners often measure waves with <a href="fibonacci-retracement.html">Fibonacci ratios</a>:</p>
+<div class="tabelle"><table><thead><tr><th>Relationship</th><th>Typical value</th></tr></thead><tbody><tr><td>Wave 2 retraces wave 1</td><td>50% to 61.8%</td></tr><tr><td>Wave 3 compared with wave 1</td><td>about 161.8% or more</td></tr><tr><td>Wave 4 retraces wave 3</td><td>about 38.2%</td></tr><tr><td>Wave C compared with wave A</td><td>about 100% or 161.8%</td></tr></tbody></table></div>
+<p>These values are tendencies, not laws. They help to estimate zones where a wave might end, which can then be combined with <a href="support-and-resistance.html">support and resistance</a>.</p>
+<h2 id="corrective-patterns">Corrective patterns</h2>
+<p>Corrections are harder to count than impulses. The most common forms:</p>
+<ul><li><strong>Zigzag (5-3-5):</strong> a sharp correction in which wave C falls clearly below wave A.</li><li><strong>Flat (3-3-5):</strong> a sideways correction in which wave C ends at about the level of wave A.</li><li><strong>Triangle (3-3-3-3-3):</strong> a narrowing sideways phase, often in wave 4 or wave B.</li></ul>
+<h2 id="criticism-why-wave-counts-are-controversial">Criticism: why wave counts are controversial</h2>
+<ul><li><strong>Subjective:</strong> two analysts often count the same chart differently, and both counts can respect the rules.</li><li><strong>Constant recounting:</strong> if the market does not do what the count expects, it is often simply relabelled. That makes the theory hard to test.</li><li><strong>Little evidence:</strong> there is no robust scientific proof that wave counts predict prices better than chance.</li></ul>
+<p>Used sensibly, Elliott waves are a way to structure a chart and to define where a scenario is wrong, for example below the start of wave 1. That point is where the <a href="glossary.html#stop-loss">stop-loss</a> belongs.</p>
+<h2 id="practise-elliott-waves-in-inquestly">Practise Elliott waves in InQuestly</h2>
+<p>In InQuestly, Elliott waves are part of the course Fibonacci &amp; Elliott in InQuestly Pro, with lessons on the wave principle, the three rules, corrective patterns and Fibonacci ratios. In the Elliott trainer, also part of Pro, you count waves on practice charts, check the rules and determine the next wave. Free of charge, the course Chart analysis &amp; patterns explains the basics such as trends and <a href="chart-patterns.html">chart patterns</a>.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<details><summary>What is Elliott wave theory in simple terms?</summary><p>A theory that markets move in five waves with the trend and three waves against it, driven by the alternating optimism and pessimism of investors.</p></details>
+<details><summary>What are the three rules of Elliott wave theory?</summary><p>Wave 2 never retraces more than all of wave 1, wave 3 is never the shortest of waves 1, 3 and 5, and wave 4 does not overlap the price territory of wave 1.</p></details>
+<details><summary>Which Elliott wave is the strongest?</summary><p>Usually wave 3. It is often the longest wave and must never be the shortest of the three impulse waves.</p></details>
+<details><summary>What is an A-B-C correction?</summary><p>The three-wave countermovement that follows a five-wave impulse. Wave A moves against the trend, B is a partial rebound, and C completes the correction.</p></details>
+<details><summary>Does Elliott wave theory work?</summary><p>It can help to structure a chart, but wave counts are subjective and often revised. There is no robust evidence that it predicts prices reliably.</p></details>
+<details><summary>Who invented Elliott wave theory?</summary><p>Ralph Nelson Elliott, an American accountant, in the 1930s. He published it in 1938 as The Wave Principle.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Stock market quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Test yourself:</b> stock market quiz in your browser, 2 minutes</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  <section class="quellen" aria-label="Sources"><h2>Sources and last updated</h2><ul><li>Ralph Nelson Elliott: The Wave Principle, 1938</li><li>A. J. Frost and Robert R. Prechter: Elliott Wave Principle, 1978</li></ul><p>Last updated: 20 December 2026.</p></section>
+  <aside class="autor">
+  <img src="../../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> develops InQuestly, an app for learning the stock market without real money. This blog explains the basics in plain English, with examples. <a href="about.html">How the articles are made</a></p>
+</aside>
+  <p class="hinweis-klein">This article is for education only and is not investment advice. Examples are simplified and ignore taxes and fees.</p>
+  <aside class="cta">
+  <img src="../../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Practise instead of just reading</h2>
+  <p>In <strong>InQuestly</strong> you learn things like this in 5 minutes a day: short lessons with quizzes, chart training and forecasts against friends, with no real money.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Download on the App Store</a> <span class="klein">Free for iPhone, with in-app purchases</span></div>
+</aside>
+  <section class="mehr"><h2>Read next</h2><ul><li><a href="technical-analysis.html">Technical Analysis for Beginners: What It Is and How It Works</a></li><li><a href="support-and-resistance.html">Support and Resistance Explained: How to Find and Trade the Zones</a></li><li><a href="moving-average.html">Moving Averages Explained: SMA, EMA and the 200-Day Moving Average</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../quiz.html">Stock market quiz</a><a href="../../blog/elliott-wellen.html" hreflang="de" lang="de">Deutsch</a>
+</div></footer>
+</body>
+</html>

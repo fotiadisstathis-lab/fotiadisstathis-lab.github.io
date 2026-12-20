@@ -181,7 +181,7 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="../"><img src="../../icon-180.png" alt="" width="34" height="34">InQuestly</a>
-  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
+  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="../quiz.html">Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
 </div></header>
 <main>
 <article class="wrap artikel">
@@ -206,12 +206,12 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <h2 id="an-example-over-three-days">An example over three days</h2>
 <div class="tabelle"><table><thead><tr><th>Day</th><th>Open</th><th>High</th><th>Low</th><th>Close</th><th>Candle</th></tr></thead><tbody><tr><td>Monday</td><td>$100</td><td>$104</td><td>$99</td><td>$103</td><td>Green, big body ($3), short wicks</td></tr><tr><td>Tuesday</td><td>$103</td><td>$103.50</td><td>$98</td><td>$99</td><td>Red, big body ($4), short upper wick</td></tr><tr><td>Wednesday</td><td>$99</td><td>$100</td><td>$95</td><td>$99.60</td><td>Green, small body ($0.60), long lower wick ($4)</td></tr></tbody></table></div>
 <p>How to read the three days:</p>
-<ul><li><strong>Monday:</strong> buyers control the day, and the price closes near the high.</li><li><strong>Tuesday:</strong> sellers take over and push the price down to just above the low of the day.</li><li><strong>Wednesday:</strong> the price falls to $95, but buyers bring it almost all the way back. This shape, with a small body at the top and a long lower wick, is called a <a href="candlestick-patterns.html#1-hammer">hammer</a>. After a decline it can signal a turn.</li></ul>
+<ul><li><strong>Monday:</strong> buyers control the day, and the price closes near the high.</li><li><strong>Tuesday:</strong> sellers take over and push the price down to just above the low of the day.</li><li><strong>Wednesday:</strong> the price falls to $95, but buyers bring it almost all the way back. This shape, with a small body at the top and a long lower wick, is called a <a href="hammer-candlestick.html">hammer</a>. After a decline it can signal a turn.</li></ul>
 <h2 id="which-timeframe-should-you-use">Which timeframe should you use?</h2>
 <p>A candle can cover any period: one minute, one hour, one day or one week. The same price history looks completely different depending on the timeframe. The daily candles of one trading week (usually five for stocks) add up to one weekly candle: the open of the first trading day, the close of the last, plus the highest high and the lowest low of the week.</p>
 <p>For beginners, <strong>daily candles</strong> work best. They are calm enough to recognise patterns and still show enough movement. Minute and hourly charts produce many more apparent signals, and many of them are just noise.</p>
 <h2 id="what-a-row-of-candles-tells-you">What a row of candles tells you</h2>
-<ul><li><strong>Many big green bodies:</strong> buyers have the upper hand, an uptrend.</li><li><strong>Bodies getting smaller within a trend:</strong> momentum is fading. Watch for a <a href="candlestick-patterns.html#3-doji">doji</a> or other signs of a reversal.</li><li><strong>Long wicks at the same level:</strong> the price was rejected there several times, often at <a href="glossary.html#support">support</a> or <a href="glossary.html#resistance">resistance</a>.</li><li><strong>Gaps between two candles:</strong> the price jumped, for example after news. More in the glossary entry <a href="glossary.html#gap">gap</a>.</li></ul>
+<ul><li><strong>Many big green bodies:</strong> buyers have the upper hand, an uptrend.</li><li><strong>Bodies getting smaller within a trend:</strong> momentum is fading. Watch for a <a href="doji-candlestick.html">doji</a> or other signs of a reversal.</li><li><strong>Long wicks at the same level:</strong> the price was rejected there several times, often at <a href="support-and-resistance.html">support or resistance</a>.</li><li><strong>Gaps between two candles:</strong> the price jumped, for example after news. More in the glossary entry <a href="glossary.html#gap">gap</a>.</li></ul>
 <p>Recurring shapes made of one to three candles are covered in <a href="candlestick-patterns.html">The 8 most important candlestick patterns</a>, and bigger formations over weeks in <a href="chart-patterns.html">Chart patterns</a>.</p>
 <h2 id="common-beginner-mistakes">Common beginner mistakes</h2>
 <ul><li><strong>Overrating a single candle.</strong> Meaning only comes from the context of trend and price zones.</li><li><strong>Mixing up wick and body.</strong> The body shows the open and the close, the wicks only the extremes.</li><li><strong>Forgetting the timeframe.</strong> A red daily candle can sit in the middle of a rising weekly chart.</li><li><strong>Wanting to trade every pattern.</strong> Even if you recognise a pattern, set your risk and your stop first. How to do that is shown in <a href="paper-trading.html">Paper trading: 10 exercises</a>.</li></ul>
@@ -225,7 +225,9 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <details><summary>Why are candlestick charts better than line charts?</summary><p>A line only connects the closing prices. A candle also shows the open, high and low, and therefore how hard-fought a period was.</p></details>
 <details><summary>What does OHLC stand for?</summary><p>Open, high, low and close. Every candle is drawn from these four values.</p></details>
   </div>
-  
+  <aside class="quizbox" aria-label="Stock market quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Test yourself:</b> stock market quiz in your browser, 2 minutes</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
   <section class="quellen" aria-label="Sources"><h2>Sources and last updated</h2><ul><li>Steve Nison: Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991</li><li>StockCharts ChartSchool: Introduction to Candlesticks (accessed December 2026)</li></ul><p>Last updated: 19 December 2026.</p></section>
   <aside class="autor">
   <img src="../../icon-180.png" alt="" width="48" height="48" loading="lazy">
@@ -238,11 +240,11 @@ html:has(.abc) { scroll-padding-top: 140px; }
   <p>In <strong>InQuestly</strong> you learn things like this in 5 minutes a day: short lessons with quizzes, chart training and forecasts against friends, with no real money.</p>
   <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Download on the App Store</a> <span class="klein">Free for iPhone, with in-app purchases</span></div>
 </aside>
-  <section class="mehr"><h2>Read next</h2><ul><li><a href="candlestick-patterns.html">Candlestick Patterns for Beginners: The 8 Most Important Candlesticks</a></li><li><a href="chart-patterns.html">Chart Patterns: The 7 Most Important Formations Explained Simply</a></li><li><a href="how-to-start-investing.html">How to Start Investing: A Step-by-Step Guide for Beginners</a></li></ul></section>
+  <section class="mehr"><h2>Read next</h2><ul><li><a href="technical-analysis.html">Technical Analysis for Beginners: What It Is and How It Works</a></li><li><a href="support-and-resistance.html">Support and Resistance Explained: How to Find and Trade the Zones</a></li><li><a href="moving-average.html">Moving Averages Explained: SMA, EMA and the 200-Day Moving Average</a></li></ul></section>
 </article>
 </main>
 <footer class="foot"><div class="wrap">
-  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../../blog/kerzenchart-lesen.html" hreflang="de" lang="de">Deutsch</a>
+  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../quiz.html">Stock market quiz</a><a href="../../blog/kerzenchart-lesen.html" hreflang="de" lang="de">Deutsch</a>
 </div></footer>
 </body>
 </html>

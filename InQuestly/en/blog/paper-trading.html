@@ -181,7 +181,7 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="../"><img src="../../icon-180.png" alt="" width="34" height="34">InQuestly</a>
-  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
+  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="../quiz.html">Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
 </div></header>
 <main>
 <article class="wrap artikel">
@@ -194,7 +194,7 @@ html:has(.abc) { scroll-padding-top: 140px; }
   <nav class="inhalt" aria-label="Contents"><b>Contents</b><ol><li><a href="#three-ways-to-practise-trading-without-money">Three ways to practise trading without money</a></li><li><a href="#10-exercises-with-answers">10 exercises with answers</a></li><li><a href="#how-to-practise-sensibly-a-four-week-plan">How to practise sensibly: a four-week plan</a></li><li><a href="#typical-mistakes-when-practising">Typical mistakes when practising</a></li><li><a href="#practise-trading-with-inquestly">Practise trading with InQuestly</a></li></ol></nav>
   <figure class="appbild"><img src="bild-paper-trading.jpg" alt="Forecasts in InQuestly are scored with real closing prices, without real money." width="540" height="1174" loading="lazy"><figcaption>Forecasts in InQuestly are scored with real closing prices, without real money.</figcaption></figure>
   <div class="text">
-<p>In videos, trading looks easy: open a chart, draw a line, buy. In reality, small details such as the spread, the order type and the position size decide whether a mistake costs you $20 or $2,000. The good news: you can practise exactly those details without any money at all.</p>
+<p>In videos, trading looks easy: open a chart, draw a line, buy. In reality, small details such as the spread, the order type and the <a href="position-sizing.html">position size</a> decide whether a mistake costs you $20 or $2,000. The good news: you can practise exactly those details without any money at all.</p>
 <aside class="hinweis"><p>Most private traders lose money. In India, 87.7% of the 7.86 million individuals who traded equity futures and options made a loss in the 2025/26 financial year (SEBI study, August 2026). Practice does not guarantee success, but it makes beginner mistakes cheap.</p></aside>
 <h2 id="three-ways-to-practise-trading-without-money">Three ways to practise trading without money</h2>
 <div class="tabelle"><table><thead><tr><th>Way</th><th>What you practise</th><th>Limit</th></tr></thead><tbody><tr><td>Demo account at a broker</td><td>The order screen, order types, how a trade runs</td><td>Play money does not feel real, and fills are often too smooth</td></tr><tr><td>Paper trading</td><td>Writing down your own trades with fixed rules and reviewing them</td><td>Needs discipline, nobody checks your mistakes</td></tr><tr><td>Learning app with exercises</td><td>Knowledge, calculations, pattern recognition, quick decisions</td><td>No free trading, you train individual skills</td></tr></tbody></table></div>
@@ -216,7 +216,7 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <p>You hold a stock at $100 and your stop-loss is at $90. Bad news comes out overnight and the stock opens at $80. What happens? And what about a stop-limit order (stop $90, limit $88)?</p>
 <p><strong>Answer:</strong> The stop-loss turns into a market order and sells at around $80, not $90. The stop-limit order is triggered too, but at $80 it finds no buyer willing to pay at least $88. You keep holding the stock. Why such <a href="glossary.html#gap">gaps</a> happen: news often comes out while the market is closed.</p>
 <h3>Exercise 5: The risk-reward ratio</h3>
-<p>Entry $100, stop $95, target $115. What is the <a href="glossary.html#risk-reward-ratio">risk-reward ratio</a>?</p>
+<p>Entry $100, stop $95, target $115. What is the <a href="risk-reward-ratio.html">risk-reward ratio</a>?</p>
 <p><strong>Answer:</strong> The risk is $5 and the potential reward $15. 15 ÷ 5 = 3, so the ratio is 3:1.</p>
 <h3>Exercise 6: Position size</h3>
 <p>Your capital is $10,000 and you risk 1% per trade. Entry $20, stop $18. How many shares do you buy?</p>
@@ -250,7 +250,9 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <details><summary>How many traders lose money?</summary><p>Most of them. According to SEBI, 87.7% of individual traders in Indian equity futures and options made a loss in the 2025/26 financial year.</p></details>
 <details><summary>Is InQuestly a trading simulator?</summary><p>No. InQuestly is a learning app with lessons, quizzes and chart games on reconstructed price paths. There is no free buying and selling with play money.</p></details>
   </div>
-  
+  <aside class="quizbox" aria-label="Stock market quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Test yourself:</b> stock market quiz in your browser, 2 minutes</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
   <section class="quellen" aria-label="Sources"><h2>Sources and last updated</h2><ul><li>Securities and Exchange Board of India (SEBI): study on profits and losses of individual traders in equity derivatives, FY22 to FY26 (published August 2026)</li></ul><p>Last updated: 19 December 2026.</p></section>
   <aside class="autor">
   <img src="../../icon-180.png" alt="" width="48" height="48" loading="lazy">
@@ -263,11 +265,11 @@ html:has(.abc) { scroll-padding-top: 140px; }
   <p>In <strong>InQuestly</strong> you learn things like this in 5 minutes a day: short lessons with quizzes, chart training and forecasts against friends, with no real money.</p>
   <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Download on the App Store</a> <span class="klein">Free for iPhone, with in-app purchases</span></div>
 </aside>
-  <section class="mehr"><h2>Read next</h2><ul><li><a href="stock-market-game.html">Stock Market Game: How to Practise Investing for Free</a></li><li><a href="learn-trading.html">How to Learn Trading: A Beginner’s Guide to Practising Without Risk</a></li><li><a href="how-to-start-investing.html">How to Start Investing: A Step-by-Step Guide for Beginners</a></li></ul></section>
+  <section class="mehr"><h2>Read next</h2><ul><li><a href="stock-market-game.html">Stock Market Game: How to Practise Investing for Free</a></li><li><a href="can-you-predict-stock-prices.html">Can You Predict Stock Prices? What Forecasts Can and Cannot Do</a></li><li><a href="learn-trading.html">How to Learn Trading: A Beginner’s Guide to Practising Without Risk</a></li></ul></section>
 </article>
 </main>
 <footer class="foot"><div class="wrap">
-  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../../blog/trading-ueben.html" hreflang="de" lang="de">Deutsch</a>
+  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../quiz.html">Stock market quiz</a><a href="../../blog/trading-ueben.html" hreflang="de" lang="de">Deutsch</a>
 </div></footer>
 </body>
 </html>

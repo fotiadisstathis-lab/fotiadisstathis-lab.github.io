@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Money Concepts (SMC) Explained for Beginners | InQuestly</title>
+<meta name="description" content="What are smart money concepts (SMC)? Liquidity, liquidity grabs, order blocks, fair value gaps, break of structure and change of character explained simply, plus a critical look.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/en/blog/smart-money-concepts.html">
+<link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/blog/smart-money-concepts.html">
+<link rel="alternate" hreflang="en" href="https://fotiadisapps.de/InQuestly/en/blog/smart-money-concepts.html">
+<link rel="alternate" hreflang="x-default" href="https://fotiadisapps.de/InQuestly/en/blog/smart-money-concepts.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="InQuestly">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/en/blog/smart-money-concepts.html">
+<meta property="og:title" content="Smart Money Concepts (SMC) Explained for Beginners | InQuestly">
+<meta property="og:description" content="What are smart money concepts (SMC)? Liquidity, liquidity grabs, order blocks, fair value gaps, break of structure and change of character explained simply, plus a critical look.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/en/blog/og-smart-money-concepts.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg"><link rel="apple-touch-icon" href="../../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/en/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../../inapp.js" defer></script>
+<style>
+@font-face { font-family: "IQ Nunito"; src: url("../../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Smart Money Concepts Explained: Liquidity, Order Blocks and Fair Value Gaps", "description": "What are smart money concepts (SMC)? Liquidity, liquidity grabs, order blocks, fair value gaps, break of structure and change of character explained simply, plus a critical look.", "datePublished": "2026-12-20T12:00:00+01:00", "dateModified": "2026-12-20T12:00:00+01:00", "inLanguage": "en", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/en/blog/og-smart-money-concepts.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/en/blog/smart-money-concepts.html", "keywords": "smart money concepts, SMC trading, smart money concepts explained, liquidity grab, liquidity sweep, order block, fair value gap, FVG, break of structure, BOS, change of character, CHoCH, market structure shift, ICT concepts, institutional trading", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/en/blog/about.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/en/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/en/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Smart Money Concepts Explained: Liquidity, Order Blocks and Fair Value Gaps", "item": "https://fotiadisapps.de/InQuestly/en/blog/smart-money-concepts.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are smart money concepts?", "acceptedAnswer": {"@type": "Answer", "text": "A set of trading ideas that try to read the traces of large investors on the chart, mainly through liquidity, market structure, order blocks and fair value gaps."}}, {"@type": "Question", "name": "What is a liquidity grab?", "acceptedAnswer": {"@type": "Answer", "text": "A short move beyond an obvious high or low that triggers the stops there, followed by a quick reversal. Classic chart analysis calls it a bull trap or bear trap."}}, {"@type": "Question", "name": "What is an order block?", "acceptedAnswer": {"@type": "Answer", "text": "In SMC, the last opposite candle before a strong move. Traders expect the price to return to this zone later."}}, {"@type": "Question", "name": "What is a fair value gap?", "acceptedAnswer": {"@type": "Answer", "text": "A three-candle pattern in which the wicks of the first and third candle do not overlap, leaving an imbalance that many traders expect to be filled."}}, {"@type": "Question", "name": "What is the difference between BOS and CHoCH?", "acceptedAnswer": {"@type": "Answer", "text": "A break of structure confirms the existing trend. A change of character breaks the structure against the trend and can be a first sign of a reversal."}}, {"@type": "Question", "name": "Do smart money concepts work?", "acceptedAnswer": {"@type": "Answer", "text": "They can give structure to a trading plan, but there is no robust evidence that they beat the market after costs. Many ideas are classic chart analysis with new names."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="../quiz.html">Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Breadcrumbs"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Trading &amp; risk</p>
+  <h1>Smart Money Concepts Explained: Liquidity, Order Blocks and Fair Value Gaps</h1>
+  <p class="meta">By Stathis Fotiadis, 20 December 2026. 5 min read.</p>
+  <p class="meta">Also available in: <a href="../../blog/smart-money-concepts.html" hreflang="de" lang="de">Deutsch</a></p>
+  <p class="lead">Smart money concepts are hugely popular on social media. Behind the jargon are some useful ideas about liquidity and market structure, and quite a few old ideas with new names. What the terms mean and where to stay critical.</p>
+  <nav class="inhalt" aria-label="Contents"><b>Contents</b><ol><li><a href="#liquidity-where-the-stops-are">Liquidity: where the stops are</a></li><li><a href="#liquidity-grab-the-stop-hunt">Liquidity grab: the stop hunt</a></li><li><a href="#market-structure-bos-and-choch">Market structure: BOS and CHoCH</a></li><li><a href="#order-blocks-and-fair-value-gaps">Order blocks and fair value gaps</a></li><li><a href="#a-typical-smc-setup">A typical SMC setup</a></li><li><a href="#stay-critical">Stay critical</a></li><li><a href="#practise-smart-money-and-liquidity-in-inquestly">Practise smart money and liquidity in InQuestly</a></li></ol></nav>
+  <figure class="appbild"><img src="bild-smart-money-concepts.jpg" alt="The pattern library in InQuestly: bull trap, bear trap and other traps, each with an explanation." width="540" height="1168" loading="lazy"><figcaption>The pattern library in InQuestly: bull trap, bear trap and other traps, each with an explanation.</figcaption></figure>
+  <div class="text">
+<p><strong>Smart money concepts</strong> (SMC) are a collection of trading ideas that assume large, well-informed market participants, the “smart money”, leave traces on the chart. The terms became popular through social media and trading courses, many of them building on the teachings of a trader known as ICT (Inner Circle Trader). The core idea: big players need <strong>liquidity</strong>, and they find it where many small traders have placed their stops.</p>
+<aside class="hinweis"><p>In short: SMC look at where stops cluster, how the price takes them out and how market structure changes afterwards. Many of the ideas are not new. They go back to Wyckoff, supply and demand zones and classic gaps.</p></aside>
+<h2 id="liquidity-where-the-stops-are">Liquidity: where the stops are</h2>
+<p>Many traders place their stop-losses in obvious places: just below a clear low, just above a clear high or below equal lows. These clusters of stop orders are called <strong>liquidity</strong>. When the price reaches them, a wave of market orders is triggered, which large investors can use to fill their own big orders.</p>
+<h2 id="liquidity-grab-the-stop-hunt">Liquidity grab: the stop hunt</h2>
+<p>A <strong>liquidity grab</strong> (also called a liquidity sweep or stop hunt) is a short move beyond a clear high or low that triggers the stops there, followed by a quick reversal. Classic chart analysis calls the same thing a <a href="glossary.html#bull-trap">bull trap</a> or <a href="glossary.html#bear-trap">bear trap</a>, and Wyckoff called it a <a href="wyckoff-method.html">spring or upthrust</a>.</p>
+<h2 id="market-structure-bos-and-choch">Market structure: BOS and CHoCH</h2>
+<div class="tabelle"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>Break of structure (BOS)</td><td>the price breaks the last high in an uptrend (or the last low in a downtrend): the trend continues</td></tr><tr><td>Change of character (CHoCH)</td><td>the price breaks the last low in an uptrend (or the last high in a downtrend): a first sign that the trend may turn</td></tr><tr><td>Market structure shift (MSS)</td><td>a change of character with a strong move, often right after a liquidity grab</td></tr></tbody></table></div>
+<p>This is classic <a href="technical-analysis.html">Dow theory</a> with new labels: an uptrend consists of higher highs and higher lows, and it ends when that sequence breaks.</p>
+<h2 id="order-blocks-and-fair-value-gaps">Order blocks and fair value gaps</h2>
+<ul><li><strong>Order block:</strong> the last opposite candle before a strong move, for example the last red candle before a sharp rise. SMC traders expect the price to return to this zone later, because large orders are said to be waiting there. That is close to the classic idea of a demand or supply zone.</li><li><strong>Fair value gap (FVG):</strong> a three-candle pattern in which the wicks of the first and third candle do not overlap, leaving an “imbalance” in the middle. Many SMC traders expect the price to come back and fill it. It is a close relative of the classic <a href="price-gaps.html">price gap</a>.</li></ul>
+<h2 id="a-typical-smc-setup">A typical SMC setup</h2>
+<ol><li>In a downtrend, the price sweeps below an obvious low and triggers the stops there (liquidity grab).</li><li>It quickly turns up and breaks the last lower high (change of character).</li><li>The trader waits for a pullback into the order block or the fair value gap left by the move up.</li><li>Entry there, with the <a href="glossary.html#stop-loss">stop-loss</a> below the low of the sweep, and a target at the next liquidity above.</li></ol>
+<p>That is a structured plan. Whether it works depends, as always, on the win rate, the <a href="risk-reward-ratio.html">risk-reward ratio</a> and discipline.</p>
+<h2 id="stay-critical">Stay critical</h2>
+<ul><li><strong>Old ideas, new names:</strong> much of SMC is classic chart analysis, Wyckoff and supply and demand, renamed. That is not bad in itself, but it is not a secret method of the banks.</li><li><strong>Hindsight:</strong> on a finished chart, every sweep and every order block looks obvious. In real time, there are many candidates, and many fail.</li><li><strong>No evidence:</strong> there are no robust studies showing that SMC setups beat the market after costs.</li><li><strong>Marketing:</strong> many SMC courses promise a lot. Serious sources talk about losing trades, risk per trade and drawdowns.</li></ul>
+<h2 id="practise-smart-money-and-liquidity-in-inquestly">Practise smart money and liquidity in InQuestly</h2>
+<p>In InQuestly, the lesson Smart money &amp; liquidity in the course Pro methods explains liquidity grabs, order blocks, fair value gaps and market structure shifts, including a section on staying critical. The course is part of InQuestly Pro, as are the Wyckoff lessons it builds on. Free of charge, the course Chart analysis &amp; patterns explains trends, support, resistance and price gaps.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<details><summary>What are smart money concepts?</summary><p>A set of trading ideas that try to read the traces of large investors on the chart, mainly through liquidity, market structure, order blocks and fair value gaps.</p></details>
+<details><summary>What is a liquidity grab?</summary><p>A short move beyond an obvious high or low that triggers the stops there, followed by a quick reversal. Classic chart analysis calls it a bull trap or bear trap.</p></details>
+<details><summary>What is an order block?</summary><p>In SMC, the last opposite candle before a strong move. Traders expect the price to return to this zone later.</p></details>
+<details><summary>What is a fair value gap?</summary><p>A three-candle pattern in which the wicks of the first and third candle do not overlap, leaving an imbalance that many traders expect to be filled.</p></details>
+<details><summary>What is the difference between BOS and CHoCH?</summary><p>A break of structure confirms the existing trend. A change of character breaks the structure against the trend and can be a first sign of a reversal.</p></details>
+<details><summary>Do smart money concepts work?</summary><p>They can give structure to a trading plan, but there is no robust evidence that they beat the market after costs. Many ideas are classic chart analysis with new names.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Stock market quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Test yourself:</b> stock market quiz in your browser, 2 minutes</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  
+  <aside class="autor">
+  <img src="../../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> develops InQuestly, an app for learning the stock market without real money. This blog explains the basics in plain English, with examples. <a href="about.html">How the articles are made</a></p>
+</aside>
+  <p class="hinweis-klein">This article is for education only and is not investment advice. Examples are simplified and ignore taxes and fees.</p>
+  <aside class="cta">
+  <img src="../../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Practise instead of just reading</h2>
+  <p>In <strong>InQuestly</strong> you learn things like this in 5 minutes a day: short lessons with quizzes, chart training and forecasts against friends, with no real money.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Download on the App Store</a> <span class="klein">Free for iPhone, with in-app purchases</span></div>
+</aside>
+  <section class="mehr"><h2>Read next</h2><ul><li><a href="risk-reward-ratio.html">Risk-Reward Ratio Explained: How to Calculate It and Why It Matters</a></li><li><a href="position-sizing.html">Position Sizing Explained: How Many Shares Should You Buy?</a></li><li><a href="learn-trading.html">How to Learn Trading: A Beginner’s Guide to Practising Without Risk</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../quiz.html">Stock market quiz</a><a href="../../blog/smart-money-concepts.html" hreflang="de" lang="de">Deutsch</a>
+</div></footer>
+</body>
+</html>

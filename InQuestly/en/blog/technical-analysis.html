@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Technical Analysis for Beginners: A Simple Guide | InQuestly</title>
+<meta name="description" content="What is technical analysis? The core ideas, the toolbox from trends and support to patterns and indicators, technical vs fundamental analysis, and what it can and cannot do.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/en/blog/technical-analysis.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="InQuestly">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/en/blog/technical-analysis.html">
+<meta property="og:title" content="Technical Analysis for Beginners: A Simple Guide | InQuestly">
+<meta property="og:description" content="What is technical analysis? The core ideas, the toolbox from trends and support to patterns and indicators, technical vs fundamental analysis, and what it can and cannot do.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/en/blog/og-technical-analysis.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg"><link rel="apple-touch-icon" href="../../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/en/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../../inapp.js" defer></script>
+<style>
+@font-face { font-family: "IQ Nunito"; src: url("../../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Technical Analysis for Beginners: What It Is and How It Works", "description": "What is technical analysis? The core ideas, the toolbox from trends and support to patterns and indicators, technical vs fundamental analysis, and what it can and cannot do.", "datePublished": "2026-12-20T12:00:00+01:00", "dateModified": "2026-12-20T12:00:00+01:00", "inLanguage": "en", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/en/blog/og-technical-analysis.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/en/blog/technical-analysis.html", "keywords": "technical analysis, technical analysis for beginners, what is technical analysis, chart analysis, stock chart analysis, how to read stock charts, technical vs fundamental analysis, technical indicators, trend, support and resistance, chart patterns, candlestick patterns, Dow theory, does technical analysis work", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/en/blog/about.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/en/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/en/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Technical Analysis for Beginners: What It Is and How It Works", "item": "https://fotiadisapps.de/InQuestly/en/blog/technical-analysis.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is technical analysis in simple terms?", "acceptedAnswer": {"@type": "Answer", "text": "The study of price charts to find trends, zones where prices turned before and patterns. Traders use it to plan entries, exits and stop-losses."}}, {"@type": "Question", "name": "Does technical analysis really work?", "acceptedAnswer": {"@type": "Answer", "text": "No method predicts prices reliably, and many signals fail. Technical analysis helps you trade with a plan and a defined risk, which matters more than any single signal."}}, {"@type": "Question", "name": "What is the difference between technical and fundamental analysis?", "acceptedAnswer": {"@type": "Answer", "text": "Technical analysis studies price and volume to judge buyer and seller behaviour. Fundamental analysis studies a company’s figures, such as profit and debt, to judge what it is worth."}}, {"@type": "Question", "name": "What should beginners learn first in technical analysis?", "acceptedAnswer": {"@type": "Answer", "text": "How to read candlestick charts, how to identify a trend and how to mark support and resistance. Indicators and patterns come after that."}}, {"@type": "Question", "name": "Which timeframe is best for beginners?", "acceptedAnswer": {"@type": "Answer", "text": "Daily and weekly charts. They contain less noise than intraday charts and leave you time to think."}}, {"@type": "Question", "name": "What are the most popular technical indicators?", "acceptedAnswer": {"@type": "Answer", "text": "Moving averages, the RSI, the MACD, Bollinger Bands and volume. They are best used together with the chart itself, not instead of it."}}, {"@type": "Question", "name": "Can you learn technical analysis without risking money?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Practice charts, paper trading and learning apps let you train your eye and your rules before any real money is involved."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="../quiz.html">Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Breadcrumbs"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Chart analysis</p>
+  <h1>Technical Analysis for Beginners: What It Is and How It Works</h1>
+  <p class="meta">By Stathis Fotiadis, 20 December 2026. 6 min read.</p>
+  <p class="lead">Technical analysis reads price charts to judge trends, zones and turning points. What its core ideas are, which tools belong to it, how it differs from fundamental analysis and where its limits are.</p>
+  <nav class="inhalt" aria-label="Contents"><b>Contents</b><ol><li><a href="#the-three-core-ideas">The three core ideas</a></li><li><a href="#the-toolbox">The toolbox</a></li><li><a href="#a-simple-order-for-reading-a-chart">A simple order for reading a chart</a></li><li><a href="#timeframes-same-tools-different-speed">Timeframes: same tools, different speed</a></li><li><a href="#technical-vs-fundamental-analysis">Technical vs fundamental analysis</a></li><li><a href="#does-technical-analysis-work">Does technical analysis work?</a></li><li><a href="#common-beginner-mistakes">Common beginner mistakes</a></li><li><a href="#learn-technical-analysis-in-inquestly">Learn technical analysis in InQuestly</a></li></ol></nav>
+  <figure class="appbild"><img src="bild-technical-analysis.jpg" alt="Lesson card “The trend” from the lesson Trends &amp; zones in the free course Chart analysis &amp; patterns in InQuestly." width="540" height="1168" loading="lazy"><figcaption>Lesson card “The trend” from the lesson Trends &amp; zones in the free course Chart analysis &amp; patterns in InQuestly.</figcaption></figure>
+  <div class="text">
+<p><strong>Technical analysis</strong> is the study of price charts. Instead of asking what a company is worth, it asks how buyers and sellers are behaving: is the price trending, where has it turned before, and is the move gaining or losing strength? Traders use it to plan entries, exits and stop-losses. Investors use it, if at all, to time purchases a little better.</p>
+<aside class="hinweis"><p>In short: technical analysis looks at price, volume and time to find trends, zones and patterns. It does not predict the future. It helps you make decisions with a plan and a defined risk.</p></aside>
+<h2 id="the-three-core-ideas">The three core ideas</h2>
+<p>Most of technical analysis goes back to Charles Dow, a co-founder of the Wall Street Journal, and his ideas from around 1900, known today as Dow theory:</p>
+<ol><li><strong>The price reflects what is known.</strong> News, expectations and fears show up in buying and selling, and therefore in the chart.</li><li><strong>Prices move in trends.</strong> A trend tends to continue until it clearly ends. In an uptrend, the price makes higher highs and higher lows.</li><li><strong>Behaviour repeats.</strong> Fear and greed have not changed, so similar situations often produce similar chart pictures.</li></ol>
+<p>Each of these ideas is debatable, and markets are often more random than the chart suggests. But they explain why so many traders look at the same lines.</p>
+<h2 id="the-toolbox">The toolbox</h2>
+<div class="tabelle"><table><thead><tr><th>Tool</th><th>What it shows</th><th>Learn more</th></tr></thead><tbody><tr><td>Candlestick chart</td><td>open, high, low and close of each period</td><td><a href="how-to-read-candlestick-charts.html">How to read candlestick charts</a></td></tr><tr><td>Trend</td><td>the direction of the market</td><td><a href="moving-average.html">Moving averages</a></td></tr><tr><td>Support and resistance</td><td>zones where buyers or sellers stepped in before</td><td><a href="support-and-resistance.html">Support and resistance</a></td></tr><tr><td>Chart patterns</td><td>formations such as head and shoulders or triangles</td><td><a href="chart-patterns.html">Chart patterns</a></td></tr><tr><td>Candlestick patterns</td><td>signals from one to three candles</td><td><a href="candlestick-patterns.html">Candlestick patterns</a></td></tr><tr><td>Indicators</td><td>momentum, overbought phases, volatility</td><td><a href="rsi-indicator.html">RSI</a>, <a href="macd-indicator.html">MACD</a>, <a href="bollinger-bands.html">Bollinger Bands</a></td></tr><tr><td>Volume</td><td>how much is traded, and so how much conviction is behind a move</td><td><a href="glossary.html#volume">Glossary: volume</a></td></tr></tbody></table></div>
+<figure class="textbild"><img src="bild-chart-triangles.jpg" alt="Three triangle patterns: ascending, descending and symmetrical, with their trend lines" width="720" height="405" loading="lazy"><figcaption>Three triangle patterns: ascending, descending and symmetrical, with their trend lines</figcaption></figure>
+<h2 id="a-simple-order-for-reading-a-chart">A simple order for reading a chart</h2>
+<ol><li><strong>Zoom out first.</strong> Look at the weekly or daily chart before the hourly one. The bigger trend usually wins.</li><li><strong>Name the trend.</strong> Higher highs and higher lows, lower highs and lower lows, or a sideways range?</li><li><strong>Mark the zones.</strong> Where did the price turn several times? Those are your support and resistance areas.</li><li><strong>Look for a reason to act.</strong> A breakout, a pattern or a candle signal at one of your zones.</li><li><strong>Plan the exit before the entry.</strong> Where are you wrong? Set the stop there and size the position so the loss stays small. See <a href="position-sizing.html">Position sizing</a>.</li></ol>
+<h2 id="timeframes-same-tools-different-speed">Timeframes: same tools, different speed</h2>
+<p>The same methods work on a 5-minute chart and on a weekly chart. The shorter the timeframe, the more noise and the more false signals. A daily chart shows one candle per trading day and suits swing traders and investors. Day traders use intraday charts, but most beginners do better starting with daily and weekly charts.</p>
+<h2 id="technical-vs-fundamental-analysis">Technical vs fundamental analysis</h2>
+<div class="tabelle"><table><thead><tr><th></th><th>Technical analysis</th><th>Fundamental analysis</th></tr></thead><tbody><tr><td>Question</td><td>how are buyers and sellers behaving?</td><td>what is the company worth?</td></tr><tr><td>Data</td><td>price, volume, time</td><td>revenue, profit, debt, cash flow</td></tr><tr><td>Typical tools</td><td>trends, zones, patterns, indicators</td><td>P/E ratio, margins, balance sheet</td></tr><tr><td>Time horizon</td><td>days to months</td><td>months to years</td></tr><tr><td>Typical users</td><td>traders</td><td>long-term investors</td></tr></tbody></table></div>
+<p>The two do not exclude each other. Many investors pick companies with <a href="glossary.html#fundamental-analysis">fundamental analysis</a>, for example with the <a href="pe-ratio.html">P/E ratio</a>, and use the chart only to see whether the market currently agrees.</p>
+<h2 id="does-technical-analysis-work">Does technical analysis work?</h2>
+<p>Honestly: it depends on what you expect. No pattern and no indicator predicts prices reliably. Many signals fail, and academic research is divided on whether chart signals beat the market after costs. What technical analysis does well is give you structure: a clear reason to enter, a clear point where you are wrong and a way to keep losses small.</p>
+<aside class="hinweis"><p>Most private traders lose money. In India, 87.7% of individuals who traded equity futures and options made a loss in the 2025/26 financial year (SEBI study, August 2026). Learn and practise without real money first.</p></aside>
+<h2 id="common-beginner-mistakes">Common beginner mistakes</h2>
+<ul><li><strong>Too many indicators.</strong> Five indicators that measure the same thing do not make a signal more reliable.</li><li><strong>Seeing patterns everywhere.</strong> If you look hard enough, every chart contains a triangle. Only patterns at important zones matter.</li><li><strong>Ignoring the bigger trend.</strong> A buy signal against a strong downtrend fails more often.</li><li><strong>No stop-loss.</strong> The best setup is worthless if one loss wipes out ten gains. See <a href="risk-reward-ratio.html">Risk-reward ratio</a>.</li></ul>
+<h2 id="learn-technical-analysis-in-inquestly">Learn technical analysis in InQuestly</h2>
+<p>The course Chart analysis &amp; patterns in InQuestly is free forever. Eight lessons cover candles, trends and zones, reversal and continuation patterns, a first look at indicators, timeframes, price gaps, and price targets and stops, each with a quiz. In the free games, you apply it right away: in “Bull or bear?” you swipe charts as bullish or bearish, and in the Pattern detective you spot formations. The practice charts are modelled, and no real money is involved at any point. A step-by-step plan for traders is in <a href="learn-trading.html">Learn trading</a>.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<details><summary>What is technical analysis in simple terms?</summary><p>The study of price charts to find trends, zones where prices turned before and patterns. Traders use it to plan entries, exits and stop-losses.</p></details>
+<details><summary>Does technical analysis really work?</summary><p>No method predicts prices reliably, and many signals fail. Technical analysis helps you trade with a plan and a defined risk, which matters more than any single signal.</p></details>
+<details><summary>What is the difference between technical and fundamental analysis?</summary><p>Technical analysis studies price and volume to judge buyer and seller behaviour. Fundamental analysis studies a company’s figures, such as profit and debt, to judge what it is worth.</p></details>
+<details><summary>What should beginners learn first in technical analysis?</summary><p>How to read candlestick charts, how to identify a trend and how to mark support and resistance. Indicators and patterns come after that.</p></details>
+<details><summary>Which timeframe is best for beginners?</summary><p>Daily and weekly charts. They contain less noise than intraday charts and leave you time to think.</p></details>
+<details><summary>What are the most popular technical indicators?</summary><p>Moving averages, the RSI, the MACD, Bollinger Bands and volume. They are best used together with the chart itself, not instead of it.</p></details>
+<details><summary>Can you learn technical analysis without risking money?</summary><p>Yes. Practice charts, paper trading and learning apps let you train your eye and your rules before any real money is involved.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Stock market quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Test yourself:</b> stock market quiz in your browser, 2 minutes</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  <section class="quellen" aria-label="Sources"><h2>Sources and last updated</h2><ul><li>Securities and Exchange Board of India (SEBI): study on profits and losses of individual traders in equity derivatives in FY 2025/26 (published August 2026)</li></ul><p>Last updated: 20 December 2026.</p></section>
+  <aside class="autor">
+  <img src="../../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> develops InQuestly, an app for learning the stock market without real money. This blog explains the basics in plain English, with examples. <a href="about.html">How the articles are made</a></p>
+</aside>
+  <p class="hinweis-klein">This article is for education only and is not investment advice. Examples are simplified and ignore taxes and fees.</p>
+  <aside class="cta">
+  <img src="../../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Practise instead of just reading</h2>
+  <p>In <strong>InQuestly</strong> you learn things like this in 5 minutes a day: short lessons with quizzes, chart training and forecasts against friends, with no real money.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Download on the App Store</a> <span class="klein">Free for iPhone, with in-app purchases</span></div>
+</aside>
+  <section class="mehr"><h2>Read next</h2><ul><li><a href="candlestick-patterns.html">Candlestick Patterns for Beginners: The 8 Most Important Candlesticks</a></li><li><a href="chart-patterns.html">Chart Patterns: The 7 Most Important Formations Explained Simply</a></li><li><a href="support-and-resistance.html">Support and Resistance Explained: How to Find and Trade the Zones</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../quiz.html">Stock market quiz</a><a href="../../blog/" hreflang="de" lang="de">Deutsch</a>
+</div></footer>
+</body>
+</html>
