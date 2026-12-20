@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fotiadisapps.de/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fotiadisapps.de/InQuestly/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/quiz.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/presse.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/schule.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/support.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://fotiadisapps.de/InQuestly/en/support.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/support.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/impressum.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://fotiadisapps.de/InQuestly/en/imprint.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.1</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/imprint.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.1</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/haftungsausschluss.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/blog/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/blog/ueber-uns.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
@@ -52,4 +52,18 @@
   <url><loc>https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://fotiadisapps.de/InQuestly/blog/trading-lernen.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/about.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/glossary.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/learn-investing-app.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

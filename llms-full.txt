@@ -4348,3 +4348,2051 @@ Der Preis für geliehenes Geld, meist in Prozent pro Jahr. Sparer erhalten Zinse
 ### Zinseszins
 
 Zinsen, die auf bereits erhaltene Zinsen anfallen, weil diese mit angelegt bleiben. Dadurch wächst ein Vermögen nicht gleichmäßig, sondern mit der Zeit immer schneller. Der Effekt ist umso größer, je länger das Geld angelegt bleibt. Ausführlich: https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html
+
+## English version
+
+All English guides and the stock market glossary from https://fotiadisapps.de/InQuestly/en/blog/ as plain text, plus facts and frequently asked questions about the iPhone app InQuestly. All content is for education only and is not investment advice.
+
+## Facts about the InQuestly app (English)
+
+- What it is: a learning app for stock market beginners. It offers short lessons (about 5 minutes a day), chart games, daily forecasts and forecast duels against friends.
+- Scope:
+  - 16 courses with 122 lessons, from "What is a stock?" to ETFs, savings plans, financial ratios, chart analysis, options and strategies.
+  - 17 games and trainers, 96 chart and candlestick patterns.
+- Free:
+  - 4 courses with 32 lessons, including "Investing 101" with savings plans and ETFs.
+  - 5 trainers, forecasts and duels.
+  - 4 new lessons every day (8 with Pro).
+  - No ads, not even in the free version.
+- InQuestly Pro: all courses and trainers, double learning pace and unlimited energy. In the US $8.99 a month, $44.99 a year (first month free) or $119.99 once; in the UK £8.99, £44.99 or £99.99. Prices vary by country.
+- No risk:
+  - No real money, no brokerage account, no broker and no investment advice.
+  - The practice charts are reconstructed. Forecasts are scored with real closing prices.
+- Data:
+  - No account needed. Progress is stored on the iPhone and in your own iCloud.
+  - Usage analytics only run with consent.
+- Platform and language: iPhone only (iOS), there is no Android version. English and German, age rating 4+.
+
+## Frequently asked questions about the app (English)
+
+**Is InQuestly investment advice?** No. InQuestly teaches how the stock market and trading work. We don't give buy or sell recommendations. Investing involves risk, up to the loss of all the money you invest.
+
+**Is InQuestly a trading app or a broker?** No. InQuestly is a learning app. You can't buy or sell securities in it and you don't need a brokerage account. All exercises run without real money.
+
+**Do I need to sign up?** No. InQuestly works without an account or email address. Your progress stays on your iPhone and in your iCloud.
+
+**Is InQuestly available for Android?** At the moment, InQuestly is only available for iPhone (iOS).
+
+**Do I need a brokerage account or real money?** No. All exercises work with points and practice charts. Real money is never involved.
+
+**Are the charts real?** For pattern exercises, InQuestly generates practice charts. Case studies and backtests use price paths modelled on publicly known historical data: highs, lows and outcome are accurate, the individual daily prices are simulated. Forecast duels are scored with real daily closing prices (Marketstack; currencies: ECB reference rates); indices, commodities and cryptocurrencies via exchange-traded funds. If you like, a live chart from TradingView shows the current price.
+
+**What is free and what does it cost?** Four courses with 32 lessons, five trainers and the forecast duel are free forever. You get 4 new lessons a day, 8 with Pro. There are no ads. Everything else is part of Pro, and you can try the yearly plan free for one month. Your progress is always kept.
+
+**Who is InQuestly for?** For beginners who finally want to understand the stock market, and for more advanced learners who want to practise chart analysis, options and professional methods step by step. It also suits school students: no real money and no account.
+
+**What are coins for?** You earn coins with lessons, missions, league promotions and streaks. You can swap them for energy, streak shields, the weekend amulet, double QP or avatars. If you want to collect faster, you can buy coin packs in the App Store. There are no loot boxes.
+
+**How does the forecast duel work?** You write a price forecast in one sentence, pick the time frame and target and send it to a friend. On the deadline, InQuestly checks it against the real price and reports the result. It's about points and bragging rights: no real money, no stakes.
+
+**How do duels work?** You play first – a chart duel with 20 charts, a knowledge duel or a stock tip round – and send your friend a link. They play exactly the same round and send their result back. If the link doesn't open, they enter the code from the message in the app under “Accept a challenge” (for example “ABC123-17”). No account and no Game Center needed: InQuestly only uses Game Center for leaderboards. No real money, no stakes.
+
+**What data do you store?** Your progress stays on your iPhone and in your own iCloud; there is no account. Only if you agree in the app do we record how you use it: with a random ID, without your name and without your IP address. You can switch this off at any time in Settings. The app shows no ads. Details are in the privacy policy.
+
+## Bull vs Bear Market: What Bullish and Bearish Really Mean
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+Category: Getting started. Published on 19 December 2026.
+
+The bull stands for rising prices, the bear for falling ones. What the terms mean exactly, when a drop counts as a bear market, how often markets fall and where the images come from.
+
+Few stock market terms are as well known as **bull and bear**. The bull stands for rising prices and confidence, the bear for falling prices and caution. A popular way to remember it: the bull thrusts its horns up, the bear swipes its paws down.
+
+### Where do the terms come from?
+
+Nobody knows for sure. The best-known explanation leads to London in the early 18th century. A proverb warned against selling the bear’s skin before you have caught the bear. Traders who sold shares they did not yet own, hoping to buy them back cheaper later, were therefore called “bearskin jobbers”. They won when prices fell. The bull came a little later as the counterpart for those who bet on rising prices.
+
+### Bullish and bearish
+
+If you are **bullish**, you expect rising prices, for example for a stock, an index or the whole market. If you are **bearish**, you expect falling prices. The terms describe an expectation, not a certainty. On charts, people talk about bullish or bearish signals, for example in [candlestick patterns](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html) or [chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html).
+
+### Bull market, bear market and correction
+
+| Term | Meaning | Common rule of thumb |
+|---|---|---|
+| Bull market | Lasting uptrend | Rise of at least 20% from the last low |
+| Correction | Setback within a trend | Drop of 10 to 20% from the high |
+| Bear market | Lasting downtrend | Drop of at least 20% from the last high |
+
+These limits are conventions, not laws of nature. Still, they help you put moves into perspective: not every slide is a bear market straight away.
+
+### Four examples from recent history
+
+| Period | S&P 500 close, from → to | Drop |
+|---|---|---|
+| Financial crisis, Oct 2007 to Mar 2009 | 1,565.15 → 676.53 | about −57% |
+| Covid crash, Feb to Mar 2020 | 3,386.15 → 2,237.40 | −33.9% |
+| Inflation and rate hikes, Jan to Oct 2022 | 4,796.56 → 3,577.03 | −25.4% |
+| Tariff shock, Feb to Apr 2025 | 6,144.15 → 4,982.77 | −18.9% |
+
+- **Financial crisis:** a classic bear market that lasted a year and a half.
+- **Covid crash 2020:** the S&P 500 lost about a third in just over a month. Shortly afterwards, a new bull market began.
+- **2022:** a slow bear market. The index only closed at a new record again on 19 January 2024, at 4,839.81.
+- **2025:** on closing prices, the drop stopped just short of the 20% mark, so by the rule of thumb it was a deep correction. During the trading day, the index was briefly down more than 20%. The example shows how arbitrary the line is.
+
+All four examples show that bear markets can drag on or be over very quickly. That can rarely be predicted. This is why investors plan their risk in advance, for example with the [position size](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#position-size) or a long [investment horizon](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#investment-horizon).
+
+### How often do markets fall?
+
+More often than many beginners think. In 26 of the 98 calendar years from 1928 to 2025, the S&P 500 ended the year lower, even with dividends included. The worst years were 1931 at −43.84% and 2008 at −36.55%. Over the whole period, the index still grew by an average of 10.02% a year, according to the data of Aswath Damodaran (NYU Stern, January 2026). Falling years are part of investing, and they are no exception. More on this in [How to start investing](https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html).
+
+### Spotting bull and bear markets on a chart
+
+- **Uptrend:** price makes higher highs and higher lows.
+- **Downtrend:** price makes lower highs and lower lows.
+- **Trend filter:** many investors also watch the 200-day line. If price is above a rising line, that points to a bull market; below a falling one, more to a bear market. How this line is calculated is explained in the glossary under [moving average](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#moving-average).
+
+### Bull traps and bear traps
+
+- **Bull trap:** price seems to break out upward, for example above [resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#resistance), but falls back shortly afterwards. Anyone who bet on the breakout is caught in the trap.
+- **Bear trap:** the counterpart. Price seems to fall below [support](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support) and then turns back up.
+
+Both traps often form at important levels. This is also why patterns such as the [double top](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html#2-double-top-and-double-bottom) need confirmation before they count.
+
+### What this means for beginners
+
+Nobody knows in advance when a bear market starts or ends. If you invest for the long term in a broadly diversified [ETF](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#etf), you do not need to know, as long as you will not need the money for a long time and can sit out declines. If you trade short term, on the other hand, you should know before every trade where you will get out if the market moves against you. The basics are covered in [Learn trading: 7 steps](https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html).
+
+### The bull on Wall Street
+
+In Lower Manhattan, near Wall Street, stands the bronze “Charging Bull” by the artist Arturo Di Modica. He installed it in 1989, and it has become one of the best-known symbols of the stock market. In Frankfurt, too, bronze figures of a bull and a bear stand in front of the stock exchange. They show the constant struggle between buyers and sellers.
+
+### Bull or bear? Practise it as a game
+
+In the free game “Bull or bear?” in InQuestly, you see a formation or a candlestick pattern and swipe: bullish or bearish? After every round, you get the explanation why. That trains your eye for charts, with no real money. More about learning through play is in [Stock market game and simulator apps](https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html).
+
+### Frequently asked questions
+
+**What does bull mean in the stock market?** The bull stands for rising prices and optimistic investors. If you are bullish, you expect prices to rise.
+
+**What does bear mean in the stock market?** The bear stands for falling prices and cautious investors. If you are bearish, you expect prices to fall.
+
+**When is it a bear market?** Usually after a drop of at least 20% from the last high. That is a rule of thumb, not a fixed definition.
+
+**What is the difference between a correction and a bear market?** A correction is a shorter setback of about 10 to 20%. A bear market is a lasting downtrend of at least 20%.
+
+**How long do bear markets last?** Very differently. The S&P 500 fell for about a year and a half from 2007 to 2009, while the Covid crash in 2020 took just over a month from the high to the low.
+
+**Where do the terms bull and bear come from?** The best-known explanation leads to London in the early 18th century: traders who sold shares they did not yet own were called “bearskin jobbers”, after a proverb about selling the bear’s skin too early. The bull was added as the counterpart.
+
+**What is a bull trap?** An apparent upside breakout that fails shortly afterwards. Anyone who bet on the breakout runs into losses. The counterpart is called a bear trap.
+
+Sources: S&P Dow Jones Indices, S&P 500 closing levels: 9 October 2007 and 9 March 2009; 19 February and 23 March 2020; 3 January and 12 October 2022, record close on 19 January 2024; 19 February and 8 April 2025; Aswath Damodaran, NYU Stern: Historical Returns on Stocks, Bonds and Bills, 1928–2025 (updated January 2026); Merriam-Webster: origin of “bear” and “bull” in the stock market sense (London, early 18th century)
+
+## Learn Investing with an App: How to Choose the Right One
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/learn-investing-app.html
+Category: Getting started. Published on 19 December 2026.
+
+A good learning app turns investing knowledge into a daily habit. This checklist shows what to look for before you choose one.
+
+Many people want to understand investing on the side: on the train, in a lunch break, on the sofa in the evening. A phone is ideal for that, if the app really explains things and lets you practise. The problem: “stock market app” can mean very different things. Some apps want you to trade, some only show prices, and only a few actually teach you anything.
+
+### Four kinds of stock market apps
+
+| Type of app | What it is for | Who it suits | Real money? |
+|---|---|---|---|
+| Learning app | Understand and practise terms, charts and strategies | Beginners and anyone who wants to go deeper | No |
+| Simulator (paper trading) | Buy and sell with virtual money | People who want to test trading decisions | No |
+| Brokerage app | Buy and sell stocks, ETFs and funds | People who want to invest and know the basics | Yes |
+| Market data and news app | Follow prices, watchlists and news | People who already invest | No |
+
+If you are just starting, you need a learning app first. A brokerage app is a tool for trading. It hardly explains why a price rises or falls, and it often earns money when you place orders. A simulator lets you try things out, but without explanations you mainly learn by trial and error. More on that in [Stock market game](https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html) and [Paper trading](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html).
+
+### Checklist: how to recognise a good learning app
+
+1. **It explains instead of just showing.** Short lessons with examples, sketches and charts, one idea per screen.
+2. **You practise straight away.** A quiz after each lesson and chart training with an explanation after every answer.
+3. **No real money.** Mistakes cost nothing, so you learn without pressure, including from wrong decisions.
+4. **It is independent.** No commission on your orders and no push to buy particular products.
+5. **It builds step by step.** From the first term to charts, financial ratios and strategies, with repetition.
+6. **It keeps you going.** Daily goals, streaks and leagues help you stick with it. Five minutes a day beat two hours once a month.
+7. **The costs are clear.** What is free forever, what does a subscription cost, and is there a one-time purchase?
+8. **Privacy is respected.** Do you need an account? Is your data tracked for advertising?
+
+### What should be free
+
+The basics should not sit behind a paywall. Before you download, check whether you get more than one trial lesson without a subscription. A good app lets you get far enough to judge whether learning there suits you. Only deeper topics such as strategies, options or case studies need to cost money.
+
+### Who a learning app is for
+
+- **Beginners** who want to start investing, or already do, and want to understand what they are doing. The order to learn it in is in [How to start investing](https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html).
+- **Chart-curious people** who watch trading videos and want to read charts themselves before risking money. More in [How to learn trading](https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html).
+- **Students and young adults:** short sessions fit between two appointments. There is a lot to catch up on: in the 2026 TIAA Institute–GFLEC Personal Finance Index, Gen Z adults in the US answered only 38% of the questions correctly.
+- **Advanced learners** who want to close gaps, for example in financial ratios, [chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html) or [candlestick patterns](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html).
+
+### What an app cannot replace
+
+A learning app does not replace your own decisions or investment advice. Losses feel different with real money than in a game. Costs, taxes and your personal situation come on top. An app can prepare you for that, but it cannot take it off your hands.
+
+### How InQuestly works
+
+InQuestly is a learning app for iPhone that turns the stock market into a game:
+
+- **16 courses with 122 lessons,** from “What is a stock?” to chart analysis, financial ratios, options and strategies. Each lesson takes about five minutes and ends with a quiz.
+- **Free forever:** four courses with 32 lessons (Stock market basics, Investing 101, Chart analysis & patterns, Fundamentals & key metrics), plus games such as “Bull or bear?”, the Pattern detective and Market charts.
+- **Forecast duels with friends,** scored with real closing prices, without real money.
+- **No account needed:** your progress is stored on your iPhone and in your iCloud.
+- **No ads,** not even in the free version.
+- **Pro** unlocks all courses and trainers, such as candlestick patterns, strategies and case studies from real markets. In the US it costs $8.99 a month, $44.99 a year with a free first month or $119.99 once; in the UK £8.99, £44.99 or £99.99. The price shown in the app before you buy is what counts.
+
+### Frequently asked questions
+
+**Is there an app to learn investing?** Yes. Learning apps such as InQuestly explain terms, charts and strategies in short lessons and let you practise without real money.
+
+**Can you really learn stocks with an app?** Yes, if the app explains things and offers exercises with feedback. What matters most is short, regular sessions over several weeks.
+
+**Is there a free app to learn the stock market?** Many learning apps have a free part. In InQuestly, four courses with 32 lessons and several games are free forever.
+
+**Do I need a brokerage account for a learning app?** No. To learn, you need neither a brokerage account nor money. You only open an account when you really want to invest.
+
+**Is there an app to learn trading?** Yes. InQuestly explains chart analysis, risk and strategies and trains you with chart games, without real money. The strategy courses are part of Pro.
+
+**Is InQuestly available on Android?** At the moment InQuestly is only available for iPhone.
+
+Sources: TIAA Institute and GFLEC: Personal Finance Index 2026 (survey of 3,602 US adults, January 2026); InQuestly prices: App Store, December 2026
+
+## The Stock Market for Beginners: 7 Steps to Understand Stocks
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html
+Category: Getting started. Published on 19 December 2026.
+
+You want to understand what happens on the stock market without risking money straight away? These 7 steps take you from the first term to your first chart.
+
+If you understand the stock market, you make better decisions with your own money, even if you never buy a single share yourself. The good news: you do not need a finance degree. You need the right order and a bit of practice. That is exactly how the learning path in InQuestly is built.
+
+### 1. Learn the basic terms
+
+Before charts or strategies, four terms should be clear:
+
+- **Stock (share):** a small piece of ownership in a company. When the company becomes more valuable, the share price usually rises too.
+- **Index:** a basket of many stocks that measures a market, for example the S&P 500 with around 500 large US companies or the FTSE 100 with the 100 largest companies listed in London.
+- **ETF:** an exchange-traded fund that usually tracks an index. With a single purchase you own a small slice of many companies.
+- **Dividend:** the part of its profit that a company pays out to its shareholders.
+
+### 2. Understand how a price is formed
+
+A share price is not a fixed price. It is the result of supply and demand. Buyers say what they are willing to pay (the **bid**), sellers say what they want (the **ask**). The gap between the two is the **spread**, a hidden cost in every trade.
+
+The main order types follow from this. A **market order** buys immediately at the next available price. A **limit order** only buys at your chosen price or better. A **stop order** only becomes active once the price reaches a level you set.
+
+### 3. Put risk in context
+
+Prices move, sometimes a lot. Three ideas help to put that in context:
+
+- **Swings are normal:** even broad indices lose a lot in a crisis. In the COVID crash of 2020 the S&P 500 fell by about 34% in just over a month, from 3,386 points on 19 February to 2,237 points on 23 March.
+- **Diversification lowers risk:** if you own one stock, you depend on one company. A broad index spreads the risk across hundreds.
+- **Time matters:** money you need in two years should be handled differently from money you will not touch for twenty. How to invest for the long run is covered in [How to start investing](https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html).
+
+> Losses are possible, and with single stocks they can mean losing everything you put in. Learning the stock market is above all learning how to handle risk.
+
+### 4. Know your costs
+
+Costs look small but grow huge over many years. A simplified example with $10,000, 30 years and a return of 7% a year before costs:
+
+| Yearly costs | Value after 30 years |
+|---|---|
+| 0.2% (typical index ETF) | about $71,970 |
+| 1.2% (expensive fund) | about $54,270 |
+
+One percentage point of extra cost is worth about $17,700 here. So look at trading fees, the spread and a fund’s expense ratio.
+
+### 5. Learn to read charts
+
+A chart shows how a price has moved. For a start, three things are enough:
+
+- **Trend:** if the highs and lows keep rising, it is an uptrend; if they keep falling, a downtrend.
+- **Support and resistance:** zones where the price has turned several times before.
+- **Volume:** how many shares changed hands. Moves on high volume are considered more meaningful.
+
+Most charts today are candlestick charts. How to read a single candle is explained in [How to read candlestick charts](https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html). After that come [candlestick patterns](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html) and [chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html).
+
+### 6. Value companies
+
+A chart shows the price, but not whether a company is any good. That is what financial ratios are for:
+
+- **P/E ratio (price-to-earnings):** how many years of earnings you pay for a share.
+- **Free cash flow:** how much money is really left after all investments. Profits can be dressed up, cash hardly.
+- **Debt and moat:** how solidly a company is financed and whether it has a lasting advantage over its competitors.
+
+### 7. Practise before real money is involved
+
+Knowledge only sticks when you use it. Short, regular sessions work better than rare long ones; learning research calls this the spacing effect.
+
+That is what InQuestly is for: one lesson of about five minutes a day with a quiz, chart training such as “Bull or bear?” and forecasts that are scored with real closing prices, all without real money. What makes a good stock market game is covered in [Stock market game](https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html), and what to look for in a learning app in [How to learn investing with an app](https://fotiadisapps.de/InQuestly/en/blog/learn-investing-app.html). For quick definitions, use the [stock market glossary](https://fotiadisapps.de/InQuestly/en/blog/glossary.html).
+
+### Frequently asked questions
+
+**How long does it take to understand the stock market?** You can learn the basics in a few weeks if you practise regularly. Chart analysis and company valuation take longer. What matters is that you apply each term to real examples.
+
+**Do I need a lot of money to start?** No. You do not need any money to learn. Whether and when you invest later is a separate decision, not a requirement for learning.
+
+**Is learning the stock market the same as learning to trade?** No. Trading means short-term buying and selling with fixed rules for entry, stop and target. Many people invest for the long term instead, for example with ETFs. The basics are the same for both. More in [How to learn trading](https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html).
+
+**What is the difference between a stock and a share?** In everyday English they mean the same thing: a unit of ownership in a company. “Stocks” is more common in the US, “shares” in the UK.
+
+**Can I really learn the stock market with an app?** Yes, if it explains things instead of just showing prices. In InQuestly you get short lessons with quizzes, chart training and forecasts without real money. A checklist for choosing an app is in [How to learn investing with an app](https://fotiadisapps.de/InQuestly/en/blog/learn-investing-app.html).
+
+Sources: S&P 500 closing levels: 3,386.15 on 19 February 2020 and 2,237.40 on 23 March 2020 (S&P Dow Jones Indices); Cost example: own calculation, 7% a year before costs, 30 years
+
+## How to Start Investing: A Step-by-Step Guide for Beginners
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+Category: Investing. Published on 19 December 2026.
+
+Investing is not gambling, it is a craft. This guide shows the order in which to learn the basics, from the emergency fund to your first ETF savings plan.
+
+Investing means putting money to work today so that it can be worth more later. It sounds simple, but beginners often get the order wrong: they buy their first stock before they know how much risk they can carry. That gap is common. In the 2026 TIAA Institute–GFLEC Personal Finance Index, US adults answered only 47% of 28 personal finance questions correctly, and the questions about risk scored lowest, at 36%. This guide puts the basics in the order that makes them easiest to learn.
+
+### 1. Build the base first: emergency fund and expensive debt
+
+Before money goes into the stock market, you need a cash reserve for the unexpected. A common rule of thumb is three to six months of essential expenses in an easy-access savings account. Expensive debt such as credit card balances usually comes first too: hardly any investment reliably earns as much as that interest costs.
+
+### 2. Set a goal and a time horizon
+
+What is the money for, and when will you need it? Retirement in 30 years calls for a different approach than a car in two years. A simple rule: money you will definitely need in the next few years does not belong in shares.
+
+### 3. Understand return, risk and access
+
+No investment is very profitable, very safe and instantly available at the same time. A savings account is safe and accessible but earns little. Shares have delivered high returns over long periods, but they swing a lot along the way. This is what that looked like for the S&P 500 including dividends:
+
+| S&P 500 incl. dividends, 1928–2025 | Value |
+|---|---|
+| Average annual return (geometric) | 10.02% |
+| Years with a loss | 26 of 98 |
+| Worst year | 1931: −43.84% |
+| Worst year since 2000 | 2008: −36.55% |
+| The last four years | 2022: −18.04%, 2023: +26.06%, 2024: +24.88%, 2025: +17.78% |
+
+On top of that comes **inflation**: at 2% a year, money loses about 18% of its purchasing power in ten years. Not investing at all is a decision too, just one with a quieter loss.
+
+### 4. Spread your money: diversification and ETFs
+
+If you own a single stock, your money depends on the fate of one company. **Diversification** spreads the risk across many companies, sectors and countries. The easiest way to get it is an **ETF** (exchange-traded fund): a fund that trades on the stock exchange like a share and tracks an index such as the S&P 500 or the MSCI World. With one purchase you own a small slice of hundreds of companies.
+
+Index funds are hard to beat. According to S&P Dow Jones Indices, 79% of actively managed US large-cap funds did worse than the S&P 500 in 2025.
+
+Even a world ETF has clusters. The MSCI World only holds developed markets and is dominated by US shares; the MSCI ACWI adds emerging markets. Spreading across countries matters: Japan’s Nikkei 225 closed at 38,915.87 points on 29 December 1989 and only climbed above that level again in February 2024, more than 34 years later.
+
+### 5. Invest regularly and let compound interest work
+
+With a **savings plan**, you invest a fixed amount at regular intervals, for example every month. In the US this is often called automatic investing or dollar-cost averaging. You do not need to find the perfect moment, and when prices are low your money automatically buys more units.
+
+The real force is **compound interest**: returns earn returns of their own. A simplified example with $200 a month and an assumed 7% a year, before fees and taxes (monthly compounding at 7% ÷ 12, paid in at the end of each month):
+
+| Time | Paid in | Portfolio value (rounded) |
+|---|---|---|
+| 10 years | $24,000 | $34,600 |
+| 20 years | $48,000 | $104,200 |
+| 30 years | $72,000 | $244,000 |
+
+Between year 20 and year 30 the portfolio grows by more than in the 20 years before. That is why starting early pays off: if you start at 25 instead of 35 and invest $200 a month until 65, you pay in only $24,000 more but end up with about $525,000 instead of $244,000.
+
+> The 7% is an assumption for broad stock indices over long periods, not a promise. It is below the historical average in the table above, and single years can be deeply negative.
+
+### 6. Keep costs low
+
+Trading fees, spreads and a fund’s yearly charges (the expense ratio, in Europe called TER) look small but add up over decades. In the example above, $200 a month for 30 years at 7% grows to about $244,000. If 1% a year goes on costs and only 6% is left, you end up with about $200,900, roughly $43,000 less. Many broad index ETFs charge well under 0.5% a year.
+
+### 7. Use tax-advantaged accounts where you live
+
+Most countries reward long-term investing with special accounts, for example a Stocks and Shares ISA in the UK, a 401(k) or an IRA in the US, a TFSA or an RRSP in Canada, superannuation in Australia and KiwiSaver in New Zealand. Rules and limits change regularly, so check the official government website for your country before you decide.
+
+### 8. Stay calm when markets fall
+
+The hardest part is not the technique, it is behaviour. In a crash many investors sell out of fear, often close to the bottom. History helps to keep perspective: in the S&P 500 data since 1928, every 20-year period ended with a gain, the weakest being 1929 to 1948 at +2.37% a year. Ten years were not always enough, though: 5 of the 89 ten-year periods ended with a loss. Decide in advance how you will react to a fall of 20% or 30%. The article [Bull vs bear market](https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html) shows how deep and how long past downturns were.
+
+### How to learn investing step by step
+
+Learn in small portions and with exercises. In InQuestly, the free course “Investing 101” covers compound interest and savings plans, risk and diversification, ETFs and your first steps (account, costs and typical mistakes) in lessons of about five minutes, each with a quiz. Basic terms such as stock, index and order types are explained in [The stock market for beginners](https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html), and short definitions are in the [stock market glossary](https://fotiadisapps.de/InQuestly/en/blog/glossary.html).
+
+### Frequently asked questions
+
+**Is there an app to learn investing?** Yes. In InQuestly, the free course “Investing 101” explains savings plans, diversification and ETFs in lessons of about five minutes. What to look for in a learning app is covered in [How to learn investing with an app](https://fotiadisapps.de/InQuestly/en/blog/learn-investing-app.html).
+
+**How much money do I need to start investing?** Many brokers let you invest small monthly amounts, and some offer fractional shares. More important than the amount is having an emergency fund first and sticking with your plan.
+
+**Is investing the same as trading?** No. Investing is usually long-term and broadly diversified. Trading means buying and selling over short periods with fixed rules for entry, stop and target. More in [How to learn trading](https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html).
+
+**Are ETFs safe?** A fund’s assets are held separately from the provider, so they are protected if the provider goes bust. ETFs do not protect you from falling prices, though: when the market falls, the ETF falls with it.
+
+**When is the best time to start investing?** Nobody can predict it reliably. A savings plan takes the decision off your hands because you buy regularly at different prices.
+
+**What return can I expect from the stock market?** Nobody knows the future. From 1928 to 2025, the S&P 500 including dividends returned 10.02% a year on average, but 26 of those 98 years ended with a loss.
+
+Sources: Aswath Damodaran, NYU Stern: Historical Returns on Stocks, Bonds and Bills, 1928–2025 (updated January 2026); S&P Dow Jones Indices: SPIVA U.S. Scorecard, Year-End 2025; TIAA Institute and GFLEC: Personal Finance Index 2026 (survey of 3,602 US adults, January 2026); Nikkei 225 closing levels: 29 December 1989 and February 2024
+
+## Paper Trading: 10 Exercises to Practise Trading Without Real Money
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html
+Category: Practice. Published on 19 December 2026.
+
+If you want to learn trading, practise without real money first. Here are three ways to do it and ten exercises with answers, from reading a candle to the stop-loss and position size. Work each one out yourself, then check the answer.
+
+In videos, trading looks easy: open a chart, draw a line, buy. In reality, small details such as the spread, the order type and the position size decide whether a mistake costs you $20 or $2,000. The good news: you can practise exactly those details without any money at all.
+
+> Most private traders lose money. In India, 87.7% of the 7.86 million individuals who traded equity futures and options made a loss in the 2025/26 financial year (SEBI study, August 2026). Practice does not guarantee success, but it makes beginner mistakes cheap.
+
+### Three ways to practise trading without money
+
+| Way | What you practise | Limit |
+|---|---|---|
+| Demo account at a broker | The order screen, order types, how a trade runs | Play money does not feel real, and fills are often too smooth |
+| Paper trading | Writing down your own trades with fixed rules and reviewing them | Needs discipline, nobody checks your mistakes |
+| Learning app with exercises | Knowledge, calculations, pattern recognition, quick decisions | No free trading, you train individual skills |
+
+**Demo account:** many brokers offer an account with virtual money, often called a trading simulator. There you learn the order screen before you mistype with real money. The catch: you trade differently with $100,000 of play money than with $1,000 of your own, and orders are often filled more smoothly than in the real market.
+
+**Paper trading:** you write down entry, stop, target and position size as if you had really made the trade, and review it later. The name comes from the days when this was done with pen and paper. It costs nothing and is honest, as long as you record every trade, including the embarrassing ones.
+
+**Learning app:** instead of trading freely, you train the building blocks: reading candles, spotting patterns, calculating your stop and position size. That way you learn the rules before you apply them in paper trading.
+
+### 10 exercises with answers
+
+Work out each exercise yourself first, with a pen or a calculator. Only then read the answer.
+
+#### Exercise 1: Read a candle
+
+A daily candle has these values: open $100, high $108, low $97, close $105. What colour is it, and where are the body and the wicks?
+
+**Answer:** The candle is green because the close is above the open. The body runs from $100 to $105, the upper wick up to $108 and the lower wick down to $97. Buyers won the day but gave back some gains at the top. More in [How to read candlestick charts](https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html).
+
+#### Exercise 2: Calculate the spread
+
+The bid is $99.90 and the ask is $100.10. How big is the spread?
+
+**Answer:** $100.10 − $99.90 = $0.20, about 0.2% of the purchase price. If you buy and sell again immediately, you are already $0.20 per share down, before any fees.
+
+#### Exercise 3: Choose the right order type
+
+a) You want to buy a stock but pay no more than $50. b) You only want to buy once the price breaks out above $100. Which order type fits each case?
+
+**Answer:** a) A [limit order](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#limit-order) at $50: it is only filled at $50 or cheaper. b) A [buy stop](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#buy-stop) at $100: the order only becomes active when the price rises above that level.
+
+#### Exercise 4: A stop-loss and an overnight gap
+
+You hold a stock at $100 and your stop-loss is at $90. Bad news comes out overnight and the stock opens at $80. What happens? And what about a stop-limit order (stop $90, limit $88)?
+
+**Answer:** The stop-loss turns into a market order and sells at around $80, not $90. The stop-limit order is triggered too, but at $80 it finds no buyer willing to pay at least $88. You keep holding the stock. Why such [gaps](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap) happen: news often comes out while the market is closed.
+
+#### Exercise 5: The risk-reward ratio
+
+Entry $100, stop $95, target $115. What is the [risk-reward ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#risk-reward-ratio)?
+
+**Answer:** The risk is $5 and the potential reward $15. 15 ÷ 5 = 3, so the ratio is 3:1.
+
+#### Exercise 6: Position size
+
+Your capital is $10,000 and you risk 1% per trade. Entry $20, stop $18. How many shares do you buy?
+
+**Answer:** 1% of $10,000 is $100 of risk. Per share you risk $20 − $18 = $2. $100 ÷ $2 = 50 shares, so the position is worth $1,000. The [position size](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#position-size) comes from your risk and the stop distance, not from a gut feeling.
+
+#### Exercise 7: Expected value
+
+A strategy wins 40% of the time. Winners bring in $300 on average, losers cost $100 on average. Does it make money?
+
+**Answer:** 0.4 × $300 − 0.6 × $100 = $120 − $60 = +$60 per trade. Even with fewer than half of the trades winning, a strategy can make money if the gains are clearly larger than the losses. In practice, fees and spreads reduce the result.
+
+#### Exercise 8: The maths of losses
+
+One portfolio falls by 20%, another by 50%. What percentage gain does each need to get back to where it started?
+
+**Answer:** After −20% you need +25%, after −50% even +100%: $5,000 has to become $10,000 again. That is why protecting your capital comes before any idea for a profit.
+
+#### Exercise 9: A Fibonacci retracement
+
+A stock rises from $100 to $150. Where are the pullback levels at 38.2%, 50% and 61.8%?
+
+**Answer:** The move is $50. 38.2% gives $150 − $19.10 = $130.90, 50% gives $125 and 61.8% gives $150 − $30.90 = $119.10. Traders watch these [Fibonacci retracement](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#fibonacci-retracement) levels as possible zones where a pullback could end.
+
+#### Exercise 10: Measure trades in R
+
+You risk $200 per trade, which is 1R. Trade A makes a $500 profit, trade B is stopped out. What is the result in R?
+
+**Answer:** Trade A: $500 ÷ $200 = +2.5R. Trade B: −1R. Together +1.5R. Measured in R, you can compare trades regardless of the position size. That is the basis of a trading journal.
+
+### How to practise sensibly: a four-week plan
+
+1. **Week 1:** candles, order types and the spread. Repeat exercises 1 to 4 until you can do them without looking.
+2. **Week 2:** reading charts: trend, support and resistance and the most important [chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html).
+3. **Week 3:** risk: write down the stop, risk-reward ratio and position size for every practice trade, as in exercises 5 to 8.
+4. **From week 4:** paper trading with fixed rules and a journal. After about 50 practice trades you will see what works for you and what does not.
+
+Only then decide whether you want to trade with real money at all. Four weeks of practice are no proof that you are ready, but they show you where your mistakes are.
+
+### Typical mistakes when practising
+
+- **Only recording the winners.** A journal without losses is worthless.
+- **Trading huge positions with play money** that you would never take with your own money. Practise with an account size that fits you.
+- **Switching strategy after two losses.** Two trades say nothing, fifty say a lot more.
+- **Leaving out fees and the spread.** Especially with many small trades, they eat the profit.
+
+### Practise trading with InQuestly
+
+InQuestly is a learning app for iPhone. It is not a classic simulator in which you freely buy and sell: you train the skills you need for every trade.
+
+- **Free:** four courses, including Stock market basics and Chart analysis & patterns, with lesson cards and quizzes. Plus five trainers: Market charts, Bull or bear, Pattern detective, Blitz round and Mistake training. In the forecast duel you compete against friends with a price forecast, scored with real closing prices.
+- **Pro:** among other things the Trade planner, where you practise stop, target and position size, the Strategy backtest and the courses on candlestick patterns, indicators and risk management.
+
+The price paths in the trainers are reconstructed. You play for points, never for money. More games are described in [Stock market game](https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html).
+
+### Frequently asked questions
+
+**Can you practise trading without real money?** Yes. With a demo account at a broker, with paper trading or with a learning app that trains individual skills such as reading candles, setting a stop and calculating the position size.
+
+**What is paper trading?** You write down trades with entry, stop, target and position size as if you had made them, and review them later. It costs nothing but requires honesty when recording.
+
+**Is a demo account worth it?** Yes, to learn the order screen and order types. But it reproduces neither the emotions of real money nor every problem with order execution.
+
+**How long should you practise trading?** There is no fixed period. It makes sense to practise until the basics sit and a journal with many practice trades shows where your mistakes are.
+
+**How many traders lose money?** Most of them. According to SEBI, 87.7% of individual traders in Indian equity futures and options made a loss in the 2025/26 financial year.
+
+**Is InQuestly a trading simulator?** No. InQuestly is a learning app with lessons, quizzes and chart games on reconstructed price paths. There is no free buying and selling with play money.
+
+Sources: Securities and Exchange Board of India (SEBI): study on profits and losses of individual traders in equity derivatives, FY22 to FY26 (published August 2026)
+
+## Stock Market Game: How to Practise Investing for Free
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html
+Category: Practice. Published on 19 December 2026.
+
+You can learn the stock market by playing. Which kinds of stock market games exist, what makes a good one and why play money does not replace everything.
+
+Many people want to understand the stock market without risking real money straight away. That is what **stock market games** are for: you make decisions as you would on the real market, but mistakes cost nothing. It lowers the barrier and turns dry theory into something you actually enjoy.
+
+### Three kinds of stock market games
+
+| Type | How it works | Good for |
+|---|---|---|
+| Stock market simulator (virtual portfolio) | Trade with virtual money at current prices | Learning how orders and a portfolio work |
+| Competition | Teams or individuals compete with the same virtual starting capital | Motivation through a leaderboard |
+| Learning game | Short tasks about charts, terms and forecasts, with explanations | Building knowledge step by step |
+
+**Stock market simulators** are offered by many brokers, trading platforms and finance websites, often as a demo or paper trading account. You buy and sell with play money and watch how your portfolio develops. **Competitions** are popular in schools: in the US, the SIFMA Foundation’s The Stock Market Game has reached more than 24 million students since 1977. **Learning games** take a different route: instead of managing a portfolio, you solve many small tasks and get an explanation after every answer.
+
+### What makes a good stock market game app
+
+- **It explains instead of just counting.** A win in a game says little if you do not know why. Good games show you after every decision what the chart was telling you.
+- **It rewards knowledge, not luck.** Guessing the next jump in a price teaches you little. Tasks in which you have to recognise a pattern, a trend or a ratio teach you more.
+- **It shows risk.** Losses, costs and false signals are part of the real market. A game in which you only ever win prepares you badly.
+- **It keeps you going.** Short rounds, streaks and leagues help you stick with it. Regular practice beats one long evening.
+- **It starts without hurdles.** Ideally you can begin without an account, an email address or a brokerage account.
+
+### How to compare stock market games
+
+Which game is best depends on what you want to learn. These five questions help you compare stock market games, competitions and simulators:
+
+| Question | Why it matters |
+|---|---|
+| Do I need an account or an email address? | Without sign-up you can find out straight away whether the game suits you. |
+| Is there an explanation after each decision? | Only then do you learn why a price rose or fell. |
+| Are costs and risk shown? | Fees, spreads and losses are part of the real market. |
+| Can I compete against others? | Leaderboards, duels and competitions help you keep going. |
+| What is free and what costs extra? | Many games have a free part and a subscription. |
+
+For a school class, a competition with a fixed period works well. If you want to run a portfolio with play money, choose a simulator. If you want to understand charts, terms and risk, a learning game gets you there fastest.
+
+### A stock simulator without sign-up
+
+Many virtual portfolios and simulators ask you to register with an email address, and some even want a real brokerage account. For a first try that is an unnecessary hurdle. InQuestly works without an account: download the app, choose your goal and start. Your progress stays on your iPhone and in your iCloud.
+
+To be clear: InQuestly is not a classic simulator in which you freely buy and sell with play money. Instead of a virtual portfolio, it gives you tasks with explanations: reading charts, spotting patterns, making forecasts. If you want to try out orders and portfolio management, many brokers offer a demo account. Ten exercises that work without any account are in [Paper trading: 10 exercises](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html).
+
+### Stock market games for schools and teens
+
+For school classes, competitions such as The Stock Market Game are an established option. InQuestly is rated 4+ in the App Store and is meant for all ages, from school to university and beyond. With duels and the weekly challenge, groups can compete against each other.
+
+### Where stock market games reach their limits
+
+Play money feels different from real money. In a simulator it is easy to hold on to a losing position or to put everything on one stock. With their own savings, most people react more cautiously or more emotionally. On top come trading fees, spreads and taxes, which many games leave out.
+
+> A stock market game does not replace investment advice or your own checks. It is a training ground: you learn the rules here before real money is at stake.
+
+Be careful with products that feel like a game, such as CFDs and other leveraged products. They multiply gains and losses. In the EU and the UK, CFD providers must show retail clients what share of their accounts lose money, and that share is usually high.
+
+### How the stock market game in InQuestly works
+
+InQuestly combines short lessons with games, all without real money:
+
+- **Bull or bear?** You see a chart pattern or a candlestick pattern and swipe: bullish or bearish? Every round ends with an explanation. Free.
+- **Pattern detective:** spot formations such as head and shoulders or flags on the chart. Free, unlocked after the lesson “Reversal formations”.
+- **Market charts:** on reconstructed historical price paths, you estimate how the price moves over the next 20 days. Free.
+- **Daily call:** will the S&P 500, Bitcoin, gold or a stock such as Nvidia rise or fall by the next trading day? Forecasts are scored with real closing prices (for indices, Bitcoin and gold via the closing price of an ETF that tracks them).
+- **Duels with friends:** chart duel, knowledge duel, stock tip round and the forecast duel “Told you so!”, sent via a link.
+- **Weekly challenge and leagues:** the same tasks for everyone each week, and weekly leagues from Bronze to Legend.
+
+Which patterns you should know is explained in [Chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html) and [Candlestick patterns](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html).
+
+### Frequently asked questions
+
+**What is the best stock market game?** It depends on your goal. Competitions suit school classes, simulators suit practising orders with play money, and learning games suit building knowledge about charts and risk. Look for explanations, clear costs and a start without hurdles.
+
+**Is there a stock market game app?** Yes. There are simulator apps with a virtual portfolio and learning apps with games. InQuestly includes, for example, “Bull or bear?”, the Pattern detective and forecast duels with friends.
+
+**Is there a stock simulator without sign-up?** InQuestly works without an account or email address. Instead of free trading with play money, it offers tasks with explanations, chart games and forecasts.
+
+**What age is InQuestly suitable for?** InQuestly is rated 4+ in the App Store and is meant for all ages. The app shows no ads, and minors need their parents’ permission for purchases.
+
+**Are stock market games free?** Many simulators and learning games are free or have a free part. In InQuestly, for example, Bull or bear, the Pattern detective and four beginner courses are free.
+
+**Do you really learn something with a stock market simulator?** Yes, especially processes such as order types and managing a portfolio. To understand why a price rises or falls, you also need explanations, for example from short lessons.
+
+**Can you win real money in a stock market game?** Not in learning games and simulators, and that is intended: you should learn without pressure. Anyone who trades with real money carries real risk, up to losing everything they put in.
+
+**What is the difference between a stock market game and a trading app?** A trading app executes real orders with real money. A stock market game simulates decisions or tests your knowledge without any money changing hands.
+
+Sources: SIFMA Foundation: The Stock Market Game, programme information 2026 (more than 24 million students since 1977); European Securities and Markets Authority (ESMA) and UK Financial Conduct Authority (FCA): risk warning rules for CFDs sold to retail clients
+
+## Candlestick Patterns for Beginners: The 8 Most Important Candlesticks
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+Category: Chart analysis. Published on 19 December 2026.
+
+A single candle tells you how a trading day went. If you know the most important candlestick patterns, you spot shifts in sentiment earlier. With a chart for each pattern and a cheat sheet of all 34.
+
+Candlestick charts are the most popular way to show prices. Each candle sums up one period, for example one day. Certain shapes made of one, two or three candles appear again and again. These **candlestick patterns** show whether buyers or sellers are currently gaining the upper hand.
+
+### How to read a candle
+
+- **Body:** the area between the open and the close. Green (or white) means the price closed higher than it opened. Red (or black) means it closed lower.
+- **Wicks** (also called shadows): the lines above and below the body. They show the high and the low of the period.
+- **Long wicks** show that the price travelled far and was then pushed back.
+
+Step by step with an example: [How to read candlestick charts](https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html).
+
+> A candlestick pattern shows short-term sentiment. It only gains meaning in context: where in the trend does it appear? Is there important [support](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support) or [resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#resistance) nearby? How high is the volume?
+
+### The 8 patterns at a glance
+
+| Pattern | Candles | Signal | Where it counts |
+|---|---|---|---|
+| Hammer | 1 | Bullish | After a downtrend |
+| Shooting star | 1 | Bearish | After an uptrend |
+| Doji (with dragonfly and gravestone) | 1 | Indecision | At possible turning points |
+| Engulfing | 2 | Reversal | At the end of a trend |
+| Harami | 2 | Possible reversal, weaker | At the end of a trend |
+| Morning star | 3 | Bullish | After a downtrend |
+| Evening star | 3 | Bearish | After an uptrend |
+| Three white soldiers / three black crows | 3 | Strong move | As a reversal or confirmation |
+
+### 1. Hammer
+
+A small body at the top and a long lower wick, at least twice as long as the body. The price fell clearly during the day, but buyers pushed it almost back to where it started by the close. After a downtrend, that can signal a turn. The signal is usually only confirmed by a rising candle the next day. The same shape after an uptrend is called a **hanging man** and counts as a warning sign there.
+
+### 2. Shooting star
+
+The **shooting star** is the counterpart of the hammer: a small body at the bottom and a long upper wick. The price rose sharply, but sellers pushed it back down. After an uptrend, this is a warning sign. The same shape after a downtrend is called an **inverted hammer** and can be an early bullish signal.
+
+### 3. Doji
+
+In a **doji**, the open and the close are almost equal, so the body is just a line. Buyers and sellers are in balance. After a long trend, that can show fading strength.
+
+Two special forms: in a **dragonfly doji**, the open and close are at the high, with a long wick below. At the low of a downtrend it is a possible reversal signal that needs confirmation. In a **gravestone doji**, the open and close are at the low, with a long wick above. At the high of an uptrend it counts as a warning sign.
+
+### 4. Engulfing
+
+In an engulfing pattern, the body of the second candle completely covers the body of the first. A **bullish engulfing** forms after a downtrend: a small red candle is followed by a big green one. A **bearish engulfing** is the mirror image after an uptrend. The bigger the second candle and the higher the volume, the stronger the signal.
+
+### 5. Harami
+
+Harami means “pregnant” in Japanese: the second, small candle sits completely inside the body of the first, big one. The momentum of the trend is fading. The signal is weaker than an engulfing and almost always needs confirmation from the following candles.
+
+### 6. Morning star
+
+A three-candle pattern at the end of a downtrend: a long red candle is followed by a small candle, often with a gap down, that shows indecision. Then a long green candle closes well into the body of the first. Sellers lose control and buyers take over.
+
+### 7. Evening star
+
+The mirror image of the morning star at the end of an uptrend: a long green candle, a small candle as a moment of hesitation, then a long red candle that falls deep into the body of the first. A classic warning sign, especially at resistance.
+
+### 8. Three white soldiers and three black crows
+
+**Three white soldiers** are three long green candles in a row; each closes higher than the one before and opens within the previous body. That shows sustained buying pressure. **Three black crows** are the counterpart with three long red candles and point to sustained selling pressure.
+
+### Cheat sheet: all 34 candlestick patterns
+
+The eight patterns above are the most important ones to start with. The table shows all 34 candlestick patterns that InQuestly explains, sorted by the number of candles. As with every pattern, the direction is a tendency, not a promise, and many patterns need confirmation from the next candle.
+
+| Pattern | Candles | Signal | In short |
+|---|---|---|---|
+| Hammer | 1 | Bullish, after a downtrend | Small body at the top, long lower wick |
+| Inverted hammer | 1 | Bullish, after a downtrend | Small body at the bottom, long upper wick |
+| Hanging man | 1 | Bearish, after a rise | Hammer shape after a rise |
+| Shooting star | 1 | Bearish, after a rise | Long upper wick after a rise |
+| Doji | 1 | Neutral, indecision | Open and close almost equal |
+| Dragonfly doji | 1 | Bullish, after a downtrend | Doji with a long lower wick |
+| Gravestone doji | 1 | Bearish, after a rise | Doji with a long upper wick |
+| Bullish marubozu | 1 | Bullish, in an uptrend | Big green candle without wicks |
+| Bearish marubozu | 1 | Bearish, in a downtrend | Big red candle without wicks |
+| Spinning top | 1 | Neutral, a warning after a rise | Small body, wicks on both sides |
+| Bullish belt hold | 1 | Bullish, after a downtrend | Opens at the low, strong rise |
+| Bearish belt hold | 1 | Bearish, after a rise | Opens at the high, strong decline |
+| Bullish engulfing | 2 | Bullish, after a downtrend | Green candle swallows the red one |
+| Bearish engulfing | 2 | Bearish, after a rise | Red candle swallows the green one |
+| Piercing line | 2 | Bullish, after a downtrend | Green candle closes above the midpoint of the red one |
+| Dark cloud cover | 2 | Bearish, after a rise | Red candle closes below the midpoint of the green one |
+| Bullish harami | 2 | Bullish, after a downtrend | Small candle inside the big one’s body |
+| Bearish harami | 2 | Bearish, after a rise | Small candle after a big green one |
+| Tweezer bottom | 2 | Bullish, after a downtrend | Two candles with an identical low |
+| Tweezer top | 2 | Bearish, after a rise | Two candles with an identical high |
+| Bullish kicker | 2 | Bullish, after a downtrend | Red candle, then a gap up |
+| Bearish kicker | 2 | Bearish, after a rise | Green candle, then a gap down |
+| Morning star | 3 | Bullish, after a downtrend | Red, small, green |
+| Evening star | 3 | Bearish, after a rise | Green, small, red |
+| Three white soldiers | 3 | Bullish, after a downtrend | Three strong green candles |
+| Three black crows | 3 | Bearish, after a rise | Three strong red candles |
+| Three inside up | 3 | Bullish, after a downtrend | Bullish harami plus confirmation |
+| Three inside down | 3 | Bearish, after a rise | Bearish harami plus confirmation |
+| Three outside up | 3 | Bullish, after a downtrend | Bullish engulfing plus confirmation |
+| Three outside down | 3 | Bearish, after a rise | Bearish engulfing plus confirmation |
+| Abandoned baby (bullish) | 3 | Bullish, after a downtrend | Doji with gaps on both sides |
+| Abandoned baby (bearish) | 3 | Bearish, after a rise | Isolated doji at the top |
+| Rising three methods | 5 | Bullish, continuation in an uptrend | Big green, three small red, big green |
+| Falling three methods | 5 | Bearish, continuation in a downtrend | Big red, three small green, big red |
+
+### Typical mistakes when spotting patterns
+
+- **Trading without context:** a hammer in the middle of a sideways phase says little. What matters is where in the trend the pattern appears.
+- **Not waiting for confirmation:** many patterns only count once the next candle moves in the expected direction.
+- **Timeframes that are too short:** on a one-minute chart, patterns form all the time and are often random. Daily and weekly candles are more meaningful.
+- **Ignoring volume:** a reversal pattern on high volume is more credible than one without.
+- **No plan for the risk:** even the most beautiful pattern can fail. A stop and a sensible position size belong to every trade; practise them in [Paper trading: 10 exercises](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html).
+
+### Candlestick patterns and chart patterns
+
+Candlestick patterns show the sentiment of a few days, chart patterns such as head and shoulders or flags show developments over weeks. Signals are strongest when both fit together, for example a hammer at the support of a double bottom. The most important formations are explained in [Chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html).
+
+### Practise candlestick patterns
+
+Patterns stick when you see them often. In InQuestly, the free lesson “Reading candles” in the Chart analysis & patterns course explains how a candle is built. All patterns shown here are covered in the “Candlestick patterns” course with InQuestly Pro. In the free game “Bull or bear?” you practise formations and candles by swiping, with an explanation after every round.
+
+### Frequently asked questions
+
+**Which candlestick pattern is the most reliable?** None works reliably on its own. Patterns become more meaningful at important price zones, on high volume and with confirmation from the next candle.
+
+**What does a doji mean?** The open and the close are almost equal. Buyers and sellers are in balance. After a strong trend, that can point to fading strength.
+
+**What is the difference between a hammer and a hanging man?** Both look the same: a small body at the top and a long lower wick. The hammer appears after a downtrend and counts as bullish, the hanging man appears after an uptrend and counts as a warning sign.
+
+**What are bullish candlestick patterns?** Patterns that point to rising prices, such as the hammer, bullish engulfing, morning star or three white soldiers.
+
+**What are bearish candlestick patterns?** Patterns that point to falling prices, such as the shooting star, bearish engulfing, evening star or three black crows.
+
+**Do candlestick patterns work for crypto and ETFs?** Yes, candlestick charts exist for every freely traded market. For cryptocurrencies, which trade around the clock, the daily candle depends on the time zone you choose.
+
+**How many candlestick patterns are there?** Hundreds of variations have names, but a few dozen cover almost everything you will see. InQuestly explains 34 of them, and the eight in this article are the best place to start.
+
+Sources: Steve Nison: Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991; StockCharts ChartSchool: Introduction to Candlesticks, Candlestick Bullish Reversal Patterns, Candlestick Bearish Reversal Patterns (accessed December 2026)
+
+## Chart Patterns: The 7 Most Important Formations Explained Simply
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+Category: Chart analysis. Published on 19 December 2026.
+
+Anyone who reads charts sees the same shapes again and again. Every pro knows these seven chart patterns, and here is how to tell whether they really count. Plus a cheat sheet of 62 formations.
+
+**Chart patterns** are shapes that keep recurring in price charts. They show how buyers and sellers wrestle with each other: whether a trend is losing strength or just catching its breath. There are **reversal patterns**, which can announce a turn, and **continuation patterns**, after which the trend often carries on. Shorter signals made of just one to three candles are covered in [Candlestick patterns](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html).
+
+> Chart patterns show probabilities, not certainties. False breakouts are common. That is why confirmation, a stop and a suitable position size always belong with them.
+
+### The 7 patterns at a glance
+
+| Pattern | Type | Typical meaning |
+|---|---|---|
+| Head and shoulders | Reversal | End of an uptrend |
+| Double top and double bottom | Reversal | Turn after two failed attempts |
+| Triple top and triple bottom | Reversal | Turn after three failed attempts |
+| Flag | Continuation | Short pause in a steep trend |
+| Pennant | Continuation | Short pause that narrows to a point |
+| Triangles and wedges | Usually continuation | Breakout after the range narrows |
+| Rectangle | Usually continuation | Sideways phase with clear boundaries |
+
+### 1. Head and shoulders
+
+Three highs, the middle one highest: a shoulder on the left, the head in the middle and the second shoulder on the right. The line through the two lows in between is called the **neckline**. Only when price breaks below it is the reversal considered confirmed. Before that, it is just a possible pattern.
+
+A common price target is the distance from the head to the neckline, measured down from the breakout point. A head at $120 and a neckline at $100 give a calculated target of $80. At the end of a downtrend, the pattern also appears upside down as the **inverse head and shoulders**.
+
+### 2. Double top and double bottom
+
+The double top looks like an **M**: price fails twice at the same high. The double bottom is a **W**: the same support holds twice. The pattern is only confirmed when price breaks the interim low of the M or the interim high of the W. Two highs at a similar level are not yet a double top.
+
+### 3. Triple top and triple bottom
+
+The same principle as the double top, just with three attempts. The more often a zone holds, the more market participants watch it. In a triple top, a break of the interim lows confirms the reversal. The pattern is rarer than the double top and usually takes longer to complete. The **triple bottom** is the mirror image after a decline.
+
+### 4. Flag
+
+A flag starts with a steep rise, the **flagpole**. Then price moves for a short time in a narrow channel that slopes slightly against the trend: the flag. If it breaks out in the direction of the trend, the move often continues. **Bear flags** work the same way in a downtrend, just upside down.
+
+Volume is a sign of quality: high in the pole, low in the flag and clearly higher again at the breakout. As a rough price target, many traders use the length of the pole, measured from the breakout.
+
+### 5. Pennant
+
+The pennant is a close relative of the flag. Here, too, there is a pole, but the pause that follows **narrows to a point** instead of running in parallel. It usually lasts only a short time, and the pennant also counts as a continuation pattern.
+
+### 6. Triangles and wedges
+
+Triangles form when the swings get narrower:
+
+- **Ascending triangle:** flat resistance, rising lows, usually bullish.
+- **Descending triangle:** flat support, falling highs, usually bearish.
+- **Symmetrical triangle:** both lines converge. The breakout often follows the direction of the prior trend.
+
+**Wedges** look similar, but both lines point in the same direction. A rising wedge often reveals fading strength and frequently ends with a break to the downside, a falling wedge more often the other way round.
+
+### 7. Rectangle
+
+A rectangle is a sideways phase with a clear upper and lower edge. Price swings between [resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#resistance) and [support](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support) until one side gives way. Within a running trend, the rectangle is usually a continuation pattern, so the breakout often happens in the direction of the trend.
+
+### Cheat sheet: 62 chart patterns
+
+Besides the seven classics, there are many more formations. The tables show all 62 patterns that InQuestly explains in its courses and in the Pattern detective game, sorted by type. The direction describes what a pattern typically suggests, not what will certainly happen.
+
+#### Trends and channels
+
+| Pattern | Direction | In short |
+|---|---|---|
+| Uptrend | Bullish | Higher highs and higher lows |
+| Downtrend | Bearish | Lower highs and lower lows |
+| Rising channel | Bullish | Higher highs and higher lows between two parallel lines |
+| Falling channel | Bearish | Lower highs and lower lows between two parallel lines |
+
+#### Reversal patterns
+
+| Pattern | Direction | In short |
+|---|---|---|
+| [Head and shoulders](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html#1-head-and-shoulders) | Bearish | Three highs, the middle one highest |
+| [Inverse head and shoulders](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html#1-head-and-shoulders) | Bullish | Three lows, the middle one lowest |
+| [Double top](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html#2-double-top-and-double-bottom) | Bearish | “M” formation |
+| [Double bottom](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html#2-double-top-and-double-bottom) | Bullish | “W” formation |
+| Rising wedge | Bearish | Rising, but converging |
+| Falling wedge | Bullish | Falling, but converging |
+| Triple top | Bearish | Rejected three times at the same resistance |
+| Triple bottom | Bullish | The same support defended three times |
+| Rounding bottom (saucer) | Bullish | Slow, rounded bottom |
+| Rounding top | Bearish | Slow, rounded high |
+| V-reversal | Bullish | Sharp sell-off, immediate recovery |
+| Blow-off top | Bearish | Parabolic rise, abrupt crash |
+| Broadening top (megaphone) | Bearish | Ever larger swings |
+| Diamond top | Bearish | First widening, then narrowing |
+| Breakout from a falling channel | Bullish | Price leaves the falling channel |
+| Bump-and-run | Bearish | Excess breaks through the trend line |
+| Adam and Eve bottom | Bullish | Sharp bottom (Adam), rounded bottom (Eve) |
+| Broadening bottom (megaphone) | Bullish | Ever wider swings after a downtrend |
+| Rising broadening wedge | Bearish | Rising and ever wider until it turns unstable |
+| Bump-and-run bottom | Bullish | Panic sell-off, then a break of the down line |
+| Pipe bottom | Bullish | Two long downward spikes right next to each other |
+| Horn top | Bearish | Two long upward spikes right next to each other |
+
+#### Continuation patterns
+
+| Pattern | Direction | In short |
+|---|---|---|
+| Ascending triangle | Bullish | Flat resistance, rising lows |
+| Descending triangle | Bearish | Flat support, falling highs |
+| Symmetrical triangle | Bullish | Converging trend lines after a rise |
+| Bull flag | Bullish | Steep rise plus a short breather |
+| Bear flag | Bearish | Steep sell-off plus a short bounce |
+| Cup and handle | Bullish | Rounded bottom plus a small pullback |
+| Bullish rectangle | Bullish | Sideways range in an uptrend |
+| Bearish rectangle | Bearish | Sideways range in a downtrend |
+| Bullish pennant | Bullish | Flagpole plus a small triangle |
+| Bearish pennant | Bearish | Steep sell-off plus a small triangle |
+| Symmetrical triangle (down) | Bearish | Converging lines in a downtrend |
+| Inverse cup and handle | Bearish | Rounded top plus a small bounce |
+| Breakout and retest | Bullish | Old resistance becomes support |
+| Dead cat bounce | Bearish | Brief recovery after a crash |
+| Measured move (leg equals leg) | Bullish | First leg, correction, then the second leg follows |
+| Ascending scallop (J-hook) | Bullish | Rounded J-shaped correction, then a new high |
+
+#### Gaps
+
+| Pattern | Direction | In short |
+|---|---|---|
+| [Breakaway gap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap) | Bullish | Gap out of a range |
+| Island reversal | Bearish | Isolated price area between two gaps |
+| [Exhaustion gap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap) | Bearish | Last gap at the end of a long trend |
+| [Runaway gap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap) | Bullish | Gap in the middle of a trend, the move accelerates |
+| Island bottom | Bullish | Isolated low between two gaps |
+
+#### False breakouts and market structure
+
+| Pattern | Direction | In short |
+|---|---|---|
+| [Bull trap](https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html#bull-traps-and-bear-traps) | Bearish | Upside breakout fails |
+| [Bear trap](https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html#bull-traps-and-bear-traps) | Bullish | Downside break fails |
+| Quasimodo (over and under) | Bearish | Higher high, then a lower low |
+
+#### Pro methods: Wyckoff, Elliott and harmonic patterns
+
+| Pattern | Direction | In short |
+|---|---|---|
+| [Wyckoff accumulation](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method) | Bullish | Big investors quietly buy up shares |
+| [Wyckoff distribution](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method) | Bearish | Big investors hand off their shares |
+| [Elliott impulse wave](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#elliott-waves) | Correction follows | Five waves with the trend, then a correction |
+| Bullish Gartley | Bullish | Harmonic XABCD pattern |
+| Three drives | Bearish | Three even pushes into exhaustion |
+| [ABC correction](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#elliott-waves) | Trend resumes | Three-part correction according to Elliott |
+| Bullish bat | Bullish | Harmonic: D at 88.6% of XA |
+| [Wyckoff re-accumulation](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method) | Bullish | Pause in an uptrend with a spring |
+| Bearish Gartley | Bearish | Harmonic: D at 78.6% of XA, from above |
+| Bullish butterfly | Bullish | Harmonic: D below X at 127% of XA |
+| Bullish crab | Bullish | Harmonic: extreme D at 161.8% of XA |
+| Three drives (bottom) | Bullish | Three even pushes down into exhaustion |
+
+The harmonic patterns are based on the ratios of the [Fibonacci retracement](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#fibonacci-retracement).
+
+### How to spot chart patterns in 4 steps
+
+1. **Identify the trend before it.** Reversal patterns need a trend that can turn. Continuation patterns form in the middle of a trend.
+2. **Draw in the zones.** Almost every pattern is made of [support and resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support): the neckline, the floor, the upper and the lower edge.
+3. **Wait for confirmation.** A pattern only counts once price breaks the decisive line with a close, ideally on rising volume.
+4. **Set the price target and the stop** before you trade. If the trade is not worth it compared with the risk, you skip it.
+
+### How pros use chart patterns
+
+1. **Wait for confirmation:** only the break of the neckline, support or resistance turns a shape into a signal.
+2. **Check the volume:** breakouts on rising volume are more credible.
+3. **Place the stop where the idea is proven wrong:** for example just behind the breakout line.
+4. **Work out reward and risk in advance:** whether a trade is worth it shows in the [risk/reward ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#risk-reward-ratio).
+5. **Limit the stake:** so that a false breakout costs little, the [position size](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#position-size) sets how much is at risk.
+
+Some breakouts from patterns start with a [gap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap). A breakaway gap like that on high volume counts as a strong sign. How to practise all of this without real money is shown in [Paper trading: 10 exercises](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html).
+
+### Practise chart patterns
+
+Patterns stick best when you look for them in charts again and again. In InQuestly, the free lessons “Reversal formations” and “Continuation patterns” in the Chart analysis & patterns course explain patterns 1, 2, 4 and 6. The triple top, the pennant and the rectangle belong to the “Advanced formations” course with InQuestly Pro. In the free trainer “Pattern detective” you then practise spotting formations in charts.
+
+### Frequently asked questions
+
+**What are chart patterns?** Shapes that keep recurring in price charts, such as head and shoulders, double bottoms, flags or triangles. They show how buyers and sellers are wrestling and can point to a reversal or to a continuation of the trend.
+
+**What is the difference between reversal and continuation patterns?** Reversal patterns such as head and shoulders or the double top can announce the end of a trend. Continuation patterns such as flags, pennants or rectangles are pauses after which the trend often carries on.
+
+**Which chart pattern is the most reliable?** None is reliable on its own. Patterns gain meaning when the breakout is confirmed by a close, ideally on rising volume, and when the trend before it fits the pattern.
+
+**How do you calculate the price target of a chart pattern?** Usually by measuring the height of the pattern and projecting it from the breakout point. For head and shoulders, that is the distance from the head to the neckline; for a flag, the length of the pole.
+
+**What is a false breakout?** Price breaks through support or resistance but quickly falls back into the old range. That is why traders wait for confirmation and always set a stop.
+
+**Do chart patterns work for crypto?** The shapes appear in every freely traded market, including crypto. Because cryptocurrencies swing strongly, false breakouts are common there, so risk control matters even more.
+
+Sources: StockCharts ChartSchool: Chart Patterns (Head and Shoulders Top, Double Top Reversal, Flag, Pennant) and Gaps and Gap Analysis (accessed December 2026); Steve Nison: Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991 (candlestick patterns)
+
+## How to Read Candlestick Charts: Every Candle Explained
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html
+Category: Chart analysis. Published on 19 December 2026.
+
+Candlestick charts look complicated at first. Yet every candle tells a simple story made of four prices. Here is how to read them in a few minutes.
+
+A **candlestick chart** shows price movements as a row of candles. Each candle sums up one period, for example one trading day. Unlike a simple line, which only connects the closing prices, a candle shows four prices at once, and with them how hard-fought the period was. The method comes from Japan; in the West it was popularised above all by the analyst Steve Nison in the early 1990s.
+
+### The four prices in a candle
+
+| Price | Where you see it |
+|---|---|
+| Open | Bottom of the body on a green candle, top of the body on a red one |
+| High | Tip of the upper wick |
+| Low | End of the lower wick |
+| Close | Top of the body on a green candle, bottom of the body on a red one |
+
+That is why the data behind candles is called **OHLC**: open, high, low, close.
+
+### Body, wicks and colour
+
+- **Body:** the thick part between the open and the close. The bigger it is, the more clearly one side won the period.
+- **Wicks** (also called shadows): the thin lines above and below. They show how far the price travelled in between before it came back.
+- **Colour:** green (or white) means the close is above the open. Red (or black) means the close is below the open.
+
+> The colour compares the close with the open of the same period, not with the previous day. So a green candle can appear on a day when the price fell overall: if it opened lower and then gained a little.
+
+In some countries the colours are reversed. In China, for example, red stands for rising prices.
+
+### An example over three days
+
+| Day | Open | High | Low | Close | Candle |
+|---|---|---|---|---|---|
+| Monday | $100 | $104 | $99 | $103 | Green, big body ($3), short wicks |
+| Tuesday | $103 | $103.50 | $98 | $99 | Red, big body ($4), short upper wick |
+| Wednesday | $99 | $100 | $95 | $99.60 | Green, small body ($0.60), long lower wick ($4) |
+
+How to read the three days:
+
+- **Monday:** buyers control the day, and the price closes near the high.
+- **Tuesday:** sellers take over and push the price down to just above the low of the day.
+- **Wednesday:** the price falls to $95, but buyers bring it almost all the way back. This shape, with a small body at the top and a long lower wick, is called a [hammer](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html#1-hammer). After a decline it can signal a turn.
+
+### Which timeframe should you use?
+
+A candle can cover any period: one minute, one hour, one day or one week. The same price history looks completely different depending on the timeframe. The daily candles of one trading week (usually five for stocks) add up to one weekly candle: the open of the first trading day, the close of the last, plus the highest high and the lowest low of the week.
+
+For beginners, **daily candles** work best. They are calm enough to recognise patterns and still show enough movement. Minute and hourly charts produce many more apparent signals, and many of them are just noise.
+
+### What a row of candles tells you
+
+- **Many big green bodies:** buyers have the upper hand, an uptrend.
+- **Bodies getting smaller within a trend:** momentum is fading. Watch for a [doji](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html#3-doji) or other signs of a reversal.
+- **Long wicks at the same level:** the price was rejected there several times, often at [support](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support) or [resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#resistance).
+- **Gaps between two candles:** the price jumped, for example after news. More in the glossary entry [gap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap).
+
+Recurring shapes made of one to three candles are covered in [The 8 most important candlestick patterns](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html), and bigger formations over weeks in [Chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html).
+
+### Common beginner mistakes
+
+- **Overrating a single candle.** Meaning only comes from the context of trend and price zones.
+- **Mixing up wick and body.** The body shows the open and the close, the wicks only the extremes.
+- **Forgetting the timeframe.** A red daily candle can sit in the middle of a rising weekly chart.
+- **Wanting to trade every pattern.** Even if you recognise a pattern, set your risk and your stop first. How to do that is shown in [Paper trading: 10 exercises](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html).
+
+### Practise reading candlestick charts
+
+In InQuestly, the free lesson “Reading candles” in the Chart analysis & patterns course covers exactly this: short lesson cards with sketches, followed by questions to try yourself. In the free game “Bull or bear?” you look at candlestick charts and swipe to decide what happens next. The most important patterns such as the hammer, doji and engulfing are covered in the “Candlestick patterns” course with InQuestly Pro. The price paths for practice are reconstructed, and real money is never involved.
+
+### Frequently asked questions
+
+**How do you read a candlestick chart?** Each candle shows the open, high, low and close of one period. The body runs from the open to the close, and the wicks show the high and the low. Green means the close is above the open, red means it is below.
+
+**What does the wick of a candle mean?** It shows how far the price rose or fell during the period before it came back. Long wicks mean that a price level was rejected.
+
+**What does a red candle mean?** The close is below the open of the same period. The colour does not necessarily tell you whether the price fell compared with the previous day.
+
+**Which timeframe is best for beginners?** Daily candles. They show enough movement and are calmer than minute or hourly charts, which produce many random signals.
+
+**Why are candlestick charts better than line charts?** A line only connects the closing prices. A candle also shows the open, high and low, and therefore how hard-fought a period was.
+
+**What does OHLC stand for?** Open, high, low and close. Every candle is drawn from these four values.
+
+Sources: Steve Nison: Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991; StockCharts ChartSchool: Introduction to Candlesticks (accessed December 2026)
+
+## How to Learn Trading: A Beginner’s Guide to Practising Without Risk
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+Category: Trading & risk. Published on 19 December 2026.
+
+Trading looks easy in videos. In reality it is not one brilliant trade that decides, but a plan that keeps losses small. Here is how to learn it step by step.
+
+**Trading** means buying and selling securities over short periods to profit from price moves. Unlike long-term investing, it is about days, hours or minutes. That makes trading exciting, but also risky: people who trade without a plan usually lose money.
+
+> Most private traders lose money. In India, 87.7% of individuals who traded equity futures and options made a loss in the 2025/26 financial year (SEBI study, August 2026). In Germany, 74.2% of private investors who traded turbo certificates, a leveraged product, lost money, on average €6,358 each (BaFin analysis of 2019 to 2023, published 2025). So learn without real money first.
+
+### How do I start trading without risking real money straight away?
+
+The short answer: practise without real money first, and only then start with small amounts and fixed rules. In five steps:
+
+1. **Understand the basics:** order types, costs, trends, support and resistance.
+2. **Practise reading charts:** train [chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html) and [candlestick patterns](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html) until you recognise them reliably.
+3. **Plan the risk before the profit:** set the stop, the [risk-reward ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#risk-reward-ratio) and the [position size](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#position-size) before every trade.
+4. **Write a trading plan** and record every decision in a journal.
+5. **Only then start with small amounts,** without leveraged products, and keep the risk per trade at around 1% of the account.
+
+Trading without losses is impossible: good traders lose individual trades too. The goal is to keep losses small so that they never knock you out of the game. The steps in detail:
+
+### 1. Master the basics
+
+Before strategies come the tools: order types such as market, limit and stop orders, the **spread** between the buying and selling price, and the cost of each trade. If you trade often, fees quickly eat a large part of the profits.
+
+### 2. Read charts
+
+Traders mainly decide based on how the price moves. That includes trends, support and resistance, candlestick patterns and chart formations. How a single candle works is explained in [How to read candlestick charts](https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html), the most important formations in [Chart patterns](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html). [Gaps](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap) in the chart also reveal a lot about sentiment.
+
+### 3. Plan the risk before the profit
+
+Professionals first ask what they could lose. Two tools are central:
+
+- **Risk-reward ratio:** is the trade worth it at all? Many traders require at least 2:1, meaning the potential profit is at least twice the potential loss.
+- **Position size:** how many shares do you buy so that a losing trade costs no more than 1% of your account? With $10,000 and a stop $2 below your entry, that is $100 ÷ $2 = 50 shares.
+
+A **stop-loss** belongs where your idea is proven wrong, and you do not move it further away afterwards.
+
+### 4. Write a trading plan
+
+A trading plan sets out in advance what you trade, when you enter, where the stop and target are and how much you risk per trade. Without a plan, the mood of the moment decides. A **trading journal** records every trade: entry, exit, reason and feeling. After 20 or 30 trades it shows which mistakes keep coming back.
+
+### 5. Choose a strategy and understand it
+
+Most strategies come down to a few basic ideas:
+
+| Strategy | Idea | Typical risk |
+|---|---|---|
+| Trend following | Trade in the direction of the current trend | Late entries, sideways phases |
+| Breakout | Trade breakouts from ranges or formations | False breakouts |
+| Pullback | Use dips within a trend to enter | The dip turns into a trend reversal |
+| Mean reversion | Bet on a return to the average | Strong trends keep running |
+
+No strategy always wins. What matters is that reward and risk fit together and that you follow your rules consistently. Well-known methods that many traders add on top are the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method), [Elliott waves](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#elliott-waves) and [Fibonacci retracements](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#fibonacci-retracement).
+
+### 6. Psychology: the underestimated part
+
+The fear of missing out (FOMO), revenge trades after a loss and positions that are too big out of overconfidence are typical mistakes. They appear precisely when real money is at stake. That is why it helps to set your rules in advance and plan breaks.
+
+### 7. Practise before real money is involved
+
+Before you risk real money, you should have practised your decisions many times: spotting patterns, setting stops and targets, calculating reward and risk. Ten exercises with answers are in [Paper trading: 10 exercises](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html). In InQuestly you can practise without real money:
+
+- The free lessons on chart analysis, price gaps and price targets & stops explain the basics.
+- The free games “Bull or bear?” and “Pattern detective” train your eye for charts.
+- Strategy lessons such as trend following, breakout and pullback trading (course “Trading strategies”) and “Trading plan & journal” (course “Strategy & psychology”) come with InQuestly Pro.
+
+Leveraged products such as CFDs and knock-out certificates are particularly risky: they multiply gains and losses. For beginners they are no practice ground.
+
+### Trading exercises for beginners
+
+Five exercises you can do without an account and without real money. Each takes only a few minutes:
+
+| Exercise | How it works | What you train |
+|---|---|---|
+| Identify the trend | Look at a daily chart and say: rising, falling or sideways? | Seeing the bigger picture |
+| Mark levels | Mark two support and two resistance levels | Finding buying and selling zones |
+| Name the candle | Read the last candle: hammer, doji, engulfing or no pattern? | Recognising signals |
+| Calculate stop and target | Set a stop and a target for an imagined entry and work out the risk-reward ratio | Planning risk before profit |
+| Keep a journal | Write down every imagined decision with its reason and check it a week later | Learning honestly from mistakes |
+
+The full version with ten exercises and answers is in [Paper trading: 10 exercises](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html).
+
+### Learning app, simulator or demo account?
+
+| Way | What you learn | Limits |
+|---|---|---|
+| Learning app | Basics, chart analysis and risk, with an explanation after every task | No real orders |
+| Simulator or stock market game | Playing through decisions with play money | Play money feels different |
+| Demo account at a broker | Order types and the trading platform | Hardly explains why a trade works |
+| Real money in small amounts | Your own emotions and real costs | Real risk of loss |
+
+The most sensible order: understand first, then practise, then start with small amounts and fixed rules. What to look for in a learning app is in [How to learn investing with an app](https://fotiadisapps.de/InQuestly/en/blog/learn-investing-app.html), and games and simulators are compared in [Stock market game](https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html).
+
+### Frequently asked questions
+
+**Can you learn trading online?** Yes. The basics, chart analysis and risk management can be learned well online, for example with learning apps, articles and exercises without real money. What matters is practising often before real money is involved.
+
+**What trading exercises are there for beginners?** Identifying the trend, marking support and resistance, naming candles, calculating stop and target, and keeping a journal. All five work without an account.
+
+**How do I start trading without risking real money?** Practise without real money first: learn the basics, train your chart reading and plan your risk. Then start with small amounts, without leverage and with a fixed stop. Individual losses are part of it; they just need to stay small.
+
+**Is there an app to learn trading?** Yes. InQuestly explains chart analysis, risk and strategies in short lessons and trains you with chart games, without real money. The basics are free, the strategy courses are part of Pro.
+
+**What is a demo account?** A practice account at a broker with play money and real prices. It shows how orders work but does not replace learning the basics.
+
+**Can you learn trading for free?** Yes, the basics can be learned for free, for example with articles, library books and free lessons in learning apps. What matters is practising without real money before you trade.
+
+**How long does it take to learn trading?** You can learn the basics in a few weeks. Applying strategies reliably and with discipline usually takes months of practice and a trading journal.
+
+**Can you trade with little money?** Technically yes, but fees weigh heavily on small amounts. Before your first real trade, practise without money and keep the risk per trade small.
+
+**Is day trading suitable for beginners?** Rather not. Day trading demands quick decisions and a lot of discipline, and it causes high costs. Most private individuals lose money with it.
+
+**What is the difference between trading and investing?** Investors usually hold broadly diversified investments for years, traders buy and sell over short periods with fixed rules. More on the long-term approach in [How to start investing](https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html).
+
+Sources: Securities and Exchange Board of India (SEBI): study on profits and losses of individual traders in equity derivatives in FY 2025/26 (published August 2026); BaFin (German Federal Financial Supervisory Authority): analysis of turbo certificates traded by retail investors, 2019 to 2023 (published 2025)
+
+## Stock market glossary
+
+Address: https://fotiadisapps.de/InQuestly/en/blog/glossary.html
+
+### Accumulating
+
+An accumulating fund or ETF automatically reinvests income such as dividends instead of paying it out. That lets [compound interest](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#compound-interest) work without you doing anything. The counterpart is a [distributing](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#distributing) fund. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Accumulation
+
+According to the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method), the phase in which big investors gradually buy up shares in a sideways range after a downtrend. Typical signs are a sell-off on high volume, a trading range and a brief break below it, the [spring](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spring). An uptrend may follow, but that is not certain.
+
+### ADX (Average Directional Index)
+
+An indicator that measures the strength of a trend, not its direction. It ranges from 0 to 100. Readings above 25 usually count as a sign of a trend, readings below as a sideways phase. It was developed by J. Welles Wilder Jr., who also invented the [RSI](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#rsi).
+
+### At the money (ATM)
+
+An [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) whose [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike) is roughly equal to the current price of the underlying. Its price consists almost entirely of [time value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#time-value). Compare [in the money](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#in-the-money) and [out of the money](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#out-of-the-money).
+
+### ATR (Average True Range)
+
+An indicator of how far a price typically moves per period, usually measured over 14 days. It shows no direction, only the size of normal swings. Many traders place their [stop-loss](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#stop-loss) a multiple of the ATR away so that normal fluctuations do not trigger it.
+
+### Backwardation
+
+A situation in the futures market in which contracts with later expiry dates trade below those that expire sooner. It often occurs when a commodity is scarce right now. The opposite is [contango](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#contango).
+
+### Balance sheet
+
+A statement of a company’s assets, liabilities and equity on a given date. It shows what the company owns and whether it is financed with its own money or with debt. Listed companies publish their balance sheet regularly in their annual and interim reports.
+
+### Bear market
+
+A lasting phase of clearly falling prices across the market. A common rule of thumb speaks of a bear market after a drop of at least 20% from the last high. Anyone who expects falling prices is called bearish. More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### Bear trap
+
+Price seems to break below [support](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support) but quickly turns back up. Traders who sold or went short on the breakdown are caught on the wrong side. The counterpart is the [bull trap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bull-trap). More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### Bid and ask
+
+The bid is the highest price buyers are currently offering, the ask the lowest price at which sellers are offering. If you buy immediately, you usually pay the ask; if you sell immediately, you get the bid. The difference is the [spread](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spread).
+
+### Bollinger Bands
+
+Two bands, usually two standard deviations above and below the 20-day [moving average](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#moving-average). They show how much a price is currently swinging: they widen when markets are restless and narrow when they are calm. A touch of the upper band is not an automatic sell signal.
+
+### Bond
+
+An interest-bearing security with which governments or companies borrow money. If you buy a bond, you usually receive regular interest and get the face value back at maturity. If the issuer cannot pay, you can lose money, up to a total loss.
+
+### Break of structure (BOS)
+
+A term from Smart Money Concepts: in an uptrend, price breaks above the last high, or in a downtrend below the last low. That confirms the existing [trend](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#trend). Classic technical analysis describes the same thing as higher highs and higher lows.
+
+### Breakout
+
+Price overcomes [resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#resistance) or falls below [support](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support) and leaves a sideways phase or a chart pattern. Breakouts on high [volume](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#volume) are considered more credible. If a breakout fails quickly, it is called a [false breakout](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#false-breakout). More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Broker
+
+A financial services company through which you can buy and sell securities, today often via an app. You need a [brokerage account](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#brokerage-account) with it. Costs differ between providers, for example in trading fees, currency conversion and the [spread](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spread). More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Brokerage account
+
+An account in which securities such as stocks, bonds or ETFs are held for you. You open it with a bank or a [broker](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#broker). It usually comes with a cash balance for purchases, sales and income. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Bull market
+
+A lasting phase of clearly rising prices across the market. A common rule of thumb speaks of a bull market after a rise of at least 20% from the last low. Anyone who expects rising prices is called bullish. The opposite is the [bear market](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bear-market). More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### Bull trap
+
+Price seems to break out above [resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#resistance) but falls back shortly afterwards. Anyone who bought the breakout is caught in the trap. The counterpart is the [bear trap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bear-trap). More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### Buy and hold
+
+An investment strategy in which you buy securities and hold them for many years without reacting to short-term swings. It relies on the long-term growth of companies or whole markets. You have to be able to sit through interim losses. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Buy stop
+
+A buy order that is only triggered when the price rises above a set level. Traders use it to enter automatically on a [breakout](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#breakout). Once triggered, it is usually executed as a [market order](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#market-order), so the price paid can be slightly higher.
+
+### Buying climax
+
+According to the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method), a buying frenzy on very high volume at the end of a rise and the start of a [distribution](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#distribution). Late buyers jump in euphorically while big investors sell. Afterwards, the price often falls back quickly.
+
+### Call
+
+An [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) that gives the right to buy a security at the agreed price, the [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike). If the price rises well above the strike, the call gains value. If it stays below, the call can expire worthless and the [premium](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#premium) paid is lost.
+
+### Candlestick chart
+
+A type of chart in which each candle shows the open, high, low and close of a period. The body runs from the open to the close, the wicks show the high and the low. Green or white candles usually stand for rising prices, red or black ones for falling prices. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html
+
+### Candlestick pattern
+
+Specific shapes made of one or more candles, such as the [hammer](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#hammer), the [doji](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#doji) or the [engulfing](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#engulfing) pattern. They give clues about the balance between buyers and sellers. On their own, they are not a reliable signal. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Capex
+
+Short for capital expenditure: what a company spends on fixed assets such as machinery, buildings or data centres. High capex can enable future growth but reduces [free cash flow](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#free-cash-flow).
+
+### Capital increase
+
+A company issues new shares to raise fresh money, for example for growth or in a crisis. For existing shareholders, that means [dilution](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#dilution): their stake in the company shrinks unless they buy more. Often they get subscription rights to do so.
+
+### Carry trade
+
+Borrowing money in a currency with low interest rates and investing it where rates are higher. The trader earns the interest difference as long as exchange rates stay stable. If the cheap currency rises sharply, carry trades can unwind quickly and cause big losses.
+
+### Certificate
+
+A debt security issued by a bank whose value depends on an underlying such as a stock or an index. Certificates are common in continental Europe. If the bank goes bust, you can lose everything, no matter how the underlying performs. Many certificates are complex and include [leverage](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#leverage).
+
+### CFD (contract for difference)
+
+A derivative with which traders bet on rising or falling prices with [leverage](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#leverage), without owning the underlying. In the UK and the EU, regulators limit leverage for retail clients to at most 30:1 depending on the underlying, rule out losses beyond the money deposited and make providers state what share of retail accounts lose money. In the US, CFDs are not available to retail investors.
+
+### Change of character (CHoCH)
+
+A term from Smart Money Concepts for the first sign of a trend change: in an uptrend, price falls below the last higher low for the first time. Only a further break in the new direction counts as confirmation.
+
+### Chart pattern
+
+Recurring shapes in a price chart, such as triangles, flags or the [head and shoulders](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#head-and-shoulders) pattern. Technical analysts read them as a hint that a trend will continue or reverse. Patterns often fail, too. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Churn
+
+The share of customers who cancel within a period. It is a key metric for subscription and software companies: low churn means steady, predictable revenue.
+
+### Closing price
+
+The last price determined on a trading day. It is considered the most important price of the day and forms the basis of most charts and indicators. It can differ slightly from one trading venue to another. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html
+
+### Combined ratio
+
+A key figure for insurers: claims and costs relative to the premiums earned. Below 100%, the insurer makes a profit from underwriting; above 100%, it pays out more than it takes in from premiums.
+
+### Composite Man
+
+An imaginary figure in the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method) that sums up all large, well-informed market participants. Wyckoff advised reading the market as if a single person were steering it. A thinking model, not a real person.
+
+### Compound interest
+
+Interest earned on interest you have already received, because it stays invested. This makes wealth grow not evenly but faster and faster over time. The longer the money stays invested, the bigger the effect. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Contango
+
+A situation in the futures market in which contracts with later expiry dates trade above those that expire sooner. Funds that hold futures and keep rolling them into later contracts lose part of their return as a result. The opposite is [backwardation](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#backwardation).
+
+### Core-satellite
+
+A portfolio strategy with a broad core, usually one or a few globally diversified [ETFs](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#etf), and smaller additions, the satellites, such as individual stocks or sector ETFs. The core provides diversification, the satellites your own focus.
+
+### Correction
+
+A temporary decline within a larger uptrend, often defined as a drop of 10 to 20% from the high. The trend often continues afterwards, but there is no guarantee. The limits are conventions, not fixed rules. More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### Coupon
+
+The fixed interest rate of a [bond](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bond), based on its face value. A $1,000 bond with a 3% coupon pays $30 of interest a year. The name dates from the time when interest vouchers were clipped off printed bonds.
+
+### Covered call
+
+An options strategy: you own a stock and sell a [call](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call) on it. You collect the [premium](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#premium) as extra income, but you give up gains above the [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike).
+
+### Crash
+
+A sudden, very sharp fall in prices within a short time, often within days. Triggers are often surprising news, panic or forced selling. Well-known examples are the crash of 1929 and the Covid crash of 2020. More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### Cup and handle
+
+A continuation pattern: after a high, price forms a rounded bottom, the cup, and returns to the old high. A small pullback, the handle, follows before the breakout. The rounder and longer the cup, the more stable the base is considered. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### DAX
+
+Germany’s best-known stock index. It contains large companies listed on the Frankfurt Stock Exchange; since September 2021 there have been 40 (source: Deutsche Börse and STOXX). As a [total return index](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#total-return-index), the DAX counts dividends as if they were reinvested.
+
+### Day trading
+
+Short-term trading in which positions are opened and closed within the same trading day. Day traders try to profit from small price moves. Costs, [leverage](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#leverage) and time pressure make this style particularly risky. More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### DCF (discounted cash flow)
+
+A valuation method that discounts a company’s expected future cash flows back to today. The result is a calculated fair value. Because it relies on assumptions about the future, even small changes in growth or interest rates change the result a lot.
+
+### Death cross
+
+The 50-day [moving average](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#moving-average) crosses below the 200-day moving average. It is considered a bearish signal for the longer-term trend. Because both lines lag behind the price, the signal often comes late. The opposite is the [golden cross](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#golden-cross).
+
+### Delta
+
+Shows how much an [option’s](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) price changes when the price of the underlying moves by $1. A call with a delta of 0.5 gains about 50 cents if the stock rises by $1.
+
+### Demo account
+
+A practice account at a broker in which you trade with virtual money under realistic conditions. You learn the platform and order types without risking your own money. Feelings such as the fear of losses can hardly be practised this way. More: https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html
+
+### Derivative
+
+A financial instrument whose value depends on another asset, the underlying, such as a stock, an index or a commodity. Derivatives include [options](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option), [futures](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#future), [certificates](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#certificate) and [CFDs](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#cfd). They are used for hedging but often also for speculation with [leverage](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#leverage). More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### Dilution
+
+The stake of existing shareholders in a company shrinks because new shares are issued, for example in a [capital increase](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#capital-increase) or for employee share plans. [Earnings per share](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#earnings-per-share) are then spread over more shares.
+
+### Distributing
+
+A distributing fund or ETF pays out income such as dividends and interest to investors regularly. In the UK, such share classes are often labelled “income”. The counterpart is an [accumulating](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#accumulating) fund, which reinvests the income. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Distribution
+
+According to the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method), the phase in which big investors sell their shares to late buyers in a sideways range after a rise. Typical signs are high volume without price progress and a last false breakout to the upside, the [UTAD](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#utad). A downtrend may follow.
+
+### Divergence
+
+Price and an indicator move in different directions, for example a higher high in price with a lower high in the [RSI](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#rsi). That points to fading momentum. A divergence is a warning sign, but not yet a trend reversal.
+
+### Diversification
+
+Spreading money across many different investments, sectors or regions. If a single holding falls sharply, it has less impact on the whole portfolio. Diversification does not protect against losses of the whole market. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Dividend
+
+The part of the profit that a company pays out to its shareholders. Many US companies pay quarterly, many European companies once or twice a year. A dividend is not guaranteed and can be cut or cancelled.
+
+### Dividend yield
+
+The dividend per share relative to the current share price, in percent. It shows how high the payout is compared with the price. A high dividend yield can also be the result of a sharp fall in the share price.
+
+### Doji
+
+A candle in a [candlestick chart](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#candlestick-chart) whose open and close are almost equal. It shows indecision between buyers and sellers. A doji only becomes meaningful in the context of the trend before it and the candle after it. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Dollar-cost averaging
+
+If you invest the same amount regularly, for example through a [savings plan](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#savings-plan), you automatically buy more units when prices are low and fewer when they are high. This smooths your average purchase price. Whether it beats investing a lump sum depends on how prices move. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Double top and double bottom
+
+Reversal patterns in which price fails twice at a similar high (double top, shaped like an M) or turns twice at a similar low (double bottom, shaped like a W). They are only confirmed when price breaks through the [neckline](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#neckline). More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Dow Jones Industrial Average
+
+One of the oldest US stock indices, made up of 30 large US companies. Unlike most indices, it is price-weighted: shares with a high price carry more weight, regardless of the size of the company. That is why many investors prefer the [S&P 500](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#s-p-500) as a benchmark.
+
+### Drawdown
+
+The decline from the previous peak of a portfolio or a price to the following low. If a portfolio rises from $10,000 to $12,000 and then falls to $9,000, the drawdown is 25%. The bigger it is, the more gain it takes to recover. More: https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html
+
+### Duration
+
+A measure of how sensitive a [bond’s](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bond) price is to changes in interest rates. As a rule of thumb, the price falls by about the duration in percent if market interest rates rise by one percentage point. Long-dated bonds have a higher duration and fluctuate more.
+
+### Earnings per share (EPS)
+
+A company’s profit divided by the number of its shares. It makes the profits of companies of different sizes comparable. The [P/E ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#p-e-ratio) puts the share price in relation to this figure.
+
+### EBIT
+
+Earnings before interest and taxes. It shows what a company earns from its actual business, regardless of financing and taxes. Dividing EBIT by revenue gives the operating margin.
+
+### EBITDA
+
+Earnings before interest, taxes, depreciation and amortisation. It is often used to compare companies with heavy investment. Because depreciation reflects the real wear and tear of machinery and buildings, EBITDA can paint too friendly a picture.
+
+### Elliott waves
+
+Theory by Ralph N. Elliott according to which trends unfold in five waves and corrections in three. Three fixed rules decide which count is valid, for example that wave 3 is never the shortest. Counts are subjective, though, and often only clear in hindsight.
+
+### EMA (exponential moving average)
+
+A [moving average](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#moving-average) that gives more weight to recent prices than to older ones. It therefore reacts faster to trend changes than the [SMA](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#sma) but also produces more false signals. The [MACD](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#macd) is calculated from two EMAs.
+
+### Emergency fund
+
+A cash reserve for unexpected expenses, such as a car repair or a broken washing machine. It is kept readily available, for example in an instant-access savings account, and is not invested in the stock market. How big it should be depends on your fixed costs.
+
+### Engulfing
+
+A two-candle pattern in which the body of the second candle completely covers the body of the first. A bullish engulfing after a downtrend can point to a turn upward, a bearish engulfing after an uptrend to a turn downward. Without confirmation, it is not a reliable signal. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Equity ratio
+
+The share of equity in a company’s total assets. A high ratio means little debt and more cushion in a crisis. What counts as high depends heavily on the sector; banks, for example, work with low ratios.
+
+### ETF
+
+An exchange-traded fund that usually tracks an [index](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#index) such as the [S&P 500](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#s-p-500) or the [MSCI World](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#msci-world). With one ETF, you buy many companies at once and spread your risk. The fund’s assets are held separately from the provider’s own assets, which protects them if the provider goes bust, but not against falling prices. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Evening star
+
+A three-candle pattern at the end of an uptrend: a long green candle, a small candle as a moment of hesitation and a long red candle that falls deep into the body of the first. It counts as a warning sign. The counterpart is the [morning star](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#morning-star). More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Ex-dividend date
+
+The day from which a stock trades without the right to the next [dividend](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#dividend). If you buy on or after this date, the upcoming dividend goes to the seller. On this day, the price typically drops by roughly the amount of the dividend.
+
+### Expected value
+
+The average result per trade if you repeat a strategy very often: win rate times average win minus loss rate times average loss. With 40% winners, an average win of $300 and an average loss of $100, that is +$60 per trade. Fees and spreads reduce it in practice. More: https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html
+
+### Expense ratio (TER)
+
+The total expense ratio shows a fund’s or ETF’s annual management and operating costs as a percentage of the money invested. It is deducted automatically from the fund’s assets. Trading costs inside the fund and your broker’s fees are not included. In the UK, the similar ongoing charges figure (OCF) is common. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Fair value gap (FVG)
+
+A term from Smart Money Concepts: a three-candle pattern in which the wicks of the first and the third candle do not overlap. The gap forms during a fast, one-sided move. Price often returns to such zones later, but that is not guaranteed.
+
+### False breakout
+
+A [breakout](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#breakout) that fails quickly: price returns to the old range and often moves strongly in the opposite direction. To the upside it is called a [bull trap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bull-trap), to the downside a [bear trap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bear-trap). A [stop-loss](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#stop-loss) limits what a false breakout costs. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Fibonacci retracement
+
+Horizontal lines at 23.6, 38.2, 50, 61.8 and 78.6% of a price move that show how far a pullback within a trend might go. In an uptrend, they are drawn from the low to the high. The levels are zones, not guarantees.
+
+### Financial literacy
+
+The knowledge and skills to make good decisions with money: from budgeting and credit to saving for retirement. This includes judging the risks and costs of investments. In the TIAA Institute–GFLEC Personal Finance Index 2026, US adults answered on average 47% of 28 questions correctly.
+
+### Flag
+
+A continuation pattern: after a steep move, the flagpole, price pauses in a narrow channel that slopes slightly against the trend. If it breaks out in the direction of the trend, the move often continues. Bull flags appear in uptrends, bear flags in downtrends. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### FOMO
+
+Short for fear of missing out. If you buy out of FOMO, you often get in only when everyone is talking about a stock and much of the rise is already over. Fixed rules that you write down before a trade help against it. More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### Forecast
+
+A reasoned estimate of how a price or a figure might develop. Forecasts are uncertain; even professionals regularly get them wrong. It helps to decide in advance what would show you that you are wrong.
+
+### Forward guidance
+
+A central bank’s communication about where its interest rate policy is likely to go. It aims to steer expectations in the markets even before rates actually change.
+
+### Free cash flow
+
+The money a company really has left after all investments: operating cash flow minus capital expenditure. Dividends, share buybacks and debt repayments are paid from it. Many investors watch it because it depends less on accounting rules than profit does.
+
+### FTSE 100
+
+An index of the 100 largest companies by market value listed on the London Stock Exchange, calculated by FTSE Russell. Many of its members earn a large part of their revenue abroad. Like the [S&P 500](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#s-p-500), it is usually quoted without dividends.
+
+### Fund
+
+A pool in which the money of many investors is collected and invested according to fixed rules, for example in stocks or bonds. In actively managed funds, a fund manager picks the securities; in index funds such as most [ETFs](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#etf), the selection follows an index. The fund’s assets are held separately from those of the fund company.
+
+### Fundamental analysis
+
+Valuing a company based on its business figures, such as revenue, profit, debt and cash flow. The aim is to estimate a fair value and compare it with the share price. Ratios such as the [P/E ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#p-e-ratio) help. Its counterpart is [technical analysis](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#technical-analysis).
+
+### Future
+
+A binding forward contract: buyer and seller commit today to trade an underlying at a fixed price on a later date. Futures are traded on futures exchanges and used with [leverage](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#leverage), for hedging or speculation. Unlike an [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option), a future is an obligation, not a right.
+
+### Futures market
+
+The market for deals that are agreed today and settled later, such as [futures](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#future) and [options](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option). It is used for hedging and speculation. The counterpart is the [spot market](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spot-market).
+
+### Gamma
+
+Shows how much an option’s [delta](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#delta) changes when the price of the underlying moves by $1. Gamma is highest for options that are [at the money](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#at-the-money) shortly before expiry.
+
+### Gamma squeeze
+
+A price rise that feeds on itself: when many investors buy [calls](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call), the market makers who sold them buy the stock to hedge. Those purchases push the price further up, which forces more hedging.
+
+### Gap
+
+A gap in the chart when price opens above the previous day’s high and stays above it all day (or, for a downward gap, below the previous day’s low). Typical triggers are news outside trading hours, such as quarterly results. Technical analysis distinguishes several types of gap with different meanings. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Golden cross
+
+The 50-day [moving average](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#moving-average) crosses above the 200-day moving average. It is considered a bullish signal for the longer-term trend. Like the [death cross](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#death-cross), it often comes late because both lines lag behind the price.
+
+### Goodwill
+
+A balance sheet item that arises from acquisitions: the part of the purchase price above the value of the net assets acquired, for example for the brand or the customer base. If an acquisition turns out to be too expensive, goodwill has to be written down, which hits profit.
+
+### Growth investing
+
+An investment strategy that focuses on fast-growing companies, even if their shares look expensive on ratios such as the [P/E ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#p-e-ratio). Investors hope that future profits will justify the high valuation. If the growth does not come, such stocks often fall particularly hard. The counterpart is [value investing](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#value-investing).
+
+### Guidance
+
+The outlook a company’s management gives for future revenue and profits, usually together with quarterly results. If guidance differs from analysts’ expectations, it often moves the share price more than the results themselves.
+
+### Hammer
+
+A candle with a small body at the top and a long lower wick that appears after a downtrend. It shows that sellers pushed the price down during the period, but buyers brought it back up. As a possible reversal signal, it needs confirmation. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Harami
+
+A two-candle pattern: the second, small candle sits completely inside the body of the first, large one. The Japanese word means “pregnant”. After a trend, it shows that momentum is stalling, but it is weaker than an [engulfing](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#engulfing) pattern. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Head and shoulders
+
+A reversal pattern made of three highs, in which the middle one, the head, is higher than the two outer ones, the shoulders. If price then falls below the [neckline](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#neckline), the pattern counts as confirmed and points to a turn downward. The inverse form appears after downtrends. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Heikin-Ashi
+
+A smoothed way of drawing candles in which each candle is calculated from averages of the current and the previous candle. Trends look calmer and clearer as a result. The prices shown, however, are not the prices actually traded.
+
+### High yield
+
+Bonds with a higher interest rate but weaker credit quality, also called junk bonds. The higher interest compensates for a higher risk that the issuer cannot pay.
+
+### Ichimoku
+
+A Japanese indicator system that draws several lines and a cloud, the kumo, on the chart. It aims to show trend, support and momentum at a glance. It was developed by the Japanese journalist Goichi Hosoda.
+
+### Implied volatility (IV)
+
+The volatility the market expects for the future, as priced into [options](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option). The higher it is, the more expensive options become. It often rises before events such as quarterly results and falls sharply afterwards, see [IV crush](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#iv-crush).
+
+### In the money (ITM)
+
+An [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) that has [intrinsic value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#intrinsic-value): for a [call](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call), the strike is below the current price; for a [put](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#put), it is above. Compare [at the money](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#at-the-money) and [out of the money](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#out-of-the-money).
+
+### Index
+
+A figure that sums up the performance of a defined group of securities, such as the [S&P 500](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#s-p-500) for 500 large US companies or the [FTSE 100](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#ftse-100) for the 100 largest companies on the London Stock Exchange. You cannot buy an index directly, but you can track it with an [ETF](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#etf) or an [index fund](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#index-fund). A price index only counts prices; a [total return index](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#total-return-index) also includes dividends.
+
+### Index fund
+
+A fund that tracks an [index](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#index) instead of having a manager pick stocks. Because it hardly trades and needs no research team, its costs are usually low. Index funds can be traded on an exchange as [ETFs](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#etf) or bought directly from the fund provider. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Indicator
+
+A line or figure calculated from prices or volume in technical analysis, such as the [RSI](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#rsi) or the [moving average](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#moving-average). Indicators aim to make trend, momentum or exaggerations visible. Because they are based on past prices, their signals often come late or are wrong.
+
+### Inflation
+
+The general rise in the prices of goods and services over time. With inflation, money loses purchasing power: the same amount buys less. Central banks such as the Federal Reserve, the Bank of England and the European Central Bank each aim for inflation of 2% a year over time. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Interest rate
+
+The price of borrowed money, usually in percent per year. Savers receive interest on their deposits, borrowers pay it. Rising rates make new bonds and savings accounts more attractive, but they make the prices of existing bonds fall and can weigh on share prices.
+
+### Intrinsic value
+
+The value something has in itself. For a company, it is the fair value that investors estimate from its business, for example with a [DCF](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#dcf) valuation. For an [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option), it is what the option would be worth if exercised immediately: for a call, the price minus the [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike).
+
+### Inverted yield curve
+
+Short-term interest rates are higher than long-term ones, while normally it is the other way round. In the US, an inverted yield curve has often come before a [recession](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#recession), but not every inversion has been followed by one.
+
+### Investment horizon
+
+The period for which you want to invest money before you need it again. The longer it is, the easier it is to sit out temporary falls in price. There is no guarantee, though. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### IPO
+
+An initial public offering: a company offers its shares to the public for the first time and has them traded on a stock exchange. If new shares are issued, the company receives fresh capital. Existing owners can also sell some of their shares.
+
+### Iron condor
+
+An options strategy made of four [options](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) that profits if a price stays within a range. Gains and losses are both limited. If the price breaks out of the range strongly, the strategy loses money.
+
+### ISIN
+
+The International Securities Identification Number is a 12-character code that identifies a security uniquely worldwide. It starts with a country code, such as US or GB. Alongside it, national codes such as the CUSIP in the US are common, and so is the [ticker symbol](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#ticker-symbol).
+
+### Island reversal
+
+A reversal pattern: price gaps in one direction, trades for a few days on an isolated “island” and then gaps back the other way. It is rare and eye-catching, but not a reliable signal on its own.
+
+### Issuer risk
+
+The risk that the issuer of a security becomes insolvent. For [certificates](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#certificate) and [warrants](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#warrant), that is the issuing bank: if it goes bust, the money can be lost even if your price forecast was right. There is no deposit protection for this, unlike for a savings account.
+
+### IV crush
+
+A sharp fall in [implied volatility](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#implied-volatility) after an expected event, such as quarterly results. Option prices then fall, even if the stock moved in the right direction.
+
+### IV rank
+
+Shows where the current [implied volatility](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#implied-volatility) of an underlying sits within its range over the past twelve months, on a scale from 0 to 100. A high IV rank means options are relatively expensive compared with the past year.
+
+### Key interest rate
+
+The rate at which commercial banks can borrow from or deposit money with the central bank. In the US, the Federal Reserve sets the federal funds rate; in the UK, the Bank of England sets Bank Rate. Rising key rates make loans more expensive and can weigh on share prices; falling rates usually have the opposite effect.
+
+### Kicker
+
+A strong two-candle reversal pattern: a candle is followed by one of the opposite colour that opens with a gap beyond the open of the first. The change in sentiment is abrupt and is often triggered by surprising news. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Knock-out certificate
+
+A leveraged product, also called a turbo, with a price threshold, the knock-out barrier. If the underlying touches the barrier, the product expires immediately, usually almost worthless. According to Germany’s financial regulator BaFin, 74.2% of retail investors who traded such turbo certificates lost money (analysis of 2019 to 2023, published 2025).
+
+### Leverage
+
+Leverage amplifies the movement of an underlying, both up and down. With a leverage of five, a product moves about five times as much as the underlying. Losses can therefore pile up very quickly, with some products up to a [total loss](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#total-loss). More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### Limit order
+
+An order that is only executed at a set price or better. When buying, the limit sets the maximum price; when selling, the minimum price. If the limit is not reached, the order is not executed. More: https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html
+
+### Liquidity
+
+How easily a security can be bought or sold without moving its price much. For liquid stocks, the [spread](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spread) is small; for thinly traded stocks, it is large. For companies, liquidity means something else: the ability to pay bills on time.
+
+### Liquidity grab
+
+A brief spike above an old high or below an old low that triggers the stop orders placed there before price reverses. The term comes from Smart Money Concepts. The [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method) describes the same thing as a [spring](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spring) and an [UTAD](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#utad).
+
+### Long and short
+
+Going long means betting on rising prices, usually by buying. Going short means betting on falling prices, for example through [short selling](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#short-selling) or with derivatives. Short positions carry a theoretically unlimited risk of loss, because a price can rise without limit. More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### MACD
+
+Short for Moving Average Convergence Divergence: the difference between the 12-period and the 26-period [EMA](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#ema), plus a signal line and a histogram. Crossovers of the lines and of the zero line count as signals for a trend’s momentum. In sideways phases, it gives many false signals.
+
+### Margin call
+
+A broker’s demand to add money when losses eat up the collateral deposited, the margin. If you do not pay, your positions are often closed out by force, usually at the worst moment. For retail CFD accounts in the UK and the EU, providers must close positions once the account falls to half of the required margin.
+
+### Margin of safety
+
+A safety discount when buying: investors only buy a stock well below the value they have calculated themselves. That leaves a buffer in case their valuation was too optimistic. The idea goes back to Benjamin Graham, the founder of [value investing](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#value-investing).
+
+### Market capitalisation
+
+The stock market value of a company: share price times number of shares. It shows how the market values the whole company. Many indices weight their members by it, often only by the freely tradable part of the shares.
+
+### Market maker
+
+A dealer who continuously quotes buy and sell prices for a security so that it can be traded at any time. Market makers earn the [spread](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spread) between the two prices. Many brokers route their customers’ orders to market makers.
+
+### Market order
+
+An order without a price limit that is executed at the next available price. In fast markets or for thinly traded securities, the execution price can differ clearly from the last price shown.
+
+### Marubozu
+
+A candle with no or almost no wicks: the open and the close are at the high and the low of the period. A green marubozu shows that buyers were in control from start to finish, a red one that sellers were. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Measured move
+
+A way to estimate a price target: the height of a pattern or of the first move is projected from the breakout point. If a flag forms after a rise of $20, the target after the breakout is about $20 higher. The target is a guide, not a promise. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Moat
+
+A lasting competitive advantage that protects a company from competition, such as a strong brand, network effects, high switching costs or patents. The term was made famous above all by the investor Warren Buffett. Companies with a wide moat can often defend high profits for longer.
+
+### Momentum
+
+The strength and speed of a price move. Indicators such as the [RSI](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#rsi) or the [MACD](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#macd) measure momentum. As an investment strategy, momentum means buying stocks that have recently risen particularly strongly.
+
+### Morning star
+
+A three-candle pattern at the end of a downtrend: a long red candle, a small candle that shows indecision and a long green candle that closes well into the body of the first. It points to a possible turn upward. The counterpart is the [evening star](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#evening-star). More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Moving average
+
+The average of prices over a fixed number of days, which moves forward with each new day. It smooths out swings and makes the [trend](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#trend) visible. The 50-day and the 200-day lines are well known. More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### MSCI World
+
+A stock index from the provider MSCI with large and mid-sized companies from developed countries: around 1,250 companies from 23 countries (as of October 2026). It is the basis of many ETFs but contains no emerging markets. Because it is weighted by market value, the largest countries and companies, above all the US, carry a high weight. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Nasdaq-100
+
+An index of 100 of the largest non-financial companies listed on the Nasdaq stock exchange. It is heavily weighted towards technology and has historically swung more than broader indices such as the [S&P 500](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#s-p-500).
+
+### Neckline
+
+A line that connects the lows between the highs in reversal patterns such as [head and shoulders](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#head-and-shoulders) or the double top, and the highs between the lows in the inverse forms. Only a close beyond the neckline confirms the pattern. The price target is often derived from it. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Net margin
+
+Net profit divided by revenue. It shows how much of each dollar of sales is left as profit at the end. Margins differ a lot between sectors, so compare companies from the same industry.
+
+### OBV (on-balance volume)
+
+A volume indicator by Joseph Granville: a day’s volume is added when the price rises and subtracted when it falls. If OBV rises with the price, the trend counts as confirmed by [volume](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#volume). If the two move apart, that is a form of [divergence](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#divergence).
+
+### Open interest
+
+The number of [options](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) or [futures](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#future) contracts that are open and have not yet been closed. Rising open interest can show that new money is flowing into a market.
+
+### Option
+
+A contract that gives the buyer the right, but not the obligation, to buy ([call](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call)) or sell ([put](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#put)) an underlying at an agreed price by or on a set date. For this, the buyer pays a [premium](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#premium). The seller of the option, the writer, takes on an obligation.
+
+### Option chain
+
+An overview of all [calls](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call) and [puts](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#put) on an underlying, sorted by [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike) and expiry date. It shows prices, volume and [open interest](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#open-interest) at a glance.
+
+### Order block
+
+A term from Smart Money Concepts: the last candle against the direction before a strong move starts. Large orders are presumed to sit in this zone, and price often reacts there when it returns. In classic terms, it corresponds to a support or resistance zone.
+
+### Order book
+
+The list of all open buy and sell orders for a security, sorted by price. The highest buy price is the bid, the lowest sell price the ask. When the two meet, a trade happens and with it a new [share price](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#share-price).
+
+### Out of the money (OTM)
+
+An [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) with no [intrinsic value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#intrinsic-value): for a call, the strike is above the current price; for a put, below it. Its price consists only of [time value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#time-value).
+
+### Overbought and oversold
+
+Technical analysis terms for a price that has risen (overbought) or fallen (oversold) very sharply in a short time. This is often measured with the [RSI](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#rsi). An overbought stock can still keep rising.
+
+### P/B ratio (price-to-book)
+
+A company’s market value divided by its equity on the balance sheet. A P/B ratio below 1 means the market values the company below its book equity. That can be an opportunity or a sign of problems.
+
+### P/E ratio (price-to-earnings)
+
+The share price divided by [earnings per share](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#earnings-per-share). The P/E ratio shows how many years of profit investors pay for a share. A low P/E does not automatically mean cheap, because it depends heavily on the sector and on growth.
+
+### P/S ratio (price-to-sales)
+
+A company’s market value divided by its annual revenue. The P/S ratio is used above all for companies that do not yet make a profit and therefore have no meaningful [P/E ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#p-e-ratio). What counts as a reasonable P/S depends heavily on sector and margin.
+
+### Paper trading
+
+Practising trading with virtual money instead of real money, in an app, a simulator or a broker’s [demo account](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#demo-account). You test strategies, order types and your own discipline without financial risk. What it cannot fully train is how it feels to lose real money. More: https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html
+
+### Payout ratio
+
+The share of profit that a company pays out as a [dividend](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#dividend). If a company pays a $1 dividend on earnings of $4 per share, the ratio is 25%. If it stays above 100% for long, the company is paying out more than it earns, and that cannot last forever.
+
+### Pennant
+
+A continuation pattern that looks like a small flag: after a steep move, the flagpole, price consolidates in a small triangle that narrows to a point. It usually lasts only a short time and often resolves in the direction of the prior trend. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Pivot points
+
+Calculated support and resistance levels based on the previous day’s high, low and close. The pivot point itself is the average of these three values. Day traders use the levels as a guide for the current day.
+
+### PMI
+
+Purchasing managers’ index: a monthly survey of purchasing managers about orders, production and employment. A reading above 50 signals growth, below 50 a contraction. Because it is published early, markets watch it closely.
+
+### POC
+
+Short for point of control: the price at which the most volume was traded within a period, as shown in a volume profile. Traders treat it as an important zone where price often reacts.
+
+### Portfolio
+
+All of a person’s or a fund’s investments together, such as stocks, bonds, ETFs and cash. Its mix determines opportunities and risks. If the mix drifts away from the plan over time, you bring it back with [rebalancing](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#rebalancing).
+
+### Position size
+
+How much money, or how many shares, you put into a single trade or holding. Many traders set it so that a loss down to the [stop-loss](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#stop-loss) costs only a small, predetermined part of the account. The 1% rule is well known for this. More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### Premium
+
+The price the buyer of an [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) pays the seller. It consists of [intrinsic value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#intrinsic-value) and [time value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#time-value). If the option expires worthless, the premium is lost for the buyer and earned by the seller.
+
+### Protective put
+
+An options strategy: you own a stock and buy a [put](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#put) on it as insurance. If the price falls below the [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike), the put offsets the losses. The cost is the [premium](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#premium).
+
+### Put
+
+An [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) that gives the right to sell a security at the agreed price, the [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike). A put gains value when the price falls and is therefore also used to hedge a portfolio. If the price rises, it can expire worthless.
+
+### Quantitative easing (QE)
+
+Large-scale bond purchases by a central bank to lower long-term interest rates and bring more money into the economy. The Federal Reserve, the Bank of England and the European Central Bank used QE above all after the financial crisis and during the Covid crisis. Reducing these holdings is called quantitative tightening.
+
+### R-multiple
+
+The result of a trade in multiples of the planned risk. If you risk $200 and win $500, that is a trade of +2.5R; a loss at the stop counts as −1R. This makes trades comparable regardless of the position size. More: https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html
+
+### Rebalancing
+
+Bringing a [portfolio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#portfolio) back to its planned mix. Because investments rise and fall by different amounts, their shares shift over time. When rebalancing, you sell part of the winners or buy more of the laggards.
+
+### Recession
+
+A phase in which a country’s economic output shrinks. As a rule of thumb, a recession is when gross domestic product falls for two quarters in a row; in the US, a committee of the National Bureau of Economic Research dates recessions using a broader set of data. Stock markets often anticipate such developments, so prices can fall beforehand.
+
+### Resistance
+
+A price zone where a rising price has stopped several times in the past because sellers became active there. If price breaks clearly above it, resistance often turns into [support](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#support). More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Return
+
+The income from an investment relative to the money invested, usually in percent per year. It includes price gains as well as interest and dividends. Past returns are no guarantee for the future. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Risk-reward ratio (RRR)
+
+The ratio between the possible profit and the possible loss of a trade. It is the distance from the entry to the price target divided by the distance from the entry to the [stop-loss](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#stop-loss). On its own, it says nothing about how likely a trade is to work. More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### ROE (return on equity)
+
+A company’s net profit divided by its equity. It shows how much profit a company makes from its owners’ money. A high ROE can also come from a lot of debt, so it is worth checking the [equity ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#equity-ratio).
+
+### ROIC
+
+Return on invested capital, meaning on equity and debt together. If ROIC stays above the cost of capital, a company creates value. Many quality-focused investors pay particular attention to this figure.
+
+### RSI (Relative Strength Index)
+
+An [indicator](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#indicator) that measures, on a scale from 0 to 100, how strong recent upward moves were compared with downward moves. High readings, usually above 70, count as [overbought](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#overbought-and-oversold), low readings below 30 as oversold. In strong trends, the RSI can stay in the extreme zone for a long time.
+
+### Rule of 40
+
+A rule of thumb for software companies: revenue growth in percent plus profit margin in percent should add up to at least 40. A company growing 30% a year with a 10% margin meets it exactly.
+
+### S&P 500
+
+A US stock index of 500 large companies, weighted by market value and run by S&P Dow Jones Indices. It counts as the benchmark for the US stock market and is the basis of many index funds and ETFs. Including dividends, it returned an average of 10.02% a year from 1928 to 2025, with years of heavy losses in between (data: Aswath Damodaran, NYU Stern, January 2026). More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Savings plan
+
+Investing a fixed amount regularly, for example every month into an ETF or a fund; also called a regular investment plan. When prices are low you get more units, when they are high fewer. A savings plan takes the question of the right moment off your hands, but it does not protect against losses. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Security
+
+A tradable right to an asset, such as a stock, a bond or a fund unit. It used to be a paper certificate; today it is usually held electronically in a [brokerage account](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#brokerage-account).
+
+### Selling climax
+
+According to the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method), a panic sell-off on extreme volume at the end of a downtrend and the start of an [accumulation](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#accumulation). Fearful investors sell while big investors buy. A fast recovery often follows.
+
+### Share buyback
+
+A company buys back its own shares on the stock market. Because fewer shares are then in circulation, [earnings per share](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#earnings-per-share) rise even if total profit stays the same. Besides the [dividend](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#dividend), buybacks are a way to return money to shareholders.
+
+### Share price
+
+The price at which a security is traded on the stock exchange. It results from supply and demand and changes constantly during trading hours. The last price of a trading day is the [closing price](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#closing-price).
+
+### Shooting star
+
+A candle with a small body at the bottom and a long upper wick that appears after a rise. It shows that buyers could not hold a higher level and counts as a possible signal of a turn downward. The same shape after a downtrend is called an inverted hammer. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Short selling
+
+Selling borrowed securities in the hope of buying them back cheaper later. If the price falls, the difference is the profit; if it rises, you make a loss. Because prices can in theory rise without limit, the risk of loss is unlimited too.
+
+### Short squeeze
+
+A fast price rise that forces short sellers to close their positions by buying. These purchases push the price up even further. A well-known example is GameStop stock in January 2021.
+
+### Sign of strength (SOS)
+
+According to the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method), a strong rise on high volume at the end of an [accumulation](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#accumulation). It shows that demand now outweighs supply.
+
+### SMA (simple moving average)
+
+The average of closing prices over a fixed number of days, with each day counting equally. The best known is the 200-day SMA, the 200-day line. It reacts more slowly than the [EMA](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#ema).
+
+### Spinning top
+
+A candle with a small body and wicks on both sides. Both sides fought, but neither won. After a strong move, it can show that the trend is losing steam, but like the [doji](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#doji), it needs confirmation. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Split
+
+A company divides its shares: in a 4-for-1 split, one share becomes four and the price falls to a quarter. The value of your stake does not change. Companies often split so that single shares look more affordable again.
+
+### Spot market
+
+The market in which deals are settled promptly, for example a normal stock purchase on an exchange. Stock trades in the US have settled one business day after the trade (T+1) since May 2024; in the EU, settlement takes two business days, with a switch to one day planned for 11 October 2027. The counterpart is the [futures market](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#futures-market).
+
+### Spread
+
+The difference between the [bid and ask](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bid-and-ask) prices. It is a hidden cost of every purchase and sale. For heavily traded securities, the spread is usually small; for thinly traded ones, it is larger.
+
+### Spring
+
+According to the [Wyckoff method](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#wyckoff-method), a brief break below the support of an [accumulation](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#accumulation), after which price quickly returns to the range. It triggers stops and lets big investors buy cheaply. A spring on low volume counts as bullish, but it can also fail.
+
+### Squeeze
+
+A phase of very low volatility, recognisable by tightly contracted [Bollinger Bands](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bollinger-bands). A strong move often follows. The squeeze does not show in which direction.
+
+### Stochastic
+
+An oscillator by George Lane that shows where the closing price sits within the range of the last few days. Readings above 80 count as overbought, below 20 as oversold. As with the [RSI](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#rsi), these are not reliable reversal signals in strong trends.
+
+### Stock
+
+A security that represents a share in a company, which is why it is also called a share. If you own stock, you are a co-owner of the company, usually have a vote at the shareholders’ meeting and receive a [dividend](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#dividend) if the company pays one. The [share price](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#share-price) is set on the stock exchange by supply and demand. More: https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html
+
+### Stock exchange
+
+An organised market where securities such as stocks, bonds and ETFs are traded under fixed rules. Supply and demand determine the price there. Well-known examples are the New York Stock Exchange, Nasdaq and the London Stock Exchange. More: https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html
+
+### Stop-loss
+
+An order that sells automatically when the price reaches or falls below a set level. It is meant to limit losses. If the price [gaps](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap), the sale can be executed well below that level. More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### Straddle
+
+An options strategy: buying (or selling) a [call](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call) and a [put](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#put) with the same [strike](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#strike) and expiry. A bought straddle profits from a big move in either direction; a sold one profits if the price barely moves.
+
+### Strike
+
+The agreed price at which the holder of an [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) may buy ([call](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call)) or sell ([put](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#put)) the security, also called the exercise price. Whether an option has [intrinsic value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#intrinsic-value) depends on the distance between the price and the strike.
+
+### Support
+
+A price zone where a falling price has stopped several times in the past because buyers stepped in there. If price falls clearly below it, support often turns into [resistance](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#resistance). More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Swing trading
+
+A trading style in which positions are held for a few days to a few weeks to capture a larger price swing. Swing traders usually work with daily charts and need less screen time than day traders. Overnight [gaps](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#gap) are an extra risk. More: https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html
+
+### Tax-advantaged account
+
+An account in which investments can grow tax-free or tax-deferred within annual limits. Examples are the ISA in the UK, the 401(k) and the IRA in the US, the TFSA and the RRSP in Canada, superannuation in Australia and KiwiSaver in New Zealand. The rules and limits differ by country and change regularly. More: https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html
+
+### Technical analysis
+
+Analysing price charts, trading volume and [indicators](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#indicator) to spot trends and possible turning points. Its counterpart is [fundamental analysis](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#fundamental-analysis), which examines the value of the company. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Theta
+
+Shows how much value an [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) loses per day through [time decay](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#time-decay), all else being equal. It works against option buyers and in favour of option sellers.
+
+### Three white soldiers
+
+Three long green candles in a row, each closing higher than the one before and near its high. The pattern shows sustained buying pressure, especially after a decline. The bearish counterpart is three black crows: three long red candles in a row. More: https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html
+
+### Ticker symbol
+
+A short code of letters, sometimes with numbers, that identifies a stock or ETF on an exchange, such as AAPL for Apple on Nasdaq. Brokers and apps use it to find securities quickly. The same company can have different tickers on different exchanges.
+
+### Time decay
+
+An [option](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) loses value as its remaining term shrinks, because there is less time left for a favourable move. The effect speeds up shortly before expiry. See also [theta](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#theta).
+
+### Time value
+
+The part of an [option’s](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) price above its [intrinsic value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#intrinsic-value). It reflects the chance that the option gains value before expiry and melts to zero by the expiry date.
+
+### Total loss
+
+Losing all the money invested, for example when a company goes bust or a leveraged product becomes worthless. With some deals, such as [short selling](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#short-selling) or futures with margin calls, the loss can even exceed the stake.
+
+### Total return index
+
+An index in which dividends are notionally reinvested. Germany’s [DAX](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#dax) is a total return index, whereas well-known indices such as the [S&P 500](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#s-p-500), the Dow Jones and the [FTSE 100](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#ftse-100) are usually quoted as price indices without dividends. Comparisons between the two types can therefore be misleading.
+
+### Trailing stop
+
+A [stop-loss](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#stop-loss) that automatically moves up at a fixed distance when prices rise but stays put when they fall. It locks in gains without you having to adjust it all the time. If the price gaps, the sale can happen well below the stop.
+
+### Trend
+
+The basic direction in which a price moves over a period. An uptrend shows higher highs and higher lows, a downtrend lower highs and lower lows. Without a clear direction, it is called a sideways phase. More: https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html
+
+### Triangle
+
+A chart pattern in which the swings get narrower until price breaks out. In an ascending triangle, resistance is flat and the lows rise; in a descending triangle, support is flat and the highs fall; in a symmetrical triangle, both lines converge. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### UTAD
+
+Short for upthrust after distribution: a last breakout above the range at the end of a [distribution](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#distribution) that lures in late buyers before the price falls. It is the counterpart of the [spring](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#spring) and a classic [bull trap](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#bull-trap).
+
+### Value investing
+
+An investment strategy that aims to buy stocks below their calculated [intrinsic value](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#intrinsic-value), for example with a low [P/E ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#p-e-ratio) or [P/B ratio](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#p-b-ratio). It was founded by Benjamin Graham; its best-known follower is Warren Buffett. The risk: some stocks are cheap because the business is getting worse.
+
+### Vega
+
+Shows how much an [option’s](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#option) price changes when [implied volatility](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#implied-volatility) changes by one percentage point. Options with a long remaining term have a high vega.
+
+### VIX
+
+The volatility index of the Cboe exchange in Chicago, which calculates the expected volatility of the [S&P 500](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#s-p-500) from option prices. It usually rises when investors are nervous and is therefore also called the fear gauge.
+
+### Volatility
+
+A measure of how much the price of a security fluctuates. High volatility means large swings up and down and thus a higher risk of short-term losses. It is usually calculated as the standard deviation of returns.
+
+### Volume
+
+The number of shares traded, or the value traded, in a security over a period. On a chart, it usually appears as bars below the price. Moves on high volume are considered more meaningful than those on low volume.
+
+### VWAP
+
+Short for volume-weighted average price: the average price of a day, weighted by volume. It shows at what price trading took place on average. Large investors use it as a benchmark for their execution, day traders as a guide.
+
+### Warrant
+
+A security issued by a bank that represents an option right, such as a [call](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#call) or a [put](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#put). Warrants can be traded on exchange every trading day and react to the underlying with leverage. Besides the price risk, investors carry the [issuer risk](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#issuer-risk) of the bank.
+
+### Wedge
+
+A chart pattern in which both boundary lines point in the same direction and converge. A rising wedge often shows fading strength and frequently ends with a break to the downside; a falling wedge more often the other way round. More: https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html
+
+### Wyckoff method
+
+A method of chart analysis by Richard D. Wyckoff that reads price and volume to detect what big investors are doing. It describes a cycle of [accumulation](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#accumulation), uptrend, [distribution](https://fotiadisapps.de/InQuestly/en/blog/glossary.html#distribution) and downtrend. Many phases can only be identified clearly in hindsight.

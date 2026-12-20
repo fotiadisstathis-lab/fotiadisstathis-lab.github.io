@@ -90,6 +90,47 @@
 - [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/): Übersicht über alle 39 Ratgeber-Artikel.
 - [Vollständige Textfassung](https://fotiadisapps.de/llms-full.txt): alle Artikel und das Börsenlexikon als reiner Text.
 
+## English: InQuestly – Learn Investing (iPhone)
+
+The app is also available in English (App Store name "InQuestly: Learn Investing", in the US, UK, Ireland, Canada, Australia and New Zealand).
+
+- What it is: a learning app for stock market beginners. It offers short lessons (about 5 minutes a day), chart games, daily forecasts and forecast duels against friends.
+- Scope:
+  - 16 courses with 122 lessons, from "What is a stock?" to ETFs, savings plans, financial ratios, chart analysis, options and strategies.
+  - 17 games and trainers, 96 chart and candlestick patterns.
+- Free:
+  - 4 courses with 32 lessons, including "Investing 101" with savings plans and ETFs.
+  - 5 trainers, forecasts and duels.
+  - 4 new lessons every day (8 with Pro).
+  - No ads, not even in the free version.
+- InQuestly Pro: all courses and trainers, double learning pace and unlimited energy. In the US $8.99 a month, $44.99 a year (first month free) or $119.99 once; in the UK £8.99, £44.99 or £99.99. Prices vary by country.
+- No risk:
+  - No real money, no brokerage account, no broker and no investment advice.
+  - The practice charts are reconstructed. Forecasts are scored with real closing prices.
+- Data:
+  - No account needed. Progress is stored on the iPhone and in your own iCloud.
+  - Usage analytics only run with consent.
+- Platform and language: iPhone only (iOS), there is no Android version. English and German, age rating 4+.
+- [Download on the App Store](https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=llms-en&mt=8)
+- [Website in English](https://fotiadisapps.de/InQuestly/en/)
+- [Support](https://fotiadisapps.de/InQuestly/en/support.html)
+- [Privacy policy](https://fotiadisapps.de/InQuestly/en/privacy.html)
+
+## English guides
+
+- [Bull vs Bear Market: What Bullish and Bearish Really Mean](https://fotiadisapps.de/InQuestly/en/blog/bull-vs-bear-market.html): Bull and bear markets explained simply: what bullish and bearish mean, when a drop counts as a bear market, real S&P 500 examples and where the symbols come from.
+- [Learn Investing with an App: How to Choose the Right One](https://fotiadisapps.de/InQuestly/en/blog/learn-investing-app.html): Learn investing and stocks with an app: the types of stock market apps, a checklist for a good learning app and how to practise without real money.
+- [The Stock Market for Beginners: 7 Steps to Understand Stocks](https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html): Learn the stock market from scratch: stocks, indices, ETFs, how prices form, order types, risk, costs and charts, explained in 7 simple steps.
+- [How to Start Investing: A Step-by-Step Guide for Beginners](https://fotiadisapps.de/InQuestly/en/blog/how-to-start-investing.html): How to start investing as a beginner: emergency fund, goals, risk, ETFs, compound interest, fees and staying calm in a crash, with worked examples.
+- [Paper Trading: 10 Exercises to Practise Trading Without Real Money](https://fotiadisapps.de/InQuestly/en/blog/paper-trading.html): Paper trading and practice trading without real money: 10 exercises with answers on candles, order types, stop-losses and position size, plus demo accounts compared.
+- [Stock Market Game: How to Practise Investing for Free](https://fotiadisapps.de/InQuestly/en/blog/stock-market-game.html): Stock market game, stock simulator or learning game? How to practise stocks for free, without real money or sign-up, and what makes a good investing game.
+- [Candlestick Patterns for Beginners: The 8 Most Important Candlesticks](https://fotiadisapps.de/InQuestly/en/blog/candlestick-patterns.html): Hammer, doji, engulfing, morning star and more: the 8 most important candlestick patterns explained simply, with charts and a cheat sheet of all 34 patterns.
+- [Chart Patterns: The 7 Most Important Formations Explained Simply](https://fotiadisapps.de/InQuestly/en/blog/chart-patterns.html): How to spot chart patterns: head and shoulders, double bottom, flag, pennant, triangle and rectangle with price targets, plus a cheat sheet of 62 formations.
+- [How to Read Candlestick Charts: Every Candle Explained](https://fotiadisapps.de/InQuestly/en/blog/how-to-read-candlestick-charts.html): How to read candlestick charts: what the body, wicks and colour mean, how to read open, high, low and close, and which timeframe suits beginners.
+- [How to Learn Trading: A Beginner’s Guide to Practising Without Risk](https://fotiadisapps.de/InQuestly/en/blog/learn-trading.html): Learn trading as a beginner: basics, charts, risk, a trading plan and strategies, and how to practise without real money before you risk any.
+- [Stock market glossary](https://fotiadisapps.de/InQuestly/en/blog/glossary.html): 224 investing and trading terms, each explained in two or three sentences.
+- [All English articles](https://fotiadisapps.de/InQuestly/en/blog/)
+
 ## DeepVault (iPhone)
 
 - Zeigt, was Meetings kosten und wie viel Zeit für konzentrierte Arbeit bleibt. Die Auswertung läuft nur auf dem iPhone.
