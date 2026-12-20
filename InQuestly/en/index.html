@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>InQuestly: Learn Investing – Stock Market Game for iPhone</title>
+<meta name="description" content="Learn investing in 5 minutes a day: a stock market game with short lessons, chart training and forecast duels, with no real money. The basics are free.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/en/">
+<link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/">
+<link rel="alternate" hreflang="en" href="https://fotiadisapps.de/InQuestly/en/">
+<link rel="alternate" hreflang="x-default" href="https://fotiadisapps.de/InQuestly/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/en/">
+<meta property="og:title" content="InQuestly: learn investing like a game">
+<meta property="og:description" content="Learn investing like a game: charts, key metrics and forecast duels in 5 minutes a day, with no real money. The basics are free, and you can try the yearly plan free for a month.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/en/og-start.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="InQuestly – learn investing like a game">
+<meta property="og:site_name" content="InQuestly">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5A46E6">
+<link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../icon-180.png">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../inapp.js" defer></script>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* InQuestly – English landing page in the store look v67: bold colour fields as levels, big rounded type, the app's dragons, real app screens.
+   Same design as the German page (../index.html). No third-party files: the font is local (Nunito, OFL) and only stands in for SF Pro Rounded. */
+@font-face { font-family: "IQ Nunito"; src: url("../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --violett-tief: #4935D4; --nacht: #20184A; --gruen: #15A055; --blau: #1D8BF1; --gelb: #FFC83A; --orange: #FF9419;
+  --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1); --feder: cubic-bezier(.34, 1.56, .64, 1);
+  --kopf-h: 64px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--kopf-h) + 16px);
+  /* iPhone: when overscrolling and behind the status bar, violet shows at the top and night blue at the bottom instead of white */
+  background: linear-gradient(var(--violett) 50%, var(--nacht) 50%); }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.0625rem/1.55 var(--schrift); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+[hidden] { display: none !important; }
+a, button, summary { -webkit-tap-highlight-color: transparent; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+p { margin: 0; }
+h1, h2, h3 { margin: 0; font-family: var(--rund); font-weight: 900; letter-spacing: -0.025em; line-height: .98; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 10px; }
+.huelle { width: min(1180px, 100% - 40px); margin-inline: auto; }
+.weg-zu { position: absolute; left: -999px; top: 8px; background: var(--gelb); color: var(--nacht); padding: 10px 14px; border-radius: 12px; z-index: 50; font-weight: 700; }
+.weg-zu:focus { left: 12px; }
+
+/* Store button */
+.laden { display: inline-flex; align-items: center; gap: 12px; padding: 16px 26px 16px 22px; border-radius: 999px; background: #fff; color: var(--nacht);
+  font: 800 1.125rem/1 var(--rund); text-decoration: none; box-shadow: 0 10px 30px rgba(20, 10, 80, .28); transition: transform .18s var(--raus), box-shadow .18s var(--raus); }
+.laden svg { width: 26px; height: 26px; flex: none; }
+.laden:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(20, 10, 80, .34); }
+.laden:active { transform: scale(.97); }
+.laden--violett { background: var(--violett); color: #fff; box-shadow: 0 10px 30px rgba(90, 70, 230, .35); }
+.klein { font-size: .875rem; opacity: .8; }
+
+/* Header */
+.kopf { position: fixed; inset: 0 0 auto; z-index: 40; height: var(--kopf-h); color: #fff; background-color: var(--violett); transition: background-color .35s var(--raus), color .35s var(--raus), box-shadow .35s var(--raus); view-transition-name: kopf; }
+.kopf .huelle { height: 100%; display: flex; align-items: center; gap: 28px; }
+.marke { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; margin-right: auto; }
+.marke img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .18); }
+.kopf nav { display: flex; gap: 22px; font-weight: 600; font-size: .9375rem; }
+.kopf nav a { text-decoration: none; opacity: .9; }
+.kopf nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.kopf .laden { padding: 10px 16px; font-size: .9375rem; box-shadow: none; }
+.kopf .sprache { font-weight: 800; font-size: .875rem; letter-spacing: .02em; text-decoration: none; opacity: .9; padding: 6px 2px; }
+.kopf .sprache:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.kopf.fest { background: color-mix(in srgb, var(--grund) 92%, transparent); color: var(--text); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.kopf.fest .laden { background: var(--violett); color: #fff; }
+.fortschritt { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; overflow: hidden; }
+.fortschritt i { display: block; height: 100%; background: var(--steigt); transform-origin: left; transform: scaleX(0); }
+@media (max-width: 860px) { .kopf nav { display: none; } .kopf .huelle { gap: 16px; } }
+
+/* Level 1: hero with a playable phone */
+.held { background: var(--violett); color: #fff; padding: calc(var(--kopf-h) + 116px) 0 88px; position: relative; overflow: hidden; }
+.held .huelle { display: grid; grid-template-columns: 1.08fr .92fr; gap: 56px; align-items: center; }
+.held h1 { font-size: clamp(3.4rem, 8.4vw, 8.4rem); }
+.held h1 span { display: block; }
+.held .lead { font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.5; max-width: 30ch; margin-top: 28px; opacity: .95; }
+.held .aktion { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 36px; }
+.held .hinweis { margin-top: 22px; font-size: .9375rem; opacity: .85; display: flex; align-items: center; gap: 10px; }
+.held .hinweis svg { width: 22px; height: 22px; flex: none; }
+@media (max-width: 900px) {
+  .held { padding-top: calc(var(--kopf-h) + 28px); padding-bottom: 64px; }
+  .held .huelle { grid-template-columns: 1fr; gap: 108px; }
+  .held .hinweis .pfeil-seite { display: none; }
+}
+@media (min-width: 901px) { .held .hinweis .pfeil-unten { display: none; } }
+
+/* Load sequence: lines rise out of a mask, the phone springs up, the dragon hops along */
+.zeile { display: block; overflow: hidden; padding-bottom: .06em; margin-bottom: -.06em; }
+.zeile > span { display: block; }
+.js .zeile > span { transform: translateY(105%); }
+.bereit .zeile > span { transform: none; transition: transform .9s var(--raus); }
+.bereit .zeile:nth-child(2) > span { transition-delay: .09s; }
+.bereit .zeile:nth-child(3) > span { transition-delay: .18s; }
+.js .einblenden { opacity: 0; transform: translateY(14px); }
+.bereit .einblenden { opacity: 1; transform: none; transition: opacity .7s var(--raus) .35s, transform .7s var(--raus) .35s; }
+.spielbuehne { position: relative; isolation: isolate; justify-self: center; }
+.js .spielbuehne { transform: translateY(70px); opacity: 0; }
+.bereit .spielbuehne { transform: none; opacity: 1; transition: transform 1s var(--feder) .2s, opacity .5s var(--raus) .2s; }
+
+/* Phone frame */
+.handy { --b: 11px; position: relative; width: var(--w, 340px); border-radius: 56px; padding: var(--b); background: #0E0D16;
+  box-shadow: 0 40px 90px rgba(16, 8, 70, .42), 0 12px 30px rgba(16, 8, 70, .24), inset 0 0 0 2px #2B2938; }
+.handy .bildschirm { position: relative; border-radius: 46px; overflow: hidden; background: #F2F2F7; aspect-ratio: 1206 / 2622; }
+.handy .bildschirm > img { width: 100%; height: 100%; object-fit: cover; }
+.insel { position: absolute; left: 50%; top: 2.6%; width: 31%; height: 3.9%; border-radius: 99px; background: #000; transform: translateX(-50%); z-index: 6; }
+
+/* The game inside the phone (rebuilt like “Bull or bear?” in the app) */
+.spiel { --w: min(350px, 86vw, calc((100svh - 230px) * .5)); }
+@media (max-width: 900px) { .spiel { --w: min(350px, 86vw); } }
+.spiel .bildschirm { aspect-ratio: 9 / 17.6; color: #1C1C1E; font-family: var(--schrift); display: flex; flex-direction: column; padding: 15% 5.5% 6%; gap: 12px; }
+.sp-oben { display: flex; align-items: center; gap: 12px; }
+.sp-zu { width: 30px; height: 30px; border-radius: 50%; background: #E5E5EA; position: relative; flex: none; }
+.sp-zu::before, .sp-zu::after { content: ""; position: absolute; left: 9px; right: 9px; top: 14px; height: 2px; border-radius: 2px; background: #8E8E93; transform: rotate(45deg); }
+.sp-zu::after { transform: rotate(-45deg); }
+.sp-balken { flex: 1; height: 8px; border-radius: 99px; background: #E5E5EA; overflow: hidden; }
+.sp-balken i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--steigt); transition: width .5s var(--raus); }
+.sp-qp { font: 800 .875rem/1 var(--rund); color: #C98A00; display: inline-flex; align-items: center; gap: 4px; }
+.sp-qp.pop { animation: pop .28s var(--feder); }
+.sp-titel { text-align: center; font: 800 1.0625rem/1.2 var(--rund); }
+.sp-karte { background: #fff; border-radius: 26px; padding: 14px 14px 12px; box-shadow: 0 1px 0 rgba(0, 0, 0, .04), 0 8px 24px rgba(0, 0, 0, .06); flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.sp-kopf { display: flex; justify-content: space-between; align-items: baseline; font-size: .8125rem; color: #8E8E93; }
+.sp-kopf b { font: 800 1rem/1 var(--rund); color: #1C1C1E; }
+.sp-chart { width: 100%; flex: 1; min-height: 150px; margin: 6px 0 4px; }
+.sp-chart .gitter { stroke: #EFEFF4; stroke-width: 1; }
+.sp-chart .k-auf { fill: var(--steigt); stroke: var(--steigt); }
+.sp-chart .k-ab { fill: var(--faellt); stroke: var(--faellt); }
+.sp-chart .docht { stroke-width: 1.2; }
+.sp-chart .vol { fill: #E5E5EA; }
+.sp-chart .verdeckt rect { fill: #F7F7FA; stroke: #C7C7CC; stroke-dasharray: 5 5; }
+.sp-chart .verdeckt text { font: 800 30px var(--rund); fill: #C7C7CC; }
+.sp-chart .verdeckt { transition: opacity .3s var(--raus); }
+.sp-chart.offen .verdeckt { opacity: 0; }
+.sp-chart .neu { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(0); opacity: 0; }
+.sp-chart.offen .neu { animation: wachsen .14s var(--raus) forwards; animation-delay: calc(var(--i) * 70ms); }
+.sp-frage { text-align: center; font-size: .875rem; color: #8E8E93; }
+.sp-knoepfe { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sp-knoepfe button { appearance: none; border: 0; border-radius: 18px; padding: 15px 10px; font: 800 1rem/1 var(--rund); cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;
+  background: #fff; color: #1C1C1E; box-shadow: 0 1px 0 rgba(0, 0, 0, .05), 0 6px 16px rgba(0, 0, 0, .07); transition: transform .12s var(--raus), background-color .2s; }
+.sp-knoepfe button svg { width: 18px; height: 18px; }
+.sp-knoepfe button[data-wahl="ab"] svg { color: var(--faellt); }
+.sp-knoepfe button[data-wahl="auf"] svg { color: var(--steigt); }
+.sp-knoepfe button:active { transform: scale(.96); }
+.sp-knoepfe button:disabled { cursor: default; }
+.sp-knoepfe button.richtig { background: #0F8445; color: #fff; }
+.sp-knoepfe button.richtig svg { color: #fff; }
+.sp-knoepfe button.falsch { background: #D63A31; color: #fff; animation: wackeln .4s; }
+.sp-knoepfe button.falsch svg { color: #fff; }
+.sp-ergebnis { position: absolute; left: 0; right: 0; bottom: 0; z-index: 5; background: #fff; border-radius: 30px 30px 46px 46px; padding: 22px 22px 26px; box-shadow: 0 -10px 40px rgba(0, 0, 0, .12);
+  transform: translateY(105%); transition: transform .42s var(--feder); display: grid; gap: 10px; }
+.sp-ergebnis.an { transform: none; }
+.sp-ergebnis h3 { font-size: 1.5rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+.sp-ergebnis h3 .plus { font: 900 .9375rem/1 var(--rund); color: #fff; background: var(--gelb); color: var(--nacht); padding: 6px 10px; border-radius: 99px; }
+.sp-ergebnis.gut h3 { color: var(--gruen); }
+.sp-ergebnis.schlecht h3 { color: var(--faellt); }
+.sp-ergebnis p { font-size: .9375rem; line-height: 1.45; color: #3A3A3C; }
+.sp-weiter { appearance: none; border: 0; border-radius: 16px; padding: 15px; background: var(--violett); color: #fff; font: 800 1rem/1 var(--rund); cursor: pointer; text-decoration: none; text-align: center; transition: transform .12s var(--raus); }
+.sp-weiter:active { transform: scale(.97); }
+.sp-weiter.hell { background: #EFEDFD; color: var(--violett); }
+.spiel-fuss { margin-top: 18px; text-align: center; font-size: .8125rem; opacity: .78; }
+
+/* The dragon peeks over the phone and reacts */
+.drache { position: absolute; z-index: -1; width: 46%; right: 2%; bottom: calc(100% - 62px); transform-origin: 50% 100%; }
+.bereit .drache img { animation: atmen 1.6s ease-in-out 1.4s infinite; }
+.drache img { width: 100%; height: auto; transform-origin: 50% 100%; }
+.drache.hops img { animation: hops .45s var(--feder); }
+.drache.wackel img { animation: wackeln-drache .5s ease-in-out; }
+
+/* Levels 2–6: stations with a sticky phone, the colour changes per station */
+.stationen { --farbe: var(--violett); background-color: var(--farbe); color: #fff; transition: background-color .7s var(--raus), color .5s var(--raus); padding: 112px 0 40px; }
+.stationen[data-ton="dunkel"] { color: var(--nacht); }
+.stationen > .huelle > h2 { font-size: clamp(2.6rem, 6vw, 5.2rem); max-width: 14ch; }
+.stationen .unterzeile { margin-top: 20px; font-size: 1.1875rem; max-width: 46ch; opacity: .92; }
+.stationen-raster { display: grid; grid-template-columns: 1fr minmax(300px, 380px); gap: 72px; margin-top: 40px; }
+.station { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; padding: 40px 0; opacity: .35; transition: opacity .5s var(--raus); }
+.station.an { opacity: 1; }
+.station .nummer { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; font: 900 1.5rem/1 var(--rund); background: rgba(255, 255, 255, .18); margin-bottom: 22px; transition: background-color .4s, color .4s, transform .4s var(--feder); }
+.station.an .nummer { background: #fff; color: var(--farbe); transform: scale(1.06); }
+.stationen[data-ton="dunkel"] .station .nummer { background: rgba(32, 24, 74, .12); }
+.stationen[data-ton="dunkel"] .station.an .nummer { background: var(--nacht); color: var(--gelb); }
+.station h3 { font-size: clamp(2.2rem, 4.4vw, 3.9rem); max-width: 13ch; }
+.station p { margin-top: 18px; font-size: 1.1875rem; line-height: 1.55; max-width: 42ch; }
+.station .zusatz { margin-top: 14px; font-size: .9375rem; max-width: 46ch; }
+.station figure { display: none; margin: 32px 0 0; }
+.fix { position: sticky; top: calc(var(--kopf-h) + 6vh); height: calc(100vh - var(--kopf-h) - 12vh); display: grid; place-items: center; }
+.fix .handy { --w: min(330px, calc((100vh - var(--kopf-h) - 12vh) * .46)); }
+.fix .bildschirm img { position: absolute; inset: 0; opacity: 0; transform: translateY(18px) scale(.985); transition: opacity .45s var(--raus), transform .55s var(--raus); }
+.fix .bildschirm img.an { opacity: 1; transform: none; }
+@media (max-width: 900px) {
+  .stationen { padding-top: 80px; }
+  .stationen-raster { grid-template-columns: 1fr; gap: 0; }
+  .fix { display: none; }
+  .station { min-height: 0; opacity: 1; padding: 56px 0; }
+  .station figure { display: block; }
+  .station figure .handy { --w: min(300px, 78vw); margin-inline: auto; }
+}
+
+/* Level 7: learning path with 16 stops */
+.lernweg { background: var(--grund); padding: 128px 0 120px; }
+.lernweg h2 { font-size: clamp(2.6rem, 6.4vw, 5.6rem); max-width: 15ch; }
+.zahl { font-variant-numeric: tabular-nums; }
+@media (min-width: 360px) { .satz { white-space: nowrap; } }
+.lernweg .unterzeile { margin-top: 22px; font-size: 1.1875rem; color: var(--text-2); max-width: 58ch; }
+.weg { position: relative; list-style: none; margin: 72px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); row-gap: 64px; }
+.weg-linie { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.weg-linie path { fill: none; stroke: var(--linie); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 2 14; }
+.weg-linie path.spur { stroke: var(--violett); stroke-dasharray: none; stroke-width: 6; transition: stroke-dashoffset .3s var(--raus); }
+.weg li { position: relative; display: grid; justify-items: center; text-align: center; gap: 12px; padding: 0 10px; align-content: start; }
+/* Snake line like a board game: rows 2 and 4 run from right to left */
+@media (min-width: 761px) {
+  .weg li:nth-of-type(5) { grid-area: 2 / 4; } .weg li:nth-of-type(6) { grid-area: 2 / 3; } .weg li:nth-of-type(7) { grid-area: 2 / 2; } .weg li:nth-of-type(8) { grid-area: 2 / 1; }
+  .weg li:nth-of-type(13) { grid-area: 4 / 4; } .weg li:nth-of-type(14) { grid-area: 4 / 3; } .weg li:nth-of-type(15) { grid-area: 4 / 2; } .weg li:nth-of-type(16) { grid-area: 4 / 1; }
+}
+.punkt { width: 76px; height: 76px; border-radius: 26px; display: grid; place-items: center; font: 900 1.6rem/1 var(--rund); color: #fff; background: var(--k);
+  box-shadow: 0 8px 0 color-mix(in srgb, var(--k) 70%, #000), 0 14px 24px color-mix(in srgb, var(--k) 40%, transparent); }
+.weg li.pro .punkt { background: var(--karte); color: var(--k); box-shadow: inset 0 0 0 4px var(--k), 0 8px 0 var(--linie); }
+/* Stops unlock as soon as the path reaches them while scrolling */
+.js .weg .punkt { transition: transform .5s var(--feder), opacity .3s var(--raus); }
+.js .weg li > b, .js .weg li > small { transition: opacity .4s var(--raus); }
+.js .weg li:not(.an) .punkt { transform: scale(.4); opacity: 0; }
+.js .weg li:not(.an) > b, .js .weg li:not(.an) > small { opacity: .25; }
+.weg li b { font: 800 1.0625rem/1.2 var(--rund); max-width: 15ch; }
+.weg li small { font-size: .875rem; color: var(--text-2); }
+.weg li small em { font-style: normal; font-weight: 700; color: #0F8445; }
+.weg li.pro small em { color: var(--violett); }
+@media (prefers-color-scheme: dark) { .weg li small em { color: #4FD889; } .weg li.pro small em { color: #A99DFF; } }
+.weg-legende { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 64px; color: var(--text-2); font-size: .9375rem; }
+.weg-legende span { display: inline-flex; align-items: center; gap: 10px; }
+.weg-legende i { width: 18px; height: 18px; border-radius: 6px; background: var(--gruen); }
+.weg-legende i.pro { background: transparent; box-shadow: inset 0 0 0 3px var(--violett); }
+@media (max-width: 760px) {
+  .weg { grid-template-columns: 1fr; row-gap: 34px; }
+  .weg li { grid-template-columns: 76px 1fr; justify-items: start; text-align: left; align-items: center; column-gap: 18px; row-gap: 2px; width: 84%; }
+  .weg li:nth-of-type(4n+2), .weg li:nth-of-type(4n+4) { margin-left: 8%; }
+  .weg li:nth-of-type(4n+3) { margin-left: 16%; }
+  .weg li .punkt { grid-row: span 2; }
+}
+
+/* Level 8: built honestly */
+.ehrlich { background: var(--nacht); color: #fff; padding: 128px 0; }
+.ehrlich h2 { font-size: clamp(2.6rem, 6.2vw, 5.4rem); max-width: 13ch; }
+.ehrlich .unterzeile { margin-top: 20px; font-size: 1.1875rem; max-width: 52ch; color: #CFC9F2; }
+.versprechen { list-style: none; margin: 64px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 56px; }
+.versprechen li { display: grid; gap: 10px; align-content: start; }
+.versprechen svg { width: 40px; height: 40px; color: var(--gelb); margin-bottom: 6px; }
+.versprechen b { font: 800 1.375rem/1.2 var(--rund); }
+.versprechen p { color: #CFC9F2; }
+@media (max-width: 860px) { .versprechen { grid-template-columns: 1fr; gap: 36px; } }
+
+/* Level 9: pricing with a switch like in the app */
+.preise { background: var(--nebel); padding: 128px 0; }
+.preise h2 { font-size: clamp(2.6rem, 6vw, 5.2rem); max-width: 14ch; }
+.preis-raster { display: grid; grid-template-columns: .85fr 1.15fr; gap: 24px; margin-top: 56px; align-items: stretch; }
+.plan { background: var(--karte); border-radius: 34px; padding: 34px 34px 36px; display: flex; flex-direction: column; gap: 18px; }
+.plan h3 { font-size: 2rem; }
+.plan .betrag { font: 900 clamp(3rem, 6vw, 4.6rem)/1 var(--rund); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.plan .betrag small { font: 700 1rem/1.3 var(--schrift); letter-spacing: 0; color: var(--text-2); display: block; margin-top: 10px; }
+.plan ul { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 12px; }
+.plan li { display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; }
+.plan li svg { width: 22px; height: 22px; color: var(--gruen); margin-top: 2px; }
+.plan--pro { background: var(--violett); color: #fff; }
+.plan--pro li svg { color: var(--gelb); }
+.plan--pro .betrag small { color: #DCD6FF; }
+.umschalter { display: grid; grid-template-columns: repeat(3, 1fr); background: rgba(255, 255, 255, .14); border-radius: 18px; padding: 5px; position: relative; isolation: isolate; }
+.umschalter button { appearance: none; border: 0; background: none; color: #fff; font: 800 .9375rem/1 var(--rund); padding: 13px 6px; border-radius: 14px; cursor: pointer; position: relative; z-index: 1; transition: color .25s; }
+.umschalter button[aria-pressed="true"] { color: var(--violett); }
+.umschalter .gleiter { position: absolute; z-index: 0; top: 5px; bottom: 5px; left: 5px; width: calc((100% - 10px) / 3); border-radius: 14px; background: #fff; transition: transform .38s var(--feder); }
+.spar { display: inline-block; margin-left: 10px; vertical-align: middle; font: 900 .875rem/1 var(--rund); background: var(--gelb); color: var(--nacht); padding: 7px 10px; border-radius: 99px; letter-spacing: 0; }
+.betrag .wert { display: inline-block; }
+.betrag .wert.neu { animation: tauschen .35s var(--raus); }
+.preis-fuss { margin-top: 28px; color: var(--text-2); font-size: .9375rem; max-width: 80ch; display: grid; gap: 10px; }
+.preis-fuss a { color: var(--violett); }
+@media (prefers-color-scheme: dark) { .preis-fuss a { color: #B3A9FF; } }
+@media (max-width: 860px) { .preis-raster { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 400px) { .plan { padding: 28px 22px 30px; } .umschalter button { padding-inline: 2px; font-size: .875rem; } }
+
+/* Guides and FAQ */
+.wissen { background: var(--grund); padding: 128px 0 112px; }
+.wissen h2 { font-size: clamp(2.2rem, 4.6vw, 3.8rem); max-width: 18ch; }
+.wissen .unterzeile { margin-top: 18px; color: var(--text-2); font-size: 1.125rem; max-width: 56ch; }
+.ratgeber { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 48px; margin-top: 52px; }
+.ratgeber h3 { font-size: 1.25rem; letter-spacing: -0.01em; padding-bottom: 14px; border-bottom: 3px solid var(--k, var(--violett)); }
+.ratgeber ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.ratgeber li a { display: block; padding: 11px 0; text-decoration: none; border-bottom: 1px solid var(--linie); line-height: 1.35; transition: color .2s, padding-left .25s var(--raus); }
+.ratgeber li a:hover { color: var(--violett); padding-left: 6px; }
+@media (prefers-color-scheme: dark) { .ratgeber li a:hover { color: #B3A9FF; } }
+.alle { display: inline-block; margin-top: 36px; font-weight: 700; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .alle { color: #B3A9FF; } }
+@media (max-width: 900px) { .ratgeber { grid-template-columns: 1fr; } }
+.fragen { margin-top: 112px; display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: start; }
+.fragen-liste { border-top: 1px solid var(--linie); }
+.fragen details { border-bottom: 1px solid var(--linie); }
+.fragen summary { list-style: none; cursor: pointer; padding: 22px 48px 22px 0; position: relative; font: 800 1.1875rem/1.3 var(--rund); letter-spacing: -0.01em; }
+.fragen summary::-webkit-details-marker { display: none; }
+.fragen summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 14px; height: 14px; margin-top: -10px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); transition: transform .3s var(--raus); opacity: .6; }
+.fragen details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+.antwort { overflow: hidden; }
+.antwort p { padding: 0 0 24px; color: var(--text-2); max-width: 66ch; }
+.antwort a { color: var(--violett); }
+@media (prefers-color-scheme: dark) { .antwort a { color: #B3A9FF; } }
+@media (max-width: 900px) { .fragen { grid-template-columns: 1fr; gap: 24px; margin-top: 88px; } }
+
+/* Closing */
+.schluss { background: var(--violett); color: #fff; padding: 120px 0 0; overflow: hidden; text-align: center; }
+.schluss h2 { font-size: clamp(2.8rem, 7.4vw, 6.6rem); max-width: 14ch; margin-inline: auto; }
+.schluss p { margin: 22px auto 0; font-size: 1.1875rem; max-width: 40ch; opacity: .92; }
+.schluss .laden { margin-top: 36px; }
+.schluss .klein { margin-top: 16px; }
+.drachen-reihe { display: flex; justify-content: center; align-items: flex-end; gap: clamp(8px, 3vw, 40px); margin-top: 64px; height: clamp(120px, 18vw, 210px); }
+.drachen-reihe img { height: 100%; width: auto; transform: translateY(32%); transition: transform .7s var(--feder); }
+.drachen-reihe img:nth-child(2) { height: 118%; }
+.schluss.sichtbar .drachen-reihe img { transform: translateY(14%); }
+.schluss.sichtbar .drachen-reihe img:nth-child(1) { transition-delay: .1s; }
+.schluss.sichtbar .drachen-reihe img:nth-child(3) { transition-delay: .2s; }
+@media (max-width: 480px) { .drachen-reihe { height: 108px; gap: 2px; } }
+
+/* Footer */
+.fuss { background: var(--nacht); color: #CFC9F2; padding: 56px 0 calc(48px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.fuss .huelle { display: grid; gap: 28px; }
+.fuss .reihe { display: flex; flex-wrap: wrap; gap: 12px 26px; }
+.fuss a { text-decoration: none; }
+.fuss a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.fuss .marke { color: #fff; }
+.fuss .rechtlich { max-width: 80ch; line-height: 1.5; }
+
+@keyframes pop { 0% { transform: scale(1); } 45% { transform: scale(1.18); } 100% { transform: scale(1); } }
+@keyframes wachsen { to { transform: scaleY(1); opacity: 1; } }
+@keyframes wackeln { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-6px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(3px); } }
+@keyframes atmen { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03, 1.025); } }
+@keyframes hops { 0% { transform: translateY(0); } 40% { transform: translateY(-22%) rotate(-4deg); } 70% { transform: translateY(0) scale(1.04, .96); } 100% { transform: translateY(0); } }
+@keyframes wackeln-drache { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } 75% { transform: rotate(-3deg); } }
+@keyframes tauschen { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+  .zeile > span, .einblenden, .spielbuehne { transform: none !important; opacity: 1 !important; }
+  .punkt, .weg li > b, .weg li > small { transform: none !important; opacity: 1 !important; }
+  .bereit .drache img { animation: none; }
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fotiadisapps.de/#organization","name":"Fotiadis Apps","url":"https://fotiadisapps.de/","logo":{"@type":"ImageObject","url":"https://fotiadisapps.de/InQuestly/icon-512.png"},"email":"support@fotiadisapps.de","founder":{"@type":"Person","name":"Stathis Fotiadis"}},{"@type":"MobileApplication","@id":"https://fotiadisapps.de/InQuestly/en/#app","name":"InQuestly: Learn Investing","alternateName":"InQuestly","description":"Learn investing like a game: short lessons, chart training and forecast duels, with no real money.","operatingSystem":"iOS","availableOnDevice":"iPhone","applicationCategory":"EducationalApplication","inLanguage":["en","de"],"url":"https://fotiadisapps.de/InQuestly/en/","downloadUrl":"https://apps.apple.com/app/id6834527194","image":"https://fotiadisapps.de/InQuestly/icon-512.png","screenshot":["https://fotiadisapps.de/InQuestly/app/en/lesson.jpg","https://fotiadisapps.de/InQuestly/app/en/patterns.jpg","https://fotiadisapps.de/InQuestly/app/en/forecast.jpg"],"featureList":["16 courses with 122 lessons, 4 courses with 32 lessons free","17 games and trainers, 5 of them free","Forecast duel against friends, scored with real closing prices","Practice charts with modelled price paths","No account, progress stays on your iPhone and in iCloud","No ads"],"contentRating":"4+","isAccessibleForFree":true,"offers":[{"@type":"Offer","name":"InQuestly free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"InQuestly Pro, monthly","price":"8.99","priceCurrency":"USD","eligibleRegion":{"@type":"Country","name":"US"}},{"@type":"Offer","name":"InQuestly Pro, yearly (first month free)","price":"44.99","priceCurrency":"USD","eligibleRegion":{"@type":"Country","name":"US"}},{"@type":"Offer","name":"InQuestly Pro, lifetime","price":"119.99","priceCurrency":"USD","eligibleRegion":{"@type":"Country","name":"US"}},{"@type":"Offer","name":"InQuestly Pro, monthly","price":"8.99","priceCurrency":"GBP","eligibleRegion":{"@type":"Country","name":"GB"}},{"@type":"Offer","name":"InQuestly Pro, yearly (first month free)","price":"44.99","priceCurrency":"GBP","eligibleRegion":{"@type":"Country","name":"GB"}},{"@type":"Offer","name":"InQuestly Pro, lifetime","price":"99.99","priceCurrency":"GBP","eligibleRegion":{"@type":"Country","name":"GB"}}],"author":{"@type":"Person","name":"Stathis Fotiadis"},"publisher":{"@id":"https://fotiadisapps.de/#organization"},"sameAs":["https://www.tiktok.com/@inquestlyapp","https://www.youtube.com/@InQuestlyApp","https://www.instagram.com/inquestlyapp/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Fotiadis Apps","item":"https://fotiadisapps.de/"},{"@type":"ListItem","position":2,"name":"InQuestly","item":"https://fotiadisapps.de/InQuestly/en/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is InQuestly investment advice?","acceptedAnswer":{"@type":"Answer","text":"No. InQuestly teaches how the stock market and trading work. We don't give buy or sell recommendations. Investing involves risk, up to the loss of all the money you invest."}},
+{"@type":"Question","name":"Is InQuestly a trading app or a broker?","acceptedAnswer":{"@type":"Answer","text":"No. InQuestly is a learning app. You can't buy or sell securities in it and you don't need a brokerage account. All exercises run without real money."}},
+{"@type":"Question","name":"Do I need to sign up?","acceptedAnswer":{"@type":"Answer","text":"No. InQuestly works without an account or email address. Your progress stays on your iPhone and in your iCloud."}},
+{"@type":"Question","name":"Is InQuestly available for Android?","acceptedAnswer":{"@type":"Answer","text":"At the moment, InQuestly is only available for iPhone (iOS)."}},
+{"@type":"Question","name":"Do I need a brokerage account or real money?","acceptedAnswer":{"@type":"Answer","text":"No. All exercises work with points and practice charts. Real money is never involved."}},
+{"@type":"Question","name":"Are the charts real?","acceptedAnswer":{"@type":"Answer","text":"For pattern exercises, InQuestly generates practice charts. Case studies and backtests use price paths modelled on publicly known historical data: highs, lows and outcome are accurate, the individual daily prices are simulated. Forecast duels are scored with real daily closing prices (Marketstack; currencies: ECB reference rates); indices, commodities and cryptocurrencies via exchange-traded funds. If you like, a live chart from TradingView shows the current price."}},
+{"@type":"Question","name":"What is free and what does it cost?","acceptedAnswer":{"@type":"Answer","text":"Four courses with 32 lessons, five trainers and the forecast duel are free forever. You get 4 new lessons a day, 8 with Pro. There are no ads. Everything else is part of Pro, and you can try the yearly plan free for one month. Your progress is always kept."}},
+{"@type":"Question","name":"Who is InQuestly for?","acceptedAnswer":{"@type":"Answer","text":"For beginners who finally want to understand the stock market, and for more advanced learners who want to practise chart analysis, options and professional methods step by step. It also suits school students: no real money and no account."}},
+{"@type":"Question","name":"What are coins for?","acceptedAnswer":{"@type":"Answer","text":"You earn coins with lessons, missions, league promotions and streaks. You can swap them for energy, streak shields, the weekend amulet, double QP or avatars. If you want to collect faster, you can buy coin packs in the App Store. There are no loot boxes."}},
+{"@type":"Question","name":"How does the forecast duel work?","acceptedAnswer":{"@type":"Answer","text":"You write a price forecast in one sentence, pick the time frame and target and send it to a friend. On the deadline, InQuestly checks it against the real price and reports the result. It's about points and bragging rights: no real money, no stakes."}},
+{"@type":"Question","name":"How do duels work?","acceptedAnswer":{"@type":"Answer","text":"You play first – a chart duel with 20 charts, a knowledge duel or a stock tip round – and send your friend a link. They play exactly the same round and send their result back. If the link doesn't open, they enter the code from the message in the app under “Accept a challenge” (for example “ABC123-17”). No account and no Game Center needed: InQuestly only uses Game Center for leaderboards. No real money, no stakes."}},
+{"@type":"Question","name":"What data do you store?","acceptedAnswer":{"@type":"Answer","text":"Your progress stays on your iPhone and in your own iCloud; there is no account. Only if you agree in the app do we record how you use it: with a random ID, without your name and without your IP address. You can switch this off at any time in Settings. The app shows no ads. Details are in the privacy policy."}}]}</script>
+</head>
+<body>
+<a class="weg-zu" href="#inhalt">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-store" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".12"/><path d="M12 6.5v8.2m-3.6-3.4 3.6 3.6 3.6-3.6M8 17.5h8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-auf" viewBox="0 0 24 24"><path d="M5 15.5 10 10l3.5 3.5L19 8M14.5 8H19v4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ab" viewBox="0 0 24 24"><path d="M5 8.5 10 14l3.5-3.5L19 16M14.5 16H19v-4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-haken" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".16"/><path d="m7.5 12.3 3 3 6-6.3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="kopf">
+  <div class="huelle">
+    <a class="marke" href="./" aria-label="InQuestly home"><img src="../icon-180.png" alt="" width="36" height="36">InQuestly</a>
+    <nav aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#learning-path">Learning path</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="sprache" href="../" hreflang="de" lang="de" aria-label="Deutsche Version">DE</a>
+    <a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&amp;ct=web-en&amp;mt=8">Get it free</a>
+  </div>
+  <div class="fortschritt" aria-hidden="true"><i></i></div>
+</header>
+
+<main id="inhalt">
+<section class="held" aria-labelledby="titel">
+  <div class="huelle">
+    <div>
+      <h1 id="titel"><span class="zeile"><span>Learn investing</span></span><span class="zeile"><span>like a</span></span><span class="zeile"><span>game.</span></span></h1>
+      <p class="lead einblenden">Short lessons, chart games and forecasts against friends. 5 minutes a day, no real money.</p>
+      <div class="aktion einblenden">
+        <a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&amp;ct=web-en&amp;mt=8"><svg aria-hidden="true"><use href="#i-store"/></svg>Download on the App Store</a>
+        <span class="klein">Free for iPhone, with in-app purchases</span>
+      </div>
+      <p class="hinweis einblenden">
+        <svg class="pfeil-seite" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="pfeil-unten" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Try it right here: will the price rise or fall?
+      </p>
+    </div>
+
+    <div class="spielbuehne">
+      <div class="handy spiel" role="group" aria-label="Mini-game: Bull or bear?">
+        <div class="bildschirm">
+          <span class="insel" aria-hidden="true"></span>
+          <div class="sp-oben"><span class="sp-zu" aria-hidden="true"></span><div class="sp-balken" aria-hidden="true"><i></i></div><span class="sp-qp" aria-live="polite"><span class="sp-qp-wert">0</span> QP</span></div>
+          <p class="sp-titel">Bull or bear?</p>
+          <div class="sp-karte">
+            <div class="sp-kopf"><b class="sp-ticker">KRN</b><span>Daily chart</span></div>
+            <svg class="sp-chart" viewBox="0 0 300 200" preserveAspectRatio="none" role="img" aria-label="Practice chart with a hidden ending"></svg>
+            <p class="sp-frage">Bearish or bullish?</p>
+          </div>
+          <div class="sp-knoepfe">
+            <button type="button" data-wahl="ab"><svg aria-hidden="true"><use href="#i-ab"/></svg>Bearish</button>
+            <button type="button" data-wahl="auf"><svg aria-hidden="true"><use href="#i-auf"/></svg>Bullish</button>
+          </div>
+          <div class="sp-ergebnis" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="drache" aria-hidden="true"><img src="../app/drache-lern.svg" alt="" width="252" height="240"></div>
+      <p class="spiel-fuss">Practice charts, modelled like in the app. No real money.</p>
+    </div>
+  </div>
+</section>
+
+<section class="stationen" id="how-it-works" aria-labelledby="how-it-works-title">
+  <div class="huelle">
+    <h2 id="how-it-works-title">Five minutes. Five stops.</h2>
+    <p class="unterzeile">This is what a day with InQuestly looks like, screen by screen from the real app.</p>
+    <div class="stationen-raster">
+      <div class="stationen-text">
+        <article class="station" data-i="0" data-farbe="#5A46E6">
+          <span class="nummer">1</span>
+          <h3>One idea per card.</h3>
+          <p>Every lesson is made of short cards with a sketch or chart and ends with a quiz. From “What is a stock?” all the way to Fibonacci, options and Wyckoff.</p>
+          <figure><div class="handy"><div class="bildschirm"><span class="insel"></span><img src="../app/en/lesson.jpg" alt="Lesson card “Support” with a chart in InQuestly" loading="lazy" width="720" height="1565"></div></div></figure>
+        </article>
+        <article class="station" data-i="1" data-farbe="#0F8445">
+          <span class="nummer">2</span>
+          <h3>17 games to practise.</h3>
+          <p>In “Bull or bear?” you decide where a chart goes next. In “Pattern detective” you hunt for formations. Your hit rate shows how often you’re right.</p>
+          <p class="zusatz">Five games are free, the rest are part of Pro. Practice charts are modelled.</p>
+          <figure><div class="handy"><div class="bildschirm"><span class="insel"></span><img src="../app/en/patterns.jpg" alt="Pattern detective: which pattern do you see?" loading="lazy" width="720" height="1565"></div></div></figure>
+        </article>
+        <article class="station" data-i="2" data-farbe="#1673DB">
+          <span class="nummer">3</span>
+          <h3>The price decides.</h3>
+          <p>A daily call every trading day: will Tesla rise, will Bitcoin fall? In the forecast duel you write your forecast in one sentence and challenge your friends.</p>
+          <p class="zusatz">Scored with real closing prices. You play for points, never for money.</p>
+          <figure><div class="handy"><div class="bildschirm"><span class="insel"></span><img src="../app/en/forecast.jpg" alt="Forecast tab with the daily call and the forecast duel" loading="lazy" width="720" height="1565"></div></div></figure>
+        </article>
+        <article class="station" data-i="3" data-farbe="#FFC83A" data-ton="dunkel">
+          <span class="nummer">4</span>
+          <h3>With friends, not alone.</h3>
+          <p>Play 20 charts and send the round as a link, and your friend plays exactly the same one. In the weekly league you climb from Bronze to Legend.</p>
+          <p class="zusatz">No account needed. Until your friends join, rivals marked as AI step in.</p>
+          <figure><div class="handy"><div class="bildschirm"><span class="insel"></span><img src="../app/en/league.jpg" alt="Weekly league with this week’s table" loading="lazy" width="720" height="1565"></div></div></figure>
+        </article>
+        <article class="station" data-i="4" data-farbe="#FF9419" data-ton="dunkel">
+          <span class="nummer">5</span>
+          <h3>A little every day.</h3>
+          <p>Daily goal, missions, your streak and a weekly challenge with 25 tasks. Widgets keep you up to date on your Home Screen.</p>
+          <figure><div class="handy"><div class="bildschirm"><span class="insel"></span><img src="../app/en/missions.jpg" alt="Missions with daily goal and daily chest" loading="lazy" width="720" height="1565"></div></div></figure>
+        </article>
+      </div>
+      <div class="fix" aria-hidden="true">
+        <div class="handy">
+          <div class="bildschirm">
+            <span class="insel"></span>
+            <img class="an" src="../app/en/lesson.jpg" alt="" loading="lazy">
+            <img src="../app/en/patterns.jpg" alt="" loading="lazy">
+            <img src="../app/en/forecast.jpg" alt="" loading="lazy">
+            <img src="../app/en/league.jpg" alt="" loading="lazy">
+            <img src="../app/en/missions.jpg" alt="" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lernweg" id="learning-path" aria-labelledby="learning-path-title">
+  <div class="huelle">
+    <h2 id="learning-path-title"><span class="satz"><span class="zahl" data-zahl="16">16</span> courses.</span> <span class="satz"><span class="zahl" data-zahl="122">122</span> lessons.</span> <span class="satz">One path.</span></h2>
+    <p class="unterzeile">Each course builds on the one before. The first four are free forever, the rest are part of Pro. On top of that: 96 chart and candlestick patterns, 17 games and trainers and 14 case studies from market history.</p>
+    <ol class="weg">
+      <li style="--k:#f472b6;--i:0"><span class="punkt">1</span><b>Stock market basics</b><small>6 lessons, <em>free</em></small></li>
+      <li style="--k:#22c55e;--i:1"><span class="punkt">2</span><b>Investing 101</b><small>8 lessons, <em>free</em></small></li>
+      <li style="--k:#16a34a;--i:2"><span class="punkt">3</span><b>Chart analysis &amp; patterns</b><small>8 lessons, <em>free</em></small></li>
+      <li style="--k:#f59e0b;--i:3"><span class="punkt">4</span><b>Fundamentals &amp; key metrics</b><small>10 lessons, <em>free</em></small></li>
+      <li class="pro" style="--k:#fb7185;--i:4"><span class="punkt">5</span><b>Candlestick patterns</b><small>5 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#a78bfa;--i:5"><span class="punkt">6</span><b>Strategy &amp; psychology</b><small>5 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#38bdf8;--i:6"><span class="punkt">7</span><b>News &amp; macro</b><small>8 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#34d399;--i:7"><span class="punkt">8</span><b>Financial products</b><small>5 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#2dd4bf;--i:8"><span class="punkt">9</span><b>Reading indicators</b><small>9 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#f59e0b;--i:9"><span class="punkt">10</span><b>From real markets</b><small>14 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#5e5ce6;--i:10"><span class="punkt">11</span><b>Market theories</b><small>7 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#0ea5e9;--i:11"><span class="punkt">12</span><b>Options &amp; trading types</b><small>11 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#ff9f0a;--i:12"><span class="punkt">13</span><b>Trading strategies</b><small>8 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#818cf8;--i:13"><span class="punkt">14</span><b>Advanced formations</b><small>5 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#bf5af2;--i:14"><span class="punkt">15</span><b>Fibonacci &amp; Elliott</b><small>8 lessons, <em>Pro</em></small></li>
+      <li class="pro" style="--k:#c084fc;--i:15"><span class="punkt">16</span><b>Pro methods</b><small>5 lessons, <em>Pro</em></small></li>
+    </ol>
+    <p class="weg-legende"><span><i></i>Free, forever</span><span><i class="pro"></i>With InQuestly Pro</span></p>
+  </div>
+</section>
+
+<section class="ehrlich" id="safe" aria-labelledby="honest-title">
+  <div class="huelle">
+    <h2 id="honest-title">Built honestly.</h2>
+    <p class="unterzeile">InQuestly is a learning app. We don’t sell you stocks or signals, and your data stays with you.</p>
+    <ul class="versprechen">
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 26 26 14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M17 15.5h6.5M17 20h5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><b>No real money</b><p>No brokerage account, no broker, no stakes. You play for points and bragging rights.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 7 10v9c0 8 5.6 13.6 13 16 7.4-2.4 13-8 13-16v-9Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="m14 20 4.5 4.5L27 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Not investment advice</b><p>We explain how the stock market works. There are no buy or sell recommendations.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="17" width="22" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 17v-4a6 6 0 0 1 12 0v4" fill="none" stroke="currentColor" stroke-width="3"/></svg><b>No account</b><p>No email, no password. Your progress stays on your iPhone and in your iCloud.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="5" width="18" height="30" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M17 29h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="17" r="4" fill="currentColor"/></svg><b>Everything on your iPhone</b><p>Your forecasts are read right on your device, and nothing goes to AI services. Usage analytics only run if you agree.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 14 21l6 6 13-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 12h7v7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Honest charts</b><p>Practice charts are modelled. Forecasts are scored with real closing prices.</p></li>
+      <li><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="9" width="30" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 20h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><b>No ads</b><p>Even the free version shows no ads. You learn without interruptions.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="preise" id="pricing" aria-labelledby="pricing-title">
+  <div class="huelle">
+    <h2 id="pricing-title">Start free. Go Pro when you want more.</h2>
+    <div class="preis-raster">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="betrag"><span class="null">$0</span><small>forever</small></p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>4 courses with 32 lessons</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>4 new lessons a day, no ads</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>5 games and trainers</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>Forecast duel, missions, leagues and stats</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>Energy that refills by itself</li>
+        </ul>
+      </div>
+      <div class="plan plan--pro">
+        <h3>InQuestly Pro</h3>
+        <div class="umschalter" role="group" aria-label="Choose a plan">
+          <span class="gleiter" aria-hidden="true"></span>
+          <button type="button" data-plan="0" aria-pressed="false">Monthly</button>
+          <button type="button" data-plan="1" aria-pressed="true">Yearly</button>
+          <button type="button" data-plan="2" aria-pressed="false">Lifetime</button>
+        </div>
+        <p class="betrag"><span class="wert">$44.99</span><span class="spar">Save 58%</span><small class="wert-info">per year, just $3.75 a month. Try it free for one month.</small></p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>Twice the pace: 8 new lessons a day</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>All 16 courses and 122 lessons</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>All 17 games and trainers</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>Unlimited energy</li>
+          <li><svg aria-hidden="true"><use href="#i-haken"/></svg>A streak shield every Monday, double coins and 300 bonus coins a month</li>
+        </ul>
+      </div>
+    </div>
+    <div class="preis-fuss">
+      <p><span class="preis-land">Prices for the App Store in the US.</span> The App Store always shows the price for your country before you buy. Subscriptions are billed through the App Store and can be cancelled there at any time. Your progress is always kept. Optional coin packs for energy, power-ups and avatars, with no loot boxes.</p>
+      <p>InQuestly is a learning app and not investment advice. Investing involves risk, up to the loss of all the money you invest. <a href="../haftungsausschluss.html" hreflang="de">Disclaimer and risk notice (in German)</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="wissen" id="guides" aria-labelledby="guides-title">
+  <div class="huelle">
+    <h2 id="guides-title">Guides: learn the stock market</h2>
+    <p class="unterzeile">Free articles to read, with examples, worked numbers and the matching exercises in the app.</p>
+    <div class="ratgeber">
+      <div style="--k:#5A46E6">
+        <h3>Getting started</h3>
+        <ul>
+          <li><a href="blog/how-to-start-investing.html">How to start investing: a roadmap for beginners</a></li>
+          <li><a href="blog/stock-market-for-beginners.html">The stock market for beginners: 7 steps</a></li>
+          <li><a href="blog/learn-investing-app.html">Learn investing with an app: how to pick the right one</a></li>
+          <li><a href="blog/bull-vs-bear-market.html">Bull vs bear market: what the terms mean</a></li>
+          <li><a href="blog/glossary.html">Stock market glossary from A to Z</a></li>
+        </ul>
+      </div>
+      <div style="--k:#15A055">
+        <h3>Reading charts</h3>
+        <ul>
+          <li><a href="blog/how-to-read-candlestick-charts.html">How to read candlestick charts</a></li>
+          <li><a href="blog/candlestick-patterns.html">Candlestick patterns: the 8 most important ones</a></li>
+          <li><a href="blog/chart-patterns.html">Chart patterns: the 7 most important formations</a></li>
+        </ul>
+      </div>
+      <div style="--k:#FF9419">
+        <h3>Practising</h3>
+        <ul>
+          <li><a href="blog/stock-market-game.html">Stock market game and simulator apps: practise for free</a></li>
+          <li><a href="blog/paper-trading.html">Paper trading: 10 exercises without real money</a></li>
+          <li><a href="blog/learn-trading.html">How to learn trading without risking money</a></li>
+        </ul>
+      </div>
+    </div>
+    <a class="alle" href="blog/">All articles on the blog</a>
+
+    <div class="fragen" id="faq">
+      <h2>Frequently asked questions</h2>
+      <div class="fragen-liste">
+        <details><summary>Is InQuestly investment advice?</summary><div class="antwort"><p>No. InQuestly teaches how the stock market and trading work. We don’t give buy or sell recommendations. Investing involves risk, up to the loss of all the money you invest.</p></div></details>
+        <details><summary>Is InQuestly a trading app or a broker?</summary><div class="antwort"><p>No. InQuestly is a learning app. You can’t buy or sell securities in it and you don’t need a brokerage account. All exercises run without real money.</p></div></details>
+        <details><summary>Do I need to sign up?</summary><div class="antwort"><p>No. InQuestly works without an account or email address. Your progress stays on your iPhone and in your iCloud.</p></div></details>
+        <details><summary>Is InQuestly available for Android?</summary><div class="antwort"><p>At the moment, InQuestly is only available for iPhone (iOS).</p></div></details>
+        <details><summary>Do I need a brokerage account or real money?</summary><div class="antwort"><p>No. All exercises work with points and practice charts. Real money is never involved.</p></div></details>
+        <details><summary>Are the charts real?</summary><div class="antwort"><p>For pattern exercises, InQuestly generates practice charts. Case studies and backtests use price paths modelled on publicly known historical data: highs, lows and outcome are accurate, the individual daily prices are simulated. Forecast duels are scored with real daily closing prices (Marketstack; currencies: ECB reference rates); indices, commodities and cryptocurrencies via exchange-traded funds. If you like, a live chart from TradingView shows the current price.</p></div></details>
+        <details><summary>What is free and what does it cost?</summary><div class="antwort"><p>Four courses with 32 lessons, five trainers and the forecast duel are free forever. You get 4 new lessons a day, 8 with Pro. There are no ads. Everything else is part of Pro, and you can try the yearly plan free for one month. Your progress is always kept.</p></div></details>
+        <details><summary>Who is InQuestly for?</summary><div class="antwort"><p>For beginners who finally want to understand the stock market, and for more advanced learners who want to practise chart analysis, options and professional methods step by step. It also suits school students: no real money and no account.</p></div></details>
+        <details><summary>What are coins for?</summary><div class="antwort"><p>You earn coins with lessons, missions, league promotions and streaks. You can swap them for energy, streak shields, the weekend amulet, double QP or avatars. If you want to collect faster, you can buy coin packs in the App Store. There are no loot boxes.</p></div></details>
+        <details><summary>How does the forecast duel work?</summary><div class="antwort"><p>You write a price forecast in one sentence, pick the time frame and target and send it to a friend. On the deadline, InQuestly checks it against the real price and reports the result. It’s about points and bragging rights: no real money, no stakes.</p></div></details>
+        <details><summary>How do duels work?</summary><div class="antwort"><p>You play first – a chart duel with 20 charts, a knowledge duel or a stock tip round – and send your friend a link. They play exactly the same round and send their result back. If the link doesn’t open, they enter the code from the message in the app under “Accept a challenge” (for example “ABC123-17”). No account and no Game Center needed: InQuestly only uses Game Center for leaderboards. No real money, no stakes.</p></div></details>
+        <details><summary>What data do you store?</summary><div class="antwort"><p>Your progress stays on your iPhone and in your own iCloud; there is no account. Only if you agree in the app do we record how you use it: with a random ID, without your name and without your IP address. You can switch this off at any time in Settings. The app shows no ads. Details are in the <a href="privacy.html">privacy policy</a>.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="schluss" aria-labelledby="closing-title">
+  <div class="huelle">
+    <h2 id="closing-title">Your first level is waiting.</h2>
+    <p>The basics are free forever. You can try the yearly plan free for one month.</p>
+    <a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&amp;ct=web-en&amp;mt=8"><svg aria-hidden="true"><use href="#i-store"/></svg>Download on the App Store</a>
+    <p class="klein">Free for iPhone, with in-app purchases. Not investment advice.</p>
+    <div class="drachen-reihe" aria-hidden="true">
+      <img src="../app/drache-eis.svg" alt="" width="252" height="240" loading="lazy">
+      <img src="../app/drache-lern.svg" alt="" width="252" height="240" loading="lazy">
+      <img src="../app/drache-glut.svg" alt="" width="252" height="240" loading="lazy">
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="fuss">
+  <div class="huelle">
+    <a class="marke" href="./"><img src="../icon-180.png" alt="" width="36" height="36">InQuestly</a>
+    <nav class="reihe" aria-label="Legal and more">
+      <a href="imprint.html">Imprint</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="support.html">Support</a><a href="blog/">Blog</a><a href="../presse.html" hreflang="de">Press (German)</a><a href="../" hreflang="de" lang="de">Deutsch</a><a href="../../">All apps</a>
+    </nav>
+    <nav class="reihe" aria-label="Contact and channels">
+      <a href="mailto:support@fotiadisapps.de">support@fotiadisapps.de</a><a href="https://www.tiktok.com/@inquestlyapp" rel="me noopener">TikTok</a><a href="https://www.youtube.com/@InQuestlyApp" rel="me noopener">YouTube</a><a href="https://www.instagram.com/inquestlyapp/" rel="me noopener">Instagram</a>
+    </nav>
+    <p class="rechtlich">© 2026 Fotiadis Apps. InQuestly is a learning app and not investment advice. Investing involves risk, up to the loss of all the money you invest. Apple, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Source for Apple's campaign stats: ?ct=tiktok in the address ends up in the store link. No tracking. */
+  const ctAusAdresse = new URLSearchParams(location.search).get('ct');
+  const kennung = ctAusAdresse && /^[a-z0-9-]{2,30}$/.test(ctAusAdresse) ? ctAusAdresse : 'web-en';
+  const STORE = 'https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=' + kennung + '&mt=8';
+  if (kennung !== 'web-en') $$('a[href*="id6834527194"]').forEach(a => { a.href = a.href.replace(/([?&]ct=)[a-z0-9-]+/, '$1' + kennung); });
+
+  /* Header: sticky after the first screen, progress bar like in a lesson */
+  const kopf = $('.kopf'), balken = $('.fortschritt i');
+  const beimScrollen = () => {
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    kopf.classList.toggle('fest', y > innerHeight * .55);
+    balken.style.transform = `scaleX(${h > 0 ? Math.min(1, y / h) : 0})`;
+  };
+  addEventListener('scroll', beimScrollen, { passive: true }); beimScrollen();
+
+  /* Load sequence */
+  const start = () => document.documentElement.classList.add('bereit');
+  requestAnimationFrame(() => requestAnimationFrame(start)); setTimeout(start, 120);
+
+  /* Mini-game “Bull or bear?” – practice charts built from simple patterns, modelled */
+  const SZENEN = [
+    { auf: true, gerippe: [[0, 100], [8, 104], [12, 101.5], [20, 108], [24, 105.5], [33, 112]], weiter: [[0, 112], [9, 119]], warum: 'Higher highs and higher lows: the uptrend carried on.' },
+    { auf: false, gerippe: [[0, 120], [8, 114], [12, 117], [20, 109], [24, 112], [33, 104]], weiter: [[0, 104], [9, 96.5]], warum: 'Lower highs and lower lows: the sellers stayed in control.' },
+    { auf: true, gerippe: [[0, 95], [6, 104], [10, 99], [16, 104], [20, 99.5], [27, 104], [30, 101], [33, 104.2]], weiter: [[0, 104.2], [3, 106.5], [9, 112]], warum: 'Three tests of the same resistance, then the breakout to the upside.' },
+    { auf: false, gerippe: [[0, 92], [10, 108], [16, 101], [24, 108], [33, 103]], weiter: [[0, 103], [4, 100.5], [9, 95]], warum: 'Twice rejected at the same high: a double top. Then support gave way.' },
+    { auf: true, gerippe: [[0, 107], [7, 98], [12, 103], [20, 98.4], [26, 102.5], [33, 98.6]], weiter: [[0, 98.6], [9, 105.5]], warum: 'Buyers stepped in again at the old support.' }
+  ];
+  const TICKER = ['KRN', 'ZET', 'LUX', 'ORA', 'VEX', 'NOM', 'TAL'];
+  const RUNDEN = 3, SICHT = 34, VERDECKT = 10;
+  const chart = $('.sp-chart'), ergebnis = $('.sp-ergebnis'), knoepfe = $$('.sp-knoepfe button'), drache = $('.drache');
+  const qpWert = $('.sp-qp-wert'), qp = $('.sp-qp'), fortschrittSpiel = $('.sp-balken i'), ticker = $('.sp-ticker');
+  let reihenfolge = [], runde = 0, richtig = 0, punkte = 0, szene = null, gesperrt = false;
+
+  const zufall = (a, b) => a + Math.random() * (b - a);
+  const gerippeWert = (g, x) => { for (let i = 1; i < g.length; i++) { const [x0, y0] = g[i - 1], [x1, y1] = g[i]; if (x <= x1) return y0 + (y1 - y0) * (x - x0) / (x1 - x0); } return g[g.length - 1][1]; };
+  function kerzen(s) {
+    const schluss = [];
+    for (let i = 0; i < SICHT; i++) schluss.push(gerippeWert(s.gerippe, i) * (1 + zufall(-.004, .004)));
+    for (let i = 1; i <= VERDECKT; i++) schluss.push(gerippeWert(s.weiter, i) * (1 + zufall(-.004, .004)));
+    const liste = [];
+    schluss.forEach((c, i) => {
+      const o = i ? schluss[i - 1] * (1 + zufall(-.003, .003)) : c * (1 + zufall(-.004, .004));
+      const hoch = Math.max(o, c) * (1 + zufall(.0005, .006)), tief = Math.min(o, c) * (1 - zufall(.0005, .006));
+      liste.push({ o, c, h: hoch, l: tief, v: zufall(.25, 1) });
+    });
+    return liste;
+  }
+  function zeichnen(liste) {
+    const W = 300, H = 200, oben = 10, unten = 156, volH = 30, n = liste.length, schritt = W / (n + 1.2), breite = schritt * .62;
+    const max = Math.max(...liste.map(k => k.h)), min = Math.min(...liste.map(k => k.l));
+    const y = p => oben + (max - p) / (max - min) * (unten - oben);
+    let s = '';
+    for (let g = 0; g < 4; g++) { const gy = oben + g * (unten - oben) / 3; s += `<line class="gitter" x1="0" x2="${W}" y1="${gy}" y2="${gy}"/>`; }
+    liste.forEach((k, i) => {
+      const x = schritt * (i + .8), auf = k.c >= k.o, kl = auf ? 'k-auf' : 'k-ab', neu = i >= SICHT;
+      const top = y(Math.max(k.o, k.c)), hoehe = Math.max(1.2, Math.abs(y(k.o) - y(k.c)));
+      s += `<g class="${neu ? 'neu' : ''}" style="--i:${i - SICHT}">`
+        + `<line class="docht ${kl}" x1="${x}" x2="${x}" y1="${y(k.h)}" y2="${y(k.l)}"/>`
+        + `<rect class="${kl}" x="${x - breite / 2}" y="${top}" width="${breite}" height="${hoehe}" rx="1"/>`
+        + `<rect class="vol" x="${x - breite / 2}" y="${H - k.v * volH}" width="${breite}" height="${k.v * volH}" rx="1"/></g>`;
+    });
+    const zx = schritt * (SICHT + .25);
+    s += `<g class="verdeckt"><rect x="${zx}" y="4" width="${W - zx - 2}" height="${H - 8}" rx="10"/><text x="${zx + (W - zx) / 2}" y="${H / 2 + 10}" text-anchor="middle">?</text></g>`;
+    chart.innerHTML = s;
+    chart.classList.remove('offen');
+  }
+  function neueRunde() {
+    if (runde === 0) reihenfolge = SZENEN.map((_, i) => i).sort(() => Math.random() - .5);
+    szene = SZENEN[reihenfolge[runde % SZENEN.length]];
+    ticker.textContent = TICKER[Math.floor(Math.random() * TICKER.length)];
+    zeichnen(kerzen(szene));
+    knoepfe.forEach(b => { b.disabled = false; b.classList.remove('richtig', 'falsch'); });
+    ergebnis.classList.remove('an', 'gut', 'schlecht');
+    gesperrt = false;
+  }
+  function reagieren(kl) { if (ruhig) return; drache.classList.remove('hops', 'wackel'); void drache.offsetWidth; drache.classList.add(kl); }
+  function antworten(wahl) {
+    if (gesperrt) return; gesperrt = true;
+    const ok = (wahl === 'auf') === szene.auf;
+    knoepfe.forEach(b => { b.disabled = true; if (b.dataset.wahl === wahl) b.classList.add(ok ? 'richtig' : 'falsch'); });
+    chart.classList.add('offen');
+    runde++; if (ok) { richtig++; punkte += 10; }
+    fortschrittSpiel.style.width = (runde / RUNDEN * 100) + '%';
+    const warte = ruhig ? 50 : VERDECKT * 70 + 260;
+    setTimeout(() => {
+      reagieren(ok ? 'hops' : 'wackel');
+      if (ok) { qpWert.textContent = punkte; qp.classList.remove('pop'); void qp.offsetWidth; qp.classList.add('pop'); }
+      const ende = runde >= RUNDEN;
+      ergebnis.className = 'sp-ergebnis ' + (ok ? 'gut' : 'schlecht');
+      ergebnis.innerHTML = `<h3>${ok ? 'Correct!' : 'Not quite.'}${ok ? '<span class="plus">+10 QP</span>' : ''}</h3><p>${szene.warum}</p>`
+        + (ende
+          ? `<p><b>${richtig} of ${RUNDEN} correct.</b> 17 games and 122 lessons are waiting in the app.</p><a class="sp-weiter" href="${STORE}">Get it free</a><button type="button" class="sp-weiter hell" data-neu>Play again</button>`
+          : `<button type="button" class="sp-weiter" data-weiter>Next chart</button>`);
+      requestAnimationFrame(() => ergebnis.classList.add('an'));
+    }, warte);
+  }
+  knoepfe.forEach(b => b.addEventListener('click', () => antworten(b.dataset.wahl)));
+  ergebnis.addEventListener('click', e => {
+    if (e.target.closest('[data-weiter]')) neueRunde();
+    if (e.target.closest('[data-neu]')) { runde = 0; richtig = 0; punkte = 0; qpWert.textContent = '0'; fortschrittSpiel.style.width = '0'; neueRunde(); }
+  });
+  neueRunde();
+
+  /* Stations: the sticky phone and the background colour follow the active station */
+  const feld = $('.stationen'), stationen = $$('.station'), bilder = $$('.fix .bildschirm img');
+  const aktiv = i => {
+    const s = stationen[i]; feld.style.setProperty('--farbe', s.dataset.farbe); feld.dataset.ton = s.dataset.ton || 'hell';
+    stationen.forEach((x, j) => x.classList.toggle('an', j === i)); bilder.forEach((b, j) => b.classList.toggle('an', j === i));
+  };
+  const stIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) aktiv(+e.target.dataset.i); }), { rootMargin: '-45% 0px -45% 0px' });
+  stationen.forEach(s => stIO.observe(s)); aktiv(0);
+
+  /* Learning path: the path draws itself while scrolling, each stop it reaches unlocks like in the app */
+  const weg = $('.weg');
+  if (weg) {
+    const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg'), grund = document.createElementNS(NS, 'path'), spur = document.createElementNS(NS, 'path');
+    svg.setAttribute('class', 'weg-linie'); svg.setAttribute('aria-hidden', 'true'); spur.setAttribute('class', 'spur');
+    svg.append(grund, spur); weg.prepend(svg);
+    const posten = $$('li', weg);
+    let gesamt = 0, marken = [], wartet = false;
+    const wegFolgen = () => {
+      wartet = false;
+      const r = weg.getBoundingClientRect(), linie = innerHeight * (innerWidth <= 760 ? .7 : .86);
+      const anteil = ruhig ? 1 : Math.min(1, Math.max(0, (linie - r.top) / r.height));
+      const laenge = anteil > .985 ? gesamt : gesamt * anteil;
+      spur.style.strokeDashoffset = gesamt - laenge;
+      posten.forEach((li, i) => li.classList.toggle('an', anteil > 0 && laenge >= marken[i] - 1));
+    };
+    const pfad = () => {
+      const r = weg.getBoundingClientRect(), p = $$('.punkt', weg).map(k => { const b = k.getBoundingClientRect(); return [b.left - r.left + b.width / 2, b.top - r.top + b.height / 2]; });
+      svg.setAttribute('viewBox', `0 0 ${r.width} ${r.height}`);
+      // On the board (desktop) the path curves around the outside at the end of a row, so it doesn't run through the course names
+      const brett = matchMedia('(min-width: 761px)').matches, bogen = Math.min(170, r.width / 4 * .62);
+      let d = `M${p[0][0]},${p[0][1]}`; marken = [0];
+      for (let i = 1; i < p.length; i++) {
+        const [x0, y0] = p[i - 1], [x1, y1] = p[i], m = (y0 + y1) / 2;
+        if (brett && Math.abs(x1 - x0) < 4 && y1 - y0 > 40) { const k = (x0 > r.width / 2 ? 1 : -1) * bogen; d += ` C${x0 + k},${y0} ${x1 + k},${y1} ${x1},${y1}`; }
+        else d += ` C${x0},${m} ${x1},${m} ${x1},${y1}`;
+        spur.setAttribute('d', d); marken.push(spur.getTotalLength());
+      }
+      grund.setAttribute('d', d); gesamt = marken[marken.length - 1];
+      spur.style.transition = 'none'; spur.style.strokeDasharray = gesamt; wegFolgen();
+      void spur.getBoundingClientRect(); spur.style.transition = '';
+    };
+    pfad(); let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(pfad, 150); });
+    document.fonts && document.fonts.ready.then(pfad);
+    addEventListener('scroll', () => { if (!wartet) { wartet = true; requestAnimationFrame(wegFolgen); } }, { passive: true });
+  }
+
+  /* Numbers count up once */
+  const zahlIO = new IntersectionObserver((es, io) => es.forEach(e => {
+    if (!e.isIntersecting) return; io.unobserve(e.target);
+    const el = e.target, ziel = +el.dataset.zahl; if (ruhig) return;
+    const t0 = performance.now(), dauer = 1100;
+    const tick = t => { const f = Math.min(1, (t - t0) / dauer), w = 1 - Math.pow(2, -10 * f); el.textContent = Math.round(ziel * (f === 1 ? 1 : w)); if (f < 1) requestAnimationFrame(tick); };
+    el.textContent = '0'; requestAnimationFrame(tick);
+  }), { threshold: .6 });
+  $$('[data-zahl]').forEach(z => zahlIO.observe(z));
+
+  /* Pricing: App Store prices per country (December 2026). The browser's language region picks the country,
+     the App Store always shows the final price. Savings rounded down, compared with 12 monthly payments. */
+  const LAENDER = {
+    US: { n: 'the US', z: '$0', m: '$8.99', j: '$44.99', jm: '$3.75', e: '$119.99', s: 58 },
+    GB: { n: 'the UK', z: '£0', m: '£8.99', j: '£44.99', jm: '£3.75', e: '£99.99', s: 58 },
+    IE: { n: 'Ireland', z: '€0', m: '€9.99', j: '€49.99', jm: '€4.17', e: '€129.99', s: 58 },
+    CA: { n: 'Canada', z: 'CA$0', m: 'CA$11.99', j: 'CA$59.99', jm: 'CA$5.00', e: 'CA$149.99', s: 58 },
+    AU: { n: 'Australia', z: 'A$0', m: 'A$14.99', j: 'A$69.99', jm: 'A$5.83', e: 'A$199.99', s: 61 },
+    NZ: { n: 'New Zealand', z: 'NZ$0', m: 'NZ$14.99', j: 'NZ$79.99', jm: 'NZ$6.67', e: 'NZ$199.99', s: 55 },
+    DE: { n: 'Germany', z: '€0', m: '€9.99', j: '€49.99', jm: '€4.17', e: '€129.99', s: 58 }
+  };
+  const region = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''])
+    .map(l => (String(l).split('-')[1] || '').toUpperCase()).find(r => LAENDER[r]) || 'US';
+  const L = LAENDER[region];
+  const PLAENE = [
+    { wert: L.m, info: 'per month, cancel any time.', spar: '' },
+    { wert: L.j, info: `per year, just ${L.jm} a month. Try it free for one month.`, spar: `Save ${L.s}%` },
+    { wert: L.e, info: 'one-time purchase, lifetime access.', spar: '' }
+  ];
+  const gleiter = $('.gleiter'), wert = $('.plan--pro .wert'), info = $('.wert-info'), spar = $('.spar'), planKnoepfe = $$('.umschalter button');
+  $('.plan .null').textContent = L.z; $('.preis-land').textContent = `Prices for the App Store in ${L.n}.`;
+  const zeigen = i => { wert.textContent = PLAENE[i].wert; info.textContent = PLAENE[i].info; spar.textContent = PLAENE[i].spar; spar.hidden = !PLAENE[i].spar; };
+  const plan = i => {
+    planKnoepfe.forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+    gleiter.style.transform = `translateX(${i * 100}%)`;
+    zeigen(i);
+    wert.classList.remove('neu'); void wert.offsetWidth; wert.classList.add('neu');
+  };
+  planKnoepfe.forEach((b, i) => b.addEventListener('click', () => plan(i)));
+  gleiter.style.transform = 'translateX(100%)'; zeigen(1);
+
+  /* FAQ: open and close smoothly */
+  $$('.fragen details').forEach(d => {
+    const s = d.querySelector('summary'), a = d.querySelector('.antwort');
+    s.addEventListener('click', e => {
+      if (ruhig || !a.animate) return; e.preventDefault();
+      if (d.open) { const h = a.scrollHeight; a.animate([{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }], { duration: 220, easing: 'ease-in' }).onfinish = () => { d.open = false; }; }
+      else { d.open = true; const h = a.scrollHeight; a.animate([{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }], { duration: 300, easing: 'cubic-bezier(.2,.8,.2,1)' }); }
+    });
+  });
+
+  /* Closing: the dragons look up as soon as you reach the bottom */
+  const schluss = $('.schluss');
+  new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting) { schluss.classList.add('sichtbar'); io.disconnect(); } }), { threshold: .35 }).observe(schluss);
+})();
+</script>
+</body>
+</html>
