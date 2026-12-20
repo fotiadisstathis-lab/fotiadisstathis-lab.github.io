@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stock Market for Beginners: Learn Stocks in 7 Steps | InQuestly</title>
+<meta name="description" content="Learn the stock market from scratch: stocks, indices, ETFs, how prices form, order types, risk, costs and charts, explained in 7 simple steps.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html">
+<link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html">
+<link rel="alternate" hreflang="en" href="https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html">
+<link rel="alternate" hreflang="x-default" href="https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="InQuestly">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html">
+<meta property="og:title" content="Stock Market for Beginners: Learn Stocks in 7 Steps | InQuestly">
+<meta property="og:description" content="Learn the stock market from scratch: stocks, indices, ETFs, how prices form, order types, risk, costs and charts, explained in 7 simple steps.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/en/blog/og-stock-market-for-beginners.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg"><link rel="apple-touch-icon" href="../../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/en/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../../inapp.js" defer></script>
+<style>
+@font-face { font-family: "IQ Nunito"; src: url("../../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The Stock Market for Beginners: 7 Steps to Understand Stocks", "description": "Learn the stock market from scratch: stocks, indices, ETFs, how prices form, order types, risk, costs and charts, explained in 7 simple steps.", "datePublished": "2026-12-19T12:00:00+01:00", "dateModified": "2026-12-19T12:00:00+01:00", "inLanguage": "en", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/en/blog/og-stock-market-for-beginners.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html", "keywords": "stock market for beginners, learn stock market, learn stocks, stocks for beginners, how the stock market works, order types, ETF, learn investing", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/en/blog/about.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/en/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/en/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "The Stock Market for Beginners: 7 Steps to Understand Stocks", "item": "https://fotiadisapps.de/InQuestly/en/blog/stock-market-for-beginners.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does it take to understand the stock market?", "acceptedAnswer": {"@type": "Answer", "text": "You can learn the basics in a few weeks if you practise regularly. Chart analysis and company valuation take longer. What matters is that you apply each term to real examples."}}, {"@type": "Question", "name": "Do I need a lot of money to start?", "acceptedAnswer": {"@type": "Answer", "text": "No. You do not need any money to learn. Whether and when you invest later is a separate decision, not a requirement for learning."}}, {"@type": "Question", "name": "Is learning the stock market the same as learning to trade?", "acceptedAnswer": {"@type": "Answer", "text": "No. Trading means short-term buying and selling with fixed rules for entry, stop and target. Many people invest for the long term instead, for example with ETFs. The basics are the same for both. More in How to learn trading."}}, {"@type": "Question", "name": "What is the difference between a stock and a share?", "acceptedAnswer": {"@type": "Answer", "text": "In everyday English they mean the same thing: a unit of ownership in a company. “Stocks” is more common in the US, “shares” in the UK."}}, {"@type": "Question", "name": "Can I really learn the stock market with an app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if it explains things instead of just showing prices. In InQuestly you get short lessons with quizzes, chart training and forecasts without real money. A checklist for choosing an app is in How to learn investing with an app."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Main navigation"><a href="../">The app</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Get it free</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Breadcrumbs"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Getting started</p>
+  <h1>The Stock Market for Beginners: 7 Steps to Understand Stocks</h1>
+  <p class="meta">By Stathis Fotiadis, 19 December 2026. 5 min read.</p>
+  <p class="meta">Also available in: <a href="../../blog/boerse-lernen-einstieg.html" hreflang="de" lang="de">Deutsch</a></p>
+  <p class="lead">You want to understand what happens on the stock market without risking money straight away? These 7 steps take you from the first term to your first chart.</p>
+  <nav class="inhalt" aria-label="Contents"><b>Contents</b><ol><li><a href="#1-learn-the-basic-terms">1. Learn the basic terms</a></li><li><a href="#2-understand-how-a-price-is-formed">2. Understand how a price is formed</a></li><li><a href="#3-put-risk-in-context">3. Put risk in context</a></li><li><a href="#4-know-your-costs">4. Know your costs</a></li><li><a href="#5-learn-to-read-charts">5. Learn to read charts</a></li><li><a href="#6-value-companies">6. Value companies</a></li><li><a href="#7-practise-before-real-money-is-involved">7. Practise before real money is involved</a></li></ol></nav>
+  <figure class="appbild"><img src="bild-stock-market-for-beginners.jpg" alt="The learning path in InQuestly: lessons of about five minutes." width="540" height="1174" loading="lazy"><figcaption>The learning path in InQuestly: lessons of about five minutes.</figcaption></figure>
+  <div class="text">
+<p>If you understand the stock market, you make better decisions with your own money, even if you never buy a single share yourself. The good news: you do not need a finance degree. You need the right order and a bit of practice. That is exactly how the learning path in InQuestly is built.</p>
+<h2 id="1-learn-the-basic-terms">1. Learn the basic terms</h2>
+<p>Before charts or strategies, four terms should be clear:</p>
+<ul><li><strong>Stock (share):</strong> a small piece of ownership in a company. When the company becomes more valuable, the share price usually rises too.</li><li><strong>Index:</strong> a basket of many stocks that measures a market, for example the S&amp;P 500 with around 500 large US companies or the FTSE 100 with the 100 largest companies listed in London.</li><li><strong>ETF:</strong> an exchange-traded fund that usually tracks an index. With a single purchase you own a small slice of many companies.</li><li><strong>Dividend:</strong> the part of its profit that a company pays out to its shareholders.</li></ul>
+<h2 id="2-understand-how-a-price-is-formed">2. Understand how a price is formed</h2>
+<p>A share price is not a fixed price. It is the result of supply and demand. Buyers say what they are willing to pay (the <strong>bid</strong>), sellers say what they want (the <strong>ask</strong>). The gap between the two is the <strong>spread</strong>, a hidden cost in every trade.</p>
+<p>The main order types follow from this. A <strong>market order</strong> buys immediately at the next available price. A <strong>limit order</strong> only buys at your chosen price or better. A <strong>stop order</strong> only becomes active once the price reaches a level you set.</p>
+<h2 id="3-put-risk-in-context">3. Put risk in context</h2>
+<p>Prices move, sometimes a lot. Three ideas help to put that in context:</p>
+<ul><li><strong>Swings are normal:</strong> even broad indices lose a lot in a crisis. In the COVID crash of 2020 the S&amp;P 500 fell by about 34% in just over a month, from 3,386 points on 19 February to 2,237 points on 23 March.</li><li><strong>Diversification lowers risk:</strong> if you own one stock, you depend on one company. A broad index spreads the risk across hundreds.</li><li><strong>Time matters:</strong> money you need in two years should be handled differently from money you will not touch for twenty. How to invest for the long run is covered in <a href="how-to-start-investing.html">How to start investing</a>.</li></ul>
+<aside class="hinweis"><p>Losses are possible, and with single stocks they can mean losing everything you put in. Learning the stock market is above all learning how to handle risk.</p></aside>
+<h2 id="4-know-your-costs">4. Know your costs</h2>
+<p>Costs look small but grow huge over many years. A simplified example with $10,000, 30 years and a return of 7% a year before costs:</p>
+<div class="tabelle"><table><thead><tr><th>Yearly costs</th><th>Value after 30 years</th></tr></thead><tbody><tr><td>0.2% (typical index ETF)</td><td>about $71,970</td></tr><tr><td>1.2% (expensive fund)</td><td>about $54,270</td></tr></tbody></table></div>
+<p>One percentage point of extra cost is worth about $17,700 here. So look at trading fees, the spread and a fund’s expense ratio.</p>
+<h2 id="5-learn-to-read-charts">5. Learn to read charts</h2>
+<p>A chart shows how a price has moved. For a start, three things are enough:</p>
+<ul><li><strong>Trend:</strong> if the highs and lows keep rising, it is an uptrend; if they keep falling, a downtrend.</li><li><strong>Support and resistance:</strong> zones where the price has turned several times before.</li><li><strong>Volume:</strong> how many shares changed hands. Moves on high volume are considered more meaningful.</li></ul>
+<p>Most charts today are candlestick charts. How to read a single candle is explained in <a href="how-to-read-candlestick-charts.html">How to read candlestick charts</a>. After that come <a href="candlestick-patterns.html">candlestick patterns</a> and <a href="chart-patterns.html">chart patterns</a>.</p>
+<h2 id="6-value-companies">6. Value companies</h2>
+<p>A chart shows the price, but not whether a company is any good. That is what financial ratios are for:</p>
+<ul><li><strong>P/E ratio (price-to-earnings):</strong> how many years of earnings you pay for a share.</li><li><strong>Free cash flow:</strong> how much money is really left after all investments. Profits can be dressed up, cash hardly.</li><li><strong>Debt and moat:</strong> how solidly a company is financed and whether it has a lasting advantage over its competitors.</li></ul>
+<h2 id="7-practise-before-real-money-is-involved">7. Practise before real money is involved</h2>
+<p>Knowledge only sticks when you use it. Short, regular sessions work better than rare long ones; learning research calls this the spacing effect.</p>
+<p>That is what InQuestly is for: one lesson of about five minutes a day with a quiz, chart training such as “Bull or bear?” and forecasts that are scored with real closing prices, all without real money. What makes a good stock market game is covered in <a href="stock-market-game.html">Stock market game</a>, and what to look for in a learning app in <a href="learn-investing-app.html">How to learn investing with an app</a>. For quick definitions, use the <a href="glossary.html">stock market glossary</a>.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<details><summary>How long does it take to understand the stock market?</summary><p>You can learn the basics in a few weeks if you practise regularly. Chart analysis and company valuation take longer. What matters is that you apply each term to real examples.</p></details>
+<details><summary>Do I need a lot of money to start?</summary><p>No. You do not need any money to learn. Whether and when you invest later is a separate decision, not a requirement for learning.</p></details>
+<details><summary>Is learning the stock market the same as learning to trade?</summary><p>No. Trading means short-term buying and selling with fixed rules for entry, stop and target. Many people invest for the long term instead, for example with ETFs. The basics are the same for both. More in <a href="learn-trading.html">How to learn trading</a>.</p></details>
+<details><summary>What is the difference between a stock and a share?</summary><p>In everyday English they mean the same thing: a unit of ownership in a company. “Stocks” is more common in the US, “shares” in the UK.</p></details>
+<details><summary>Can I really learn the stock market with an app?</summary><p>Yes, if it explains things instead of just showing prices. In InQuestly you get short lessons with quizzes, chart training and forecasts without real money. A checklist for choosing an app is in <a href="learn-investing-app.html">How to learn investing with an app</a>.</p></details>
+  </div>
+  
+  <section class="quellen" aria-label="Sources"><h2>Sources and last updated</h2><ul><li>S&amp;P 500 closing levels: 3,386.15 on 19 February 2020 and 2,237.40 on 23 March 2020 (S&amp;P Dow Jones Indices)</li><li>Cost example: own calculation, 7% a year before costs, 30 years</li></ul><p>Last updated: 19 December 2026.</p></section>
+  <aside class="autor">
+  <img src="../../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> develops InQuestly, an app for learning the stock market without real money. This blog explains the basics in plain English, with examples. <a href="about.html">How the articles are made</a></p>
+</aside>
+  <p class="hinweis-klein">This article is for education only and is not investment advice. Examples are simplified and ignore taxes and fees.</p>
+  <aside class="cta">
+  <img src="../../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Practise instead of just reading</h2>
+  <p>In <strong>InQuestly</strong> you learn things like this in 5 minutes a day: short lessons with quizzes, chart training and forecasts against friends, with no real money.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog-en&mt=8">Download on the App Store</a> <span class="klein">Free for iPhone, with in-app purchases</span></div>
+</aside>
+  <section class="mehr"><h2>Read next</h2><ul><li><a href="learn-investing-app.html">Learn Investing with an App: How to Choose the Right One</a></li><li><a href="bull-vs-bear-market.html">Bull vs Bear Market: What Bullish and Bearish Really Mean</a></li><li><a href="how-to-start-investing.html">How to Start Investing: A Step-by-Step Guide for Beginners</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../imprint.html">Imprint</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../../haftungsausschluss.html" hreflang="de">Disclaimer (German)</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="feed.xml">RSS</a><a href="../../blog/boerse-lernen-einstieg.html" hreflang="de" lang="de">Deutsch</a>
+</div></footer>
+</body>
+</html>
