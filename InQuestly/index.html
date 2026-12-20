@@ -6,6 +6,9 @@
 <title>Börse lernen App: InQuestly – Aktien &amp; ETFs spielerisch üben</title>
 <meta name="description" content="Börse und Aktien lernen in 5 Minuten am Tag: das Börsenspiel mit Lektionen, Chart-Training und Prognose-Duellen, ohne echtes Geld. Grundlagen kostenlos.">
 <link rel="canonical" href="https://fotiadisapps.de/InQuestly/">
+<link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/">
+<link rel="alternate" hreflang="en" href="https://fotiadisapps.de/InQuestly/en/">
+<link rel="alternate" hreflang="x-default" href="https://fotiadisapps.de/InQuestly/en/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fotiadisapps.de/InQuestly/">
 <meta property="og:title" content="InQuestly: Börse lernen wie ein Spiel">
@@ -16,6 +19,7 @@
 <meta property="og:image:alt" content="InQuestly – Börse lernen wie ein Spiel">
 <meta property="og:site_name" content="InQuestly">
 <meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#5A46E6">
 <link rel="icon" href="favicon.svg"><link rel="apple-touch-icon" href="icon-180.png">
@@ -74,11 +78,13 @@ h1, h2, h3 { margin: 0; font-family: var(--rund); font-weight: 900; letter-spaci
 .kopf nav a { text-decoration: none; opacity: .9; }
 .kopf nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .kopf .laden { padding: 10px 16px; font-size: .9375rem; box-shadow: none; }
+.kopf .sprache { font-weight: 800; font-size: .875rem; letter-spacing: .02em; text-decoration: none; opacity: .9; padding: 6px 2px; }
+.kopf .sprache:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .kopf.fest { background: color-mix(in srgb, var(--grund) 92%, transparent); color: var(--text); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
 .kopf.fest .laden { background: var(--violett); color: #fff; }
 .fortschritt { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; overflow: hidden; }
 .fortschritt i { display: block; height: 100%; background: var(--steigt); transform-origin: left; transform: scaleX(0); }
-@media (max-width: 860px) { .kopf nav { display: none; } }
+@media (max-width: 860px) { .kopf nav { display: none; } .kopf .huelle { gap: 16px; } }
 
 /* Level 1: Held mit spielbarem Handy */
 .held { background: var(--violett); color: #fff; padding: calc(var(--kopf-h) + 116px) 0 88px; position: relative; overflow: hidden; }
@@ -384,6 +390,7 @@ h1, h2, h3 { margin: 0; font-family: var(--rund); font-weight: 900; letter-spaci
       <a href="#ratgeber">Ratgeber</a>
       <a href="#fragen">Fragen</a>
     </nav>
+    <a class="sprache" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
     <a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&amp;ct=website&amp;mt=8">Gratis laden</a>
   </div>
   <div class="fortschritt" aria-hidden="true"><i></i></div>
@@ -665,7 +672,7 @@ h1, h2, h3 { margin: 0; font-family: var(--rund); font-weight: 900; letter-spaci
   <div class="huelle">
     <a class="marke" href="./"><img src="icon-180.png" alt="" width="36" height="36">InQuestly</a>
     <nav class="reihe" aria-label="Rechtliches und mehr">
-      <a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="haftungsausschluss.html">Haftungsausschluss</a><a href="support.html">Support</a><a href="quiz.html">Börsen-Quiz</a><a href="blog/">Blog</a><a href="presse.html">Presse</a><a href="schule.html">Für Lehrkräfte</a><a href="../">Alle Apps</a>
+      <a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="haftungsausschluss.html">Haftungsausschluss</a><a href="support.html">Support</a><a href="quiz.html">Börsen-Quiz</a><a href="blog/">Blog</a><a href="presse.html">Presse</a><a href="schule.html">Für Lehrkräfte</a><a href="../">Alle Apps</a><a href="en/" hreflang="en" lang="en">English</a>
     </nav>
     <nav class="reihe" aria-label="Kontakt und Kanäle">
       <a href="mailto:support@fotiadisapps.de">support@fotiadisapps.de</a><a href="https://www.tiktok.com/@inquestlyapp" rel="me noopener">TikTok</a><a href="https://www.youtube.com/@InQuestlyApp" rel="me noopener">YouTube</a><a href="https://www.instagram.com/inquestlyapp/" rel="me noopener">Instagram</a>
