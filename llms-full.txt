@@ -2,7 +2,7 @@
 
 > Alle Ratgeber-Artikel und das Börsenlexikon von fotiadisapps.de als reiner Text, dazu Fakten und häufige Fragen zur iPhone-App InQuestly. Die Kurzfassung steht unter https://fotiadisapps.de/llms.txt. Alle Inhalte dienen der Bildung und sind keine Anlageberatung.
 
-Stand: 20. Dezember 2026
+Stand: 21. Dezember 2026
 
 ## Fakten zur App InQuestly
 
@@ -58,52 +58,54 @@ Stand: 20. Dezember 2026
 
 **Welche Daten speichert ihr?** Dein Fortschritt liegt auf deinem iPhone und in deiner eigenen iCloud, ein Konto gibt es nicht. Nur wenn du in der App zustimmst, wird erfasst, wie du sie nutzt: mit einer Zufallsnummer, ohne Namen und ohne IP-Adresse. Abschalten kannst du das jederzeit in den Einstellungen. Werbung zeigt die App nicht. Details in der Datenschutzerklärung.
 
-## Börse lernen: Der Einstieg in 7 Schritten
+## Börse lernen für Anfänger: Aktien verstehen in 7 Schritten
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html
-Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 14. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 21. Dezember 2026.
 
-Du willst verstehen, was an der Börse passiert, aber nicht gleich Geld riskieren? Diese 7 Schritte bringen dich vom ersten Begriff bis zum ersten Chart.
+Börse lernen heißt: erst Grundbegriffe und Risiko verstehen, dann Kosten, Charts und Kennzahlen. Geld brauchst du dafür nicht, nur die richtige Reihenfolge und ein paar Minuten am Tag.
 
-Wer die Börse versteht, trifft bessere Entscheidungen mit dem eigenen Geld, auch wenn er nie selbst eine Aktie kauft. Die gute Nachricht: Dafür brauchst du kein BWL-Studium. Du brauchst die richtige Reihenfolge und etwas Übung. Genau so ist auch der Lernpfad in InQuestly aufgebaut.
+Für Anfänger zählt die Reihenfolge mehr als das Tempo. Wer mit Charts und Strategien beginnt, ohne Risiko und Kosten zu kennen, zahlt schnell Lehrgeld. Ein BWL-Studium brauchst du trotzdem nicht: Die sieben Schritte bauen aufeinander auf, und der Lernplan darunter verteilt sie auf vier Wochen. Genau so ist auch der Lernpfad in InQuestly aufgebaut.
 
-### 1. Die Grundbegriffe klären
+### Schritt 1: Die Grundbegriffe klären
 
-Bevor es um Charts oder Strategien geht, sollten vier Begriffe sitzen:
+Wenn du Aktien lernen willst, fang mit vier Begriffen an:
 
 - **Aktie:** ein Anteil an einem Unternehmen. Steigt der Wert des Unternehmens, steigt meist auch der Kurs. Mehr im Artikel [Was ist eine Aktie?](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html).
-- **Index:** ein Korb aus vielen Aktien, zum Beispiel der DAX mit den 40 größten börsennotierten Unternehmen Deutschlands oder der S&P 500 in den USA.
+- **Index:** ein Korb aus vielen Aktien, zum Beispiel der [DAX](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html) mit den 40 größten börsennotierten Unternehmen Deutschlands oder der S&P 500 in den USA.
 - **ETF:** ein börsengehandelter Fonds, der meist einen Index nachbildet. Mit einem einzigen Kauf bist du an vielen Unternehmen beteiligt. Mehr im Artikel [Was ist ein ETF?](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html).
 - **Dividende:** der Teil des Gewinns, den ein Unternehmen an seine Aktionäre ausschüttet.
 
-### 2. Verstehen, wie ein Kurs entsteht
+### Schritt 2: Verstehen, wie ein Kurs entsteht
 
 Ein Kurs ist kein fester Preis, sondern das Ergebnis von Angebot und Nachfrage. Käufer nennen, was sie zahlen wollen (Geldkurs), Verkäufer, was sie verlangen (Briefkurs). Der Abstand dazwischen heißt **Spread** und ist eine versteckte Kostenquelle bei jedem Trade. Wie das Orderbuch funktioniert, zeigt der Artikel [Wie funktioniert die Börse?](https://fotiadisapps.de/InQuestly/blog/wie-funktioniert-die-boerse.html).
 
 Dazu gehören die wichtigsten Orderarten: Mit einer **Market-Order** kaufst du sofort zum nächsten Kurs, mit einer **Limit-Order** nur zu deinem Wunschpreis oder besser, mit einer **Stop-Order** wird erst ab einer bestimmten Marke gehandelt.
 
-### 3. Risiko richtig einordnen
+### Schritt 3: Risiko richtig einordnen
 
 Kurse schwanken, manchmal stark. Drei Ideen helfen, das einzuordnen:
 
 - **Schwankung ist normal:** Auch breite Indizes verlieren in Krisen deutlich, beim Corona-Crash 2020 rund ein Drittel in wenigen Wochen.
 - **Streuung senkt das Risiko:** Wer nur eine Aktie besitzt, hängt an einem einzigen Unternehmen. Ein breiter Index verteilt das Risiko auf viele.
-- **Zeit ist ein Faktor:** Wer das Geld in zwei Jahren braucht, sollte anders anlegen als jemand mit zwanzig Jahren Horizont. Wie du langfristig vorgehst, zeigt der Fahrplan [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
+- **Zeit ist ein Faktor:** In einem einzelnen Jahr reichte die Spanne beim DAX von 43,9 % Verlust bis 84,1 % Gewinn. Über 20 Jahre lag sie zwischen 3,3 und 15,2 % pro Jahr (1976 bis 2025, Deutsches Aktieninstitut, vor Kosten und Steuern). Das sind Werte der Vergangenheit, keine Garantie.
+
+Wer das Geld in zwei Jahren braucht, sollte deshalb anders anlegen als jemand mit zwanzig Jahren Horizont. Wie du langfristig vorgehst, zeigt der Fahrplan [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
 
 > Verluste sind möglich, bei einzelnen Aktien bis zum Totalverlust. Wer die Börse lernt, lernt vor allem, mit Risiko umzugehen.
 
-### 4. Kosten kennen
+### Schritt 4: Kosten kennen
 
 Kosten wirken unscheinbar, über viele Jahre aber gewaltig. Ein vereinfachtes Beispiel mit 10.000 €, 30 Jahren und 7 % Rendite vor Kosten:
 
 | Laufende Kosten pro Jahr | Endbetrag nach 30 Jahren |
 |---|---|
-| 0,2 % (typischer ETF) | rund 71.970 € |
-| 1,2 % (teurer Fonds) | rund 54.270 € |
+| 0,2 % (Aktien-ETF) | rund 71.970 € |
+| 1,2 % (aktiver Aktienfonds) | rund 54.270 € |
 
-Der Unterschied von einem Prozentpunkt kostet hier fast 17.700 €. Achte deshalb auf Ordergebühren, Spread und die laufenden Kosten (TER) von Fonds.
+Die beiden Kostensätze entsprechen dem Durchschnitt in der EU im Jahr 2024 (ESMA). Der eine Prozentpunkt Unterschied kostet hier fast 17.700 €. Achte deshalb auf Ordergebühren, Spread und die laufenden Kosten (TER) von Fonds.
 
-### 5. Charts lesen lernen
+### Schritt 5: Charts lesen lernen
 
 Ein Chart zeigt, wie sich ein Kurs entwickelt hat. Für den Anfang reichen drei Dinge:
 
@@ -111,9 +113,9 @@ Ein Chart zeigt, wie sich ein Kurs entwickelt hat. Für den Anfang reichen drei 
 - **Unterstützung und Widerstand:** Zonen, an denen der Kurs schon mehrfach gedreht hat. Wie du sie einzeichnest, steht im Artikel [Unterstützung und Widerstand](https://fotiadisapps.de/InQuestly/blog/unterstuetzung-widerstand.html).
 - **Volumen:** Wie viele Aktien gehandelt wurden. Bewegungen mit hohem Volumen gelten als aussagekräftiger.
 
-Wer tiefer einsteigt, lernt Kerzenmuster, [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html) und Kurslücken. Wie Profis dabei ihr Risiko planen, erklären die Artikel zum [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html), zur [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html) und zu [Kurslücken](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html).
+Wer tiefer einsteigt, lernt [Kerzencharts](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html), [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html) und [Kurslücken](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html). Wie Profis dabei ihr Risiko planen, erklären die Artikel zum [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html) und zur [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html).
 
-### 6. Unternehmen bewerten
+### Schritt 6: Unternehmen bewerten
 
 Ein Chart zeigt den Preis, aber nicht, ob ein Unternehmen gut ist. Dafür gibt es Kennzahlen:
 
@@ -121,43 +123,143 @@ Ein Chart zeigt den Preis, aber nicht, ob ein Unternehmen gut ist. Dafür gibt e
 - **Free Cashflow:** Wie viel Geld nach allen Investitionen wirklich übrig bleibt. Gewinne lassen sich schönrechnen, Cash kaum.
 - **Verschuldung und Burggraben:** Wie solide ein Unternehmen finanziert ist und ob es einen dauerhaften Vorteil gegenüber der Konkurrenz hat.
 
-### 7. Üben, bevor echtes Geld fließt
+### Schritt 7: Üben, bevor echtes Geld fließt
 
 Wissen bleibt erst hängen, wenn du es anwendest. Kurze, regelmäßige Einheiten wirken dabei besser als seltene lange Lernsessions. In der Lernforschung heißt das verteiltes Lernen.
 
-Genau dafür gibt es InQuestly: jeden Tag eine Lektion von rund 5 Minuten mit Quiz, dazu Chart-Training wie „Bulle oder Bär?“ und Prognosen, die mit echten Schlusskursen gewertet werden, ohne echtes Geld. Wer erst einmal testen will, wie fit er schon ist, kann das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html) spielen. Was ein gutes Börsenspiel ausmacht, steht im Artikel [Börsenspiel-App und Aktien-Simulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html), worauf es bei einer Lern-App ankommt, im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html).
+Genau dafür gibt es InQuestly: jeden Tag eine Lektion von rund 5 Minuten mit Quiz, dazu Chart-Training wie „Bulle oder Bär?“ und Prognosen, die mit echten Schlusskursen gewertet werden, ohne echtes Geld. Wer erst einmal testen will, wie fit er schon ist, kann das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html) spielen. Welche Spiele und Simulatoren es sonst noch gibt, zeigt der Vergleich [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
-Warum Wissen über Geld in der Schule oft zu kurz kommt und wie du es nachholst, liest du im Artikel
-[Finanzbildung](https://fotiadisapps.de/InQuestly/blog/finanzbildung.html).
+### Lernplan: Börse lernen in vier Wochen
+
+Rund fünf Minuten am Tag genügen, an manchen Tagen zehn. Der Plan folgt den vier kostenlosen Kursen in InQuestly mit zusammen 32 Lektionen. Mit einem Buch oder den Artikeln oben klappt die Reihenfolge genauso.
+
+| Woche und Kurs | Danach kannst du |
+|---|---|
+| **1: Börsen-Basics,** 6 Lektionen | erklären, was eine Aktie ist und wie ein Kurs entsteht |
+| **2: Investieren 101,** 8 Lektionen | Risiko, Streuung und Kosten eines ETFs einschätzen |
+| **3: Charttechnik & Muster,** 8 Lektionen | Trend, Unterstützung und Widerstand einzeichnen |
+| **4: Fundamentaldaten & Kennzahlen,** 10 Lektionen | zwei Unternehmen nach Gewinn, KGV und Cashflow vergleichen |
+
+Danach weißt du meist, was dich mehr interessiert: langfristig [investieren](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html) oder kurzfristig handeln. Für den zweiten Weg gibt es den Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
+
+### Aktienhandel lernen: So läuft ein Kauf ab
+
+Zum Lernen brauchst du kein Depot. Es hilft aber zu wissen, was bei einem Kauf passiert:
+
+1. **Depot:** Aktien und ETFs liegen in einem Wertpapierdepot bei einer Bank oder einem Broker.
+2. **Wertpapier finden:** Jede Aktie und jeder ETF hat eine eindeutige Nummer, die ISIN. In Deutschland gibt es zusätzlich die kürzere WKN.
+3. **Order aufgeben:** Du wählst Stückzahl, Börsenplatz und Orderart. Mit einem Limit legst du fest, wie viel du höchstens zahlst.
+4. **Abrechnung prüfen:** Dort stehen Kurs, Gebühren und Börsenplatz.
+5. **Steuern kennen:** Auf Gewinne, Dividenden und Zinsen fallen in Deutschland 25 % Abgeltungsteuer plus Solidaritätszuschlag an, dazu eventuell Kirchensteuer. Mit einem Freistellungsauftrag bleiben 1.000 € im Jahr steuerfrei.
+
+Ob und wann du wirklich kaufst, entscheidest du selbst. Dieser Artikel ist keine Anlageberatung.
+
+### Kurs, Buch, Podcast oder App: Was passt zu dir?
+
+- **App:** kurze Einheiten und Aufgaben mit Rückmeldung. Achte darauf, dass falsche Antworten erklärt werden.
+- **Buch:** Tiefe und ein roter Faden. Achte auf das Erscheinungsjahr, denn Steuern und Kosten ändern sich.
+- **Podcast und Video:** nebenbei und mit vielen Beispielen. Frag dich, ob jemand an der Empfehlung mitverdient.
+- **Online-Kurs:** feste Struktur, oft mit Fragerunde. Prüfe Preis, Widerruf und Versprechen.
+- **Musterdepot:** zeigt, wie Orders und ein Depot funktionieren, erklärt aber selten, warum ein Kurs steigt oder fällt.
+
+Am besten ergänzen sich zwei Wege: einer zum Verstehen, einer zum Üben. Woran du eine gute Lern-App erkennst, steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html).
+
+> Vorsicht bei teuren Kursen mit Gewinnversprechen. Die Verbraucherzentrale warnt vor Trading-Coaches, die mit schnellen, hohen Gewinnen werben. „Trader“ und „Trading-Coach“ sind in Deutschland keine anerkannte Ausbildung.
+
+### Fünf typische Anfängerfehler
+
+- **Geld anlegen, das du bald brauchst.** Fällt der Kurs im falschen Moment, musst du mit Verlust verkaufen.
+- **Alles auf eine Aktie setzen.** Ein einzelnes Unternehmen kann ganz ausfallen, ein breiter Korb kaum.
+- **Tipps aus Chatgruppen folgen.** Die BaFin hat allein 2025 rund 100 Warnungen vor unseriösen Chatgruppen veröffentlicht.
+- **Mit Hebelprodukten beginnen.** CFDs und Knock-outs vervielfachen Verluste genauso wie Gewinne.
+- **Zu oft handeln.** Jede Order kostet Gebühren und Spread. Das summiert sich, auch wenn es einzeln wenig ist.
 
 ### Häufige Fragen
 
+**Kann man sich die Börse selbst beibringen?** Ja. Grundbegriffe, Risiko, Kosten und Charts kannst du dir mit Artikeln, Büchern oder einer App selbst erarbeiten. Wichtig sind eine feste Reihenfolge, regelmäßiges Üben und Quellen, die Risiken offen nennen.
+
 **Wie lange dauert es, die Börse zu verstehen?** Die Grundlagen schaffst du in wenigen Wochen, wenn du regelmäßig übst. Charttechnik und Unternehmensbewertung brauchen länger; entscheidend ist, dass du Begriffe an Beispielen anwendest.
 
+**Kann man Börse kostenlos lernen?** Ja. Die BaFin, die Verbraucherzentralen und viele Banken erklären die Grundlagen kostenlos. In InQuestly sind vier Kurse mit 32 Lektionen dauerhaft gratis.
+
 **Brauche ich viel Geld, um anzufangen?** Nein. Zum Lernen brauchst du gar kein Geld. Ob und wann du später investierst, ist eine eigene Entscheidung und keine Voraussetzung fürs Lernen.
+
+**Welche Aktien sind für Anfänger geeignet?** Eine Aktie, die für alle Anfänger passt, gibt es nicht. Wichtiger ist, ob du das Geschäft verstehst, wie breit du streust und wie lange du auf das Geld verzichten kannst. Das ist keine Anlageberatung.
+
+**Ab welchem Alter kann man Börse lernen?** In jedem Alter, denn zum Lernen brauchst du weder Geld noch ein Depot. Ein eigenes Depot kannst du in Deutschland ab 18 Jahren eröffnen, für Minderjährige übernehmen das die Eltern. Warum das Thema in der Schule oft zu kurz kommt, steht im Artikel [Finanzbildung](https://fotiadisapps.de/InQuestly/blog/finanzbildung.html).
 
 **Ist Börse lernen dasselbe wie Trading lernen?** Nein. Trading meint kurzfristiges Handeln mit festen Regeln für Einstieg, Stop und Ziel. Viele Anleger investieren dagegen langfristig, etwa mit ETFs. Die Grundlagen sind für beide gleich. Mehr in den Artikeln [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html) und [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
 
 **Kann ich mit einer App wirklich lernen?** Ja, wenn sie erklärt statt nur Kurse zu zeigen. In InQuestly bekommst du kurze Lektionen mit Quiz, Chart-Training und Prognosen ohne echtes Geld. Eine Checkliste für die Auswahl steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html).
 
-## Börsenspiel-App und Aktien-Simulator: kostenlos üben
+Quellen: Deutsches Aktieninstitut, DAX-Rendite-Dreieck, Stand 31. Dezember 2025: Einmalanlage, Dividenden eingerechnet, ohne Kosten und Steuern; ESMA, Costs and Performance of EU Retail Investment Products 2025, 3. März 2026: durchschnittliche laufende Kosten in der EU im Jahr 2024; Verbraucherzentrale, Trading Coaches: Vorsicht vor haltlosen Versprechen, Stand 14. Oktober 2026; BaFin, Risiken im Fokus 2026: rund 100 Warnungen vor unseriösen Chatgruppen im Jahr 2025; Einkommensteuergesetz, § 20 Absatz 9 (Sparerpauschbetrag) und § 32d (Abgeltungsteuer)
+
+## Börsenspiel-App und Börsensimulator im Vergleich: kostenlos üben
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/boersenspiel.html
-Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 19. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 21. Dezember 2026.
 
-Börse lernen geht auch spielerisch. Welche Arten von Börsenspielen es gibt, was ein gutes Spiel ausmacht und warum Spielgeld nicht alles ersetzt.
+Ein Börsensimulator zeigt dir Orders und Depot, ein Planspiel den Wettbewerb, ein Lernspiel die Gründe hinter den Kursen. Hier siehst du bekannte Angebote im Vergleich. An der Börse riskierst du bei keinem davon echtes Geld.
 
-Viele wollen die Börse verstehen, ohne gleich echtes Geld zu riskieren. Genau dafür gibt es **Börsenspiele**: Du triffst Entscheidungen wie an der echten Börse, aber Fehler kosten nichts. Das senkt die Hemmschwelle und macht aus trockener Theorie etwas, das Spaß macht.
+Welches **Börsenspiel** passt, hängt von deinem Ziel ab. Willst du Orders und Depotführung üben, nimm einen Börsensimulator mit Spielgeld. Willst du gegen andere antreten, passt ein Planspiel mit festem Zeitraum. Willst du verstehen, warum Kurse steigen oder fallen, hilft ein Lernspiel, das jede Antwort erklärt.
 
 ### Drei Arten von Börsenspielen
 
-| Art | So funktioniert es | Gut für |
-|---|---|---|
-| Börsensimulator (Musterdepot) | Handeln mit virtuellem Geld zu aktuellen Kursen | Abläufe einer Order kennenlernen |
-| Planspiel und Wettbewerb | Teams oder Einzelne treten mit virtuellem Startkapital gegeneinander an | Motivation durch Rangliste |
-| Lernspiel | Kurze Aufgaben zu Charts, Begriffen und Prognosen, mit Erklärung | Wissen gezielt aufbauen |
+- **Börsensimulator (Musterdepot):** Du handelst mit virtuellem Geld zu aktuellen Kursen und siehst, wie sich dein Depot entwickelt. Gut, um die Abläufe einer Order kennenzulernen. Viele Banken, Broker und Finanzportale bieten das an, zum Beispiel in den Apps von onvista und finanzen.net.
+- **Planspiel und Wettbewerb:** Teams oder Einzelne treten mit virtuellem Startkapital über Wochen oder Monate gegeneinander an. Gut für alle, die eine Rangliste motiviert.
+- **Lernspiel:** Statt ein Depot zu verwalten, löst du kurze Aufgaben zu Charts, Begriffen und Prognosen und bekommst nach jeder Antwort eine Erklärung. Gut, um Wissen gezielt aufzubauen.
 
-**Börsensimulatoren** bieten viele Banken, Broker und Finanzportale als Musterdepot an. Du kaufst und verkaufst mit Spielgeld und siehst, wie sich dein Depot entwickelt. Ein bekanntes **Planspiel** ist das Planspiel Börse der Sparkassen, bei dem jedes Jahr viele Schülerinnen und Schüler mit virtuellem Startkapital antreten. **Lernspiele** gehen einen anderen Weg: Statt ein Depot zu verwalten, löst du viele kleine Aufgaben und bekommst nach jeder Antwort eine Erklärung.
+### Bekannte Börsenspiele im Vergleich
+
+Fünf bekannte Angebote und unsere eigene App, jeweils mit denselben Eckdaten. Die Reihenfolge ist keine Rangliste.
+
+#### Planspiel Börse der Sparkassen
+
+- **Für wen:** Schulteams, Azubis und Studierende, je nach Sparkasse
+- **Spiel:** Wettbewerb mit 50.000 € Spielgeld, vom 1. Oktober 2026 bis 25. Januar 2027
+- **Zugang:** kostenlos, mit Code von der Sparkasse, Anmeldung für diese Runde beendet
+
+#### VR-Börsenspiel der Volksbanken und Raiffeisenbanken
+
+- **Für wen:** Schulklassen und Azubis
+- **Spiel:** Wettbewerb mit 50.000 € Spielgeld, die Schulrunde läuft vom 15. Februar bis 14. Mai 2027
+- **Zugang:** App kostenlos, mitspielen nur mit Zugangscode
+
+#### Tradity
+
+- **Für wen:** Schülerinnen und Schüler
+- **Spiel:** Wettbewerb einmal im Jahr mit 100.000 Tradity-Coins
+- **Zugang:** kostenlos, mit Konto
+
+#### Trader von Société Générale
+
+- **Für wen:** ab 18 Jahren
+- **Spiel:** Wettbewerb mit zwei Depots zu je 100.000 € Spielgeld, auch mit Hebelprodukten, nächste Runde ab 6. September 2027
+- **Zugang:** kostenlos, mit Registrierung
+
+#### Best Brokers
+
+- **Für wen:** alle, die Aktien und Kryptowerte mit Spielgeld handeln wollen
+- **Spiel:** Simulator mit 25.000 € Spielgeld und Bestenliste
+- **Zugang:** kostenlos, mit Werbung und In-App-Käufen
+
+#### InQuestly, unsere eigene App
+
+- **Für wen:** Einsteiger, die verstehen wollen, warum Kurse steigen oder fallen
+- **Spiel:** Lernspiel mit Charts, Quiz und Prognosen, ohne Depot
+- **Zugang:** 32 Lektionen und fünf Trainer gratis, Pro kostet extra, kein Konto nötig
+
+Stand der Angaben ist der 21. Dezember 2026, Grundlage sind die offiziellen Seiten und App-Store-Einträge.
+
+### Börsensimulator richtig nutzen: fünf Tipps
+
+1. **Realistisch rechnen:** 100.000 € Spielgeld verleiten zu großen Einsätzen. Tu so, als hättest du nur den Betrag, den du auch in echt anlegen könntest.
+2. **Grund aufschreiben:** Notiere vor jedem Kauf in einem Satz, warum du kaufst und wann du wieder verkaufst.
+3. **Kosten abziehen:** Viele Spiele lassen Gebühren, Spread oder Steuern weg. Rechne sie selbst dazu.
+4. **Risiko begrenzen:** Lege vorher fest, wie viel du pro Position verlieren darfst. Die Formel dafür steht im Artikel [Positionsgröße berechnen](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html).
+5. **Gründe auswerten:** Entscheidend ist nicht der Kontostand, sondern ob deine Begründung gestimmt hat. Auch ein Glückstreffer sieht im Depot gut aus.
+
+Zehn Übungen, die ganz ohne Depot funktionieren, stehen im Artikel [Trading üben ohne Geld](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html).
 
 ### Was eine gute Börsenspiel-App ausmacht
 
@@ -179,17 +281,19 @@ Welche Plattform die beste ist, hängt davon ab, was du lernen willst. Mit diese
 | Kann ich gegen andere antreten? | Ranglisten, Duelle und Wettbewerbe helfen beim Dranbleiben. |
 | Was ist gratis, was kostet extra? | Viele Angebote haben einen kostenlosen Teil und ein Abo. |
 
-Für Schulklassen passt ein Planspiel mit festem Zeitraum. Wer ein Depot mit Spielgeld führen will, nimmt einen Börsensimulator. Wer Charts, Begriffe und Risiko verstehen will, kommt mit einem Lernspiel am schnellsten voran.
+Für Schulklassen passt ein Planspiel mit festem Zeitraum. Wer ein Depot mit Spielgeld führen will, nimmt einen Börsensimulator. Wer Charts, Begriffe und Risiko verstehen will, wählt ein Lernspiel.
 
 ### Aktien-Simulator ohne Anmeldung
 
 Viele Musterdepots und Simulatoren verlangen eine Registrierung mit E-Mail-Adresse, manche sogar ein echtes Konto beim Broker. Das ist für einen ersten Versuch eine unnötige Hürde. InQuestly funktioniert ohne Konto: App laden, Lernziel wählen, loslegen. Dein Fortschritt bleibt auf deinem iPhone und in deiner iCloud.
 
-Ein klassischer Simulator mit freiem Kaufen und Verkaufen ist InQuestly nicht. Statt eines Depots mit Spielgeld gibt es Aufgaben mit Erklärung: Charts deuten, Muster erkennen, Prognosen abgeben. Wer Orders und Depotführung ausprobieren will, findet bei vielen Brokern ein Demokonto. Mehr dazu im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html). Zehn Übungen, die ganz ohne Depot funktionieren, stehen im Artikel [Trading üben ohne Geld](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html).
+Ein klassischer Simulator mit freiem Kaufen und Verkaufen ist InQuestly nicht. Statt eines Depots mit Spielgeld gibt es Aufgaben mit Erklärung: Charts deuten, Muster erkennen, Prognosen abgeben. Wer Orders und Depotführung ausprobieren will, findet bei vielen Brokern ein Demokonto. Wie du damit sinnvoll anfängst, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Börsenspiele für Schule und Jugendliche
 
-Für Schulklassen ist das Planspiel Börse der Sparkassen ein bekanntes Angebot, das jedes Jahr läuft. InQuestly ist im App Store ab 4 Jahren freigegeben und für alle Altersgruppen gedacht, von der Schule über die Ausbildung bis zum Studium. Mit Duellen und der Wochen-Challenge lassen sich auch Gruppen gegeneinander messen.
+Für Schulen gibt es vor allem drei Wettbewerbe: das Planspiel Börse der Sparkassen, das VR-Börsenspiel und Tradity. Beim Planspiel Börse treten Teams aus zwei bis vier Schülerinnen und Schülern an, betreut von einer Lehrkraft.
+
+InQuestly ist im App Store ab 4 Jahren freigegeben und für alle Altersgruppen gedacht, von der Schule über die Ausbildung bis zum Studium. Mit Duellen und der Wochen-Challenge lassen sich auch Gruppen gegeneinander messen. Ideen für Lehrkräfte stehen auf der Seite [InQuestly im Unterricht](https://fotiadisapps.de/InQuestly/schule.html).
 
 ### Wo Börsenspiele an Grenzen stoßen
 
@@ -210,25 +314,29 @@ InQuestly verbindet kurze Lektionen mit Spielen, ganz ohne echtes Geld:
 - **Duelle mit Freunden:** Chart-Duell, Wissens-Duell, Aktien-Tipprunde und Prognose-Duell, per Link verschickt.
 - **Wochen-Challenge und Ligen:** Jede Woche dieselben Aufgaben für alle und eine Rangliste.
 
-Welche Muster du dabei kennen solltest, erklärt der Artikel [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html). Warum sich Kurse trotzdem nicht sicher vorhersagen lassen, steht im Artikel [Kann man Aktienkurse vorhersagen?](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html). Wenn du erst testen willst, wie viel du schon weißt, spiel das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html).
+Welche Muster du dabei kennen solltest, erklärt der Artikel [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html). Warum sich Kurse trotzdem nicht sicher vorhersagen lassen, steht im Artikel [Kann man Aktienkurse vorhersagen?](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html). Wenn du erst testen willst, wie viel du schon weißt, spiel das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html). Wer ganz von vorn anfängt, findet die Reihenfolge im Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Häufige Fragen
 
 **Was ist das beste Börsenspiel?** Das hängt vom Ziel ab: Planspiele eignen sich für Wettbewerbe in der Schule, Börsensimulatoren für das Üben von Orders mit Spielgeld, Lernspiele für Wissen über Charts und Risiko. Achte auf Erklärungen, Kosten und einen Start ohne Hürden.
 
-**Gibt es ein Börsenspiel als App?** Ja. Es gibt Börsenspiel-Apps mit Spielgeld-Depot und Lern-Apps mit Spielen. In InQuestly sind zum Beispiel „Bulle oder Bär?“, der Muster-Detektiv und Prognose-Duelle mit Freunden enthalten.
+**Gibt es ein Börsenspiel als App?** Ja. Mit Spielgeld handelst du zum Beispiel in den Apps von Planspiel Börse, VR-Börsenspiel, Tradity und Best Brokers. InQuestly ist eine Lern-App mit Spielen wie „Bulle oder Bär?“, Muster-Detektiv und Prognose-Duellen mit Freunden.
+
+**Gibt es ein kostenloses Börsenspiel?** Ja. Planspiel Börse, Tradity und Trader sind kostenlos, dafür brauchst du einen Code oder eine Registrierung. In InQuestly sind zum Beispiel Bulle oder Bär, der Muster-Detektiv und vier Grundkurse gratis.
+
+**Wann startet das nächste Börsenspiel?** Das VR-Börsenspiel für Schulen läuft vom 15. Februar bis 14. Mai 2027, Trader beginnt wieder am 6. September 2027. Das Planspiel Börse endet am 25. Januar 2027, die Anmeldung für diese Runde ist beendet (Stand 21. Dezember 2026).
 
 **Gibt es einen Aktien-Simulator ohne Anmeldung?** InQuestly funktioniert ohne Konto und ohne E-Mail. Statt freiem Handel mit Spielgeld gibt es Aufgaben mit Erklärung, Chart-Spiele und Prognosen.
 
-**Ab welchem Alter ist InQuestly geeignet?** InQuestly ist im App Store ab 4 Jahren freigegeben und für alle Altersgruppen gedacht. Die App zeigt keine Werbung, und für Käufe brauchen Minderjährige die Zustimmung ihrer Eltern.
-
-**Ist ein Börsenspiel kostenlos?** Viele Börsensimulatoren und Lernspiele sind kostenlos oder haben einen kostenlosen Teil. In InQuestly sind zum Beispiel Bulle oder Bär, der Muster-Detektiv und vier Grundkurse gratis.
-
 **Lernt man mit einem Börsensimulator wirklich etwas?** Ja, vor allem Abläufe wie Orderarten und Depotführung. Damit du auch verstehst, warum ein Kurs steigt oder fällt, brauchst du zusätzlich Erklärungen, etwa aus kurzen Lektionen.
 
-**Kann man im Börsenspiel echtes Geld gewinnen?** In Lernspielen und Simulatoren nicht, und das ist gewollt: Du sollst ohne Druck lernen. Wer mit echtem Geld handelt, trägt echtes Risiko bis hin zum Totalverlust.
+**Ab welchem Alter ist InQuestly geeignet?** InQuestly ist im App Store ab 4 Jahren freigegeben und für alle Altersgruppen gedacht. Die App zeigt keine Werbung, und für Käufe brauchen Minderjährige die Zustimmung ihrer Eltern.
+
+**Kann man im Börsenspiel echtes Geld gewinnen?** In Lernspielen und Simulatoren nicht, und das ist gewollt: Du sollst ohne Druck lernen. Bei Wettbewerben gibt es manchmal Preise. Wer mit echtem Geld handelt, trägt echtes Risiko bis hin zum Totalverlust.
 
 **Was ist der Unterschied zwischen Börsenspiel und Trading-App?** Eine Trading-App führt echte Orders mit echtem Geld aus. Ein Börsenspiel simuliert Entscheidungen oder fragt Wissen ab, ohne dass Geld fließt.
+
+Quellen: Planspiel Börse der Sparkassen, Regeln und Termine auf planspiel-boerse.de und sparkasse.de; VR-Börsenspiel, Termine und Spielzeiten 2027 auf info.vr-boersenspiel.de; Tradity, tradity.de; Trader, Teilnahmebedingungen auf trader-boersenspiel.de; Best Brokers Börsenspiel, Eintrag im deutschen App Store; Alle Angaben abgerufen am 21. Dezember 2026. Termine und Bedingungen können sich ändern.
 
 ## Aktien-App für Anfänger: Welche Börsen-App wofür?
 
@@ -290,7 +398,7 @@ InQuestly ist eine Lern-App, kein Broker: Du kannst darin nichts kaufen oder ver
 
 **Ist eine Aktien-App sicher?** Bei regulierten Brokern bleiben Wertpapiere im Depot dein Eigentum. Guthaben, die als Einlage bei einer Bank liegen, schützt die gesetzliche Einlagensicherung bis 100.000 € je Kunde und Bank; Geld in Geldmarktfonds ist davon nicht gedeckt. Vor Kursverlusten schützt das nicht.
 
-**Kann ich mit einer App ohne Geld Aktien üben?** Ja. Lern-Apps, Börsenspiele und Simulatoren funktionieren ohne echtes Geld. Mehr dazu im Artikel [Börsenspiel-App und Aktien-Simulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+**Kann ich mit einer App ohne Geld Aktien üben?** Ja. Lern-Apps, Börsenspiele und Simulatoren funktionieren ohne echtes Geld. Mehr dazu im Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 **Brauche ich für InQuestly ein Depot?** Nein. InQuestly ist kein Broker. Du lernst und übst ohne Depot und ohne echtes Geld.
 
@@ -313,7 +421,7 @@ Viele wollen die Börse nebenbei verstehen: in der Bahn, in der Mittagspause, ab
 | Broker-App | Aktien, ETFs und Sparpläne kaufen und verkaufen | wer investieren will und die Grundlagen kennt | ja |
 | Kurs- und News-App | Kurse, Watchlists und Nachrichten verfolgen | wer schon investiert ist | nein |
 
-Wer gerade erst anfängt, braucht zuerst eine Lern-App. Eine Broker-App ist ein Werkzeug zum Handeln. Sie erklärt kaum, warum ein Kurs steigt oder fällt, und verdient daran, dass du Orders aufgibst. Mehr zu den Unterschieden steht im Artikel [Aktien-App für Anfänger](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html).
+Wer gerade erst anfängt, braucht zuerst eine Lern-App. Eine Broker-App ist ein Werkzeug zum Handeln. Sie erklärt kaum, warum ein Kurs steigt oder fällt, und verdient daran, dass du Orders aufgibst. Mehr zu den Unterschieden steht im Artikel [Aktien-App für Anfänger](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html), die passende Lernreihenfolge im Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Checkliste: Daran erkennst du eine gute Lern-App
 
@@ -351,7 +459,7 @@ InQuestly ist eine Lern-App fürs iPhone, die die Börse wie ein Spiel aufbaut:
 - **Ohne Konto:** Dein Fortschritt liegt auf deinem iPhone und in deiner iCloud.
 - **Pro** schaltet alle Kurse und Trainer frei, etwa Kerzenmuster, Strategien und Fallstudien: 9,99 € im Monat, 49,99 € im Jahr mit einem Gratismonat oder 129,99 € einmalig. Maßgeblich ist der Preis, den die App vor dem Kauf anzeigt.
 
-Wer erst testen will, wie viel er schon weiß, kann das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html) spielen.
+Wer erst testen will, wie viel er schon weiß, kann das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html) spielen. Spiele und Simulatoren mit Spielgeld vergleicht der Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 ### Häufige Fragen
 
@@ -416,7 +524,7 @@ Beide Fallen entstehen oft an wichtigen Marken. Wie man solche Zonen findet, ste
 
 ### Was das für Einsteiger bedeutet
 
-Niemand weiß im Voraus, wann ein Bärenmarkt beginnt oder endet. Wer langfristig mit einem breit gestreuten [ETF](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html) investiert, muss das auch nicht wissen, solange er das Geld lange nicht braucht und Rückgänge aussitzen kann. Wer kurzfristig handelt, sollte dagegen vor jedem Trade wissen, wo er aussteigt, wenn der Markt anders läuft als gedacht.
+Niemand weiß im Voraus, wann ein Bärenmarkt beginnt oder endet. Wer langfristig mit einem breit gestreuten [ETF](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html) investiert, muss das auch nicht wissen, solange er das Geld lange nicht braucht und Rückgänge aussitzen kann. Wer kurzfristig handelt, sollte dagegen vor jedem Trade wissen, wo er aussteigt, wenn der Markt anders läuft als gedacht. Welche Grundlagen vor beidem kommen, zeigt der Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Bulle und Bär in Frankfurt
 
@@ -424,7 +532,7 @@ Vor der Frankfurter Wertpapierbörse stehen Bulle und Bär als Bronzefiguren. Si
 
 ### Bulle oder Bär? Als Spiel üben
 
-Im Gratis-Spiel „Bulle oder Bär?“ in InQuestly siehst du eine Formation oder ein Kerzenmuster und wischst: bullisch oder bärisch? Nach jeder Runde folgt die Erklärung, warum. So trainierst du den Blick für Charts, ohne echtes Geld. Mehr über spielerisches Lernen steht im Artikel [Börsenspiel-App und Aktien-Simulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+Im Gratis-Spiel „Bulle oder Bär?“ in InQuestly siehst du eine Formation oder ein Kerzenmuster und wischst: bullisch oder bärisch? Nach jeder Runde folgt die Erklärung, warum. So trainierst du den Blick für Charts, ohne echtes Geld. Mehr über spielerisches Lernen steht im Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 ### Häufige Fragen
 
@@ -517,7 +625,7 @@ Daraus ergibt sich eine sinnvolle Reihenfolge, egal ob du 15 oder 45 bist:
 2. **Konto und Schulden:** Dispo, Ratenkauf und Verträge verstehen.
 3. **Rücklagen:** einen Notgroschen für Unvorhergesehenes aufbauen.
 4. **Zinseszins und Inflation:** verstehen, warum Zeit beim Sparen zählt.
-5. **Anlegen:** Aktien, ETFs, Streuung und Risiko. Den Einstieg erklärt der Artikel [Geld anlegen lernen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html), den langfristigen Weg der Fahrplan [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
+5. **Anlegen:** Aktien, [ETFs](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html), Streuung und Risiko. Den Einstieg erklärt der Artikel [Geld anlegen lernen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html), den langfristigen Weg der Fahrplan [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
 6. **Altersvorsorge:** gesetzliche Rente und zusätzliche Vorsorge.
 7. **Digitale Sicherheit:** Phishing, Betrugsmaschen und versteckte Werbung erkennen.
 
@@ -540,7 +648,7 @@ Daraus ergibt sich eine sinnvolle Reihenfolge, egal ob du 15 oder 45 bist:
 
 #### Üben, ohne Geld zu riskieren
 
-Wissen bleibt erst hängen, wenn du es anwendest. Kurze, regelmäßige Einheiten wirken dabei besser als seltene lange Lernsessions. Bevor du echtes Geld einsetzt, kannst du Entscheidungen ohne Risiko durchspielen: mit einem Sparplanrechner, einem Börsenspiel oder einer Lern-App mit Übungen. Wie du die Börse Schritt für Schritt verstehst, zeigt der Artikel [Börse lernen in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
+Wissen bleibt erst hängen, wenn du es anwendest. Kurze, regelmäßige Einheiten wirken dabei besser als seltene lange Lernsessions. Bevor du echtes Geld einsetzt, kannst du Entscheidungen ohne Risiko durchspielen: mit einem Sparplanrechner, einem [Börsenspiel](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html) oder einer Lern-App mit Übungen. Wie du die Börse Schritt für Schritt verstehst, zeigt der Artikel [Börse lernen in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Für Eltern und Lehrkräfte
 
@@ -554,6 +662,7 @@ Wissen bleibt erst hängen, wenn du es anwendest. Kurze, regelmäßige Einheiten
 
 - Die Deutsche Bundesbank bietet kostenlose Unterrichtsmaterialien von der Primarstufe bis zur Sekundarstufe II, etwa die Schülerbücher „Geld verstehen“ (Sekundarstufe I) und „Geld und Geldpolitik“ (Sekundarstufe II), dazu Seminare für Lehrkräfte.
 - Der Materialkompass des Verbraucherzentrale Bundesverbands bewertet Unterrichtsmaterialien, unter anderem zu Finanzkompetenz. Material mit Produktwerbung oder interessengeleiteten Informationen gilt dort als mangelhaft.
+- Wettbewerbe wie das Planspiel Börse, das VR-Börsenspiel und Tradity vergleicht der Artikel [Börsenspiele für Schule und Jugendliche](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html), mit Terminen und Zugang.
 
 Ideen, wie sich Lektionen, die Wochen-Challenge und Prognose-Duelle aus InQuestly im Unterricht einsetzen lassen, stehen auf der Seite [für Lehrkräfte](https://fotiadisapps.de/InQuestly/schule.html).
 
@@ -633,7 +742,7 @@ Daraus folgt eine wichtige Regel: Eine Aktie für 500 € ist nicht automatisch 
 
 ### Wie kauft man eine Aktie?
 
-Du brauchst ein **Depot** bei einer Bank oder einem Broker. Dort gibst du eine Order auf: welche Aktie, wie viele Stück und zu welchem Preis, zum Beispiel mit einem Limit. Bezahlt wird mit Ordergebühren und dem Spread, dem Abstand zwischen Kauf- und Verkaufskurs. Bevor echtes Geld fließt, lohnt es sich, die Grundlagen zu kennen. Einen Fahrplan dafür bietet der Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
+Du brauchst ein **Depot** bei einer Bank oder einem Broker. Dort gibst du eine Order auf: welche Aktie, wie viele Stück und zu welchem Preis, zum Beispiel mit einem Limit. Bezahlt wird mit Ordergebühren und dem Spread, dem Abstand zwischen Kauf- und Verkaufskurs. Bevor echtes Geld fließt, lohnt es sich, die Grundlagen zu kennen. Einen Fahrplan dafür bietet der Artikel [Aktien lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 Aktien sind längst kein Nischenthema mehr: Laut Deutschem Aktieninstitut besaßen 2025 rund 14,1 Millionen Menschen in Deutschland Aktien, Aktienfonds oder ETFs, 2 Millionen mehr als im Jahr davor.
 
@@ -718,7 +827,7 @@ Für dich als Anleger heißt das: Derselbe Wert kann auf verschiedenen Handelspl
 
 ### Warum steigen und fallen Kurse?
 
-Wollen mehr Anleger kaufen als verkaufen, müssen Käufer höhere Preise bieten, und der Kurs steigt. Im umgekehrten Fall fällt er. Auslöser sind Unternehmenszahlen, Zinsen, Nachrichten oder schlicht die Stimmung. Phasen mit steigenden Kursen nennt man **Bullenmarkt**, Phasen mit fallenden **Bärenmarkt**, mehr dazu im Artikel [Bulle und Bär](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html). Wie sich viele Kurse zu einer einzigen Zahl bündeln, zeigt der Artikel [DAX einfach erklärt](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html).
+Wollen mehr Anleger kaufen als verkaufen, müssen Käufer höhere Preise bieten, und der Kurs steigt. Im umgekehrten Fall fällt er. Auslöser sind Unternehmenszahlen, Zinsen, Nachrichten oder schlicht die Stimmung. Phasen mit steigenden Kursen nennt man **Bullenmarkt**, Phasen mit fallenden **Bärenmarkt**, mehr dazu im Artikel [Bulle und Bär](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html). Wie sich viele Kurse zu einer einzigen Zahl bündeln, zeigt der Artikel [DAX einfach erklärt](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html). Und wie du mit einem Kauf an einem ganzen Index beteiligt bist, erklärt der Artikel [Was ist ein ETF?](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html).
 
 ### Wer passt auf?
 
@@ -896,24 +1005,44 @@ Quellen: Deutsche Börse und STOXX (Indexanbieter), Leitfaden zu den DAX-Indizes
 ## Was ist ein ETF? Einfach erklärt für Anfänger
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html
-Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 12. Dezember 2026.
+Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 21. Dezember 2026.
 
-ETF klingt technisch, dahinter steckt aber eine einfache Idee: ein Korb aus vielen Aktien, den du mit einem einzigen Kauf bekommst. Die wichtigsten Begriffe, einfach erklärt.
+Ein ETF ist ein Fonds, den du wie eine Aktie an der Börse kaufst. Die meisten ETFs bilden einen Index nach: Mit einem Anteil bist du an vielen Unternehmen beteiligt. Vor Kursverlusten schützt das nicht.
 
-**ETF** steht für Exchange Traded Fund, auf Deutsch börsengehandelter Fonds. Die meisten ETFs bilden einen Index nach, zum Beispiel den [DAX](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html), den S&P 500 oder den MSCI World. Kaufst du einen Anteil, bist du an allen Unternehmen in diesem Index beteiligt, je nach ihrem Gewicht.
+**ETF** steht für Exchange Traded Fund, auf Deutsch: börsengehandelter Fonds. Die meisten ETFs bilden einen Index nach, zum Beispiel den [DAX](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html), den S&P 500 oder den MSCI World. Kaufst du einen Anteil, bist du über den Fonds an allen Unternehmen in diesem Index beteiligt, je nach ihrem Gewicht.
 
 ### So funktioniert ein ETF
 
 Ein Index ist eine Liste von Unternehmen nach festen Regeln. Der MSCI World enthält zum Beispiel rund 1.250 große und mittelgroße Unternehmen aus 23 Industrieländern (MSCI, Stand 30.11.2026). Ein ETF auf diesen Index kauft diese Aktien in passender Gewichtung. Steigt der Index, steigt der ETF, fällt der Index, fällt auch der ETF.
 
-Anders als bei aktiv gemanagten Fonds sucht beim ETF niemand gezielt Aktien aus. Deshalb sind ETFs meist deutlich günstiger. Und weil sie an der Börse gehandelt werden, kannst du sie wie eine Aktie über deinen Broker kaufen und verkaufen.
+Anders als bei aktiven Fonds sucht bei einem Index-ETF niemand gezielt Aktien aus. Deshalb sind ETFs meist deutlich günstiger. Und weil sie an der Börse gehandelt werden, kannst du sie wie eine Aktie über deinen Broker kaufen und verkaufen.
+
+### ETF, Aktie und aktiver Fonds im Vergleich
+
+| Anlage | Was du kaufst | Größtes Risiko |
+|---|---|---|
+| ETF | einen Korb nach festen Indexregeln | Der ganze Markt fällt. |
+| Aktie | Anteile an einem einzigen Unternehmen | Das Unternehmen scheitert. |
+| Aktiver Fonds | einen Korb, den Profis auswählen | Der Markt fällt oder die Auswahl enttäuscht. |
+
+Auch die Kosten unterscheiden sich: Aktien-ETFs kosteten in der EU 2024 im Schnitt rund 0,2 % pro Jahr, aktive Aktienfonds rund 1,2 % (ESMA, März 2026). Bei einzelnen Aktien fallen keine Fondskosten an. Was hinter einer Aktie steckt, erklärt der Artikel [Was ist eine Aktie?](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html).
+
+### Welche Arten von ETFs gibt es?
+
+- **Welt-ETF:** Aktien aus vielen Ländern, etwa im MSCI World. Breit gestreut, aber mit großem Gewicht auf den USA.
+- **Länder-ETF:** Aktien aus einem Land, etwa im DAX oder S&P 500. Hängt an einer einzigen Volkswirtschaft.
+- **Branchen- und Themen-ETF:** Aktien aus einem Bereich, etwa KI oder Energie. Bündelt Chancen und Risiken einer Branche.
+- **Anleihen-ETF:** Staats- oder Unternehmensanleihen. Schwankt meist weniger als Aktien, verliert aber, wenn die Zinsen steigen.
+- **Aktiver ETF:** Hier wählt ein Fondsmanagement aus. Im Schnitt etwas teurer als ein Index-ETF.
+
+> ETCs auf Gold oder Öl klingen ähnlich, sind aber keine Fonds. Rechtlich sind sie Schuldverschreibungen: Geht der Anbieter pleite, bist du nicht so geschützt wie bei einem ETF.
 
 ### Die wichtigsten Begriffe
 
 | Begriff | Bedeutung |
 |---|---|
 | Index | die Liste von Unternehmen, die der ETF nachbildet |
-| TER | Gesamtkostenquote: laufende Kosten des Fonds pro Jahr, als Prozentsatz des Anlagebetrags |
+| TER | Gesamtkostenquote: laufende Kosten pro Jahr als Anteil am Fondsvermögen |
 | Physische Replikation | Der ETF kauft die Aktien des Index tatsächlich. |
 | Synthetische Replikation | Der ETF bildet den Index über ein Tauschgeschäft (Swap) nach. |
 | Thesaurierend | Erträge wie Dividenden werden automatisch wieder angelegt. |
@@ -922,7 +1051,46 @@ Anders als bei aktiv gemanagten Fonds sucht beim ETF niemand gezielt Aktien aus.
 
 ### Was kostet ein ETF?
 
-Die laufenden Kosten (TER) liegen bei breiten Aktien-ETFs oft zwischen 0,1 und 0,3 % pro Jahr. Bei 10.000 € und 0,2 % sind das 20 € im Jahr. Dazu kommen die Kosten deines Brokers: Ordergebühren, der Spread zwischen Kauf- und Verkaufskurs und eventuell Gebühren für Sparpläne. Wie stark sich Kosten über Jahrzehnte auswirken, zeigt eine Tabelle im Artikel [Börse lernen in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
+Die laufenden Kosten (TER) liegen bei Aktien-ETFs im Schnitt bei rund 0,2 % pro Jahr. Bei 10.000 € sind das 20 €. Die Spanne ist aber groß: Allein die ETFs auf den MSCI World kosten zwischen 0,05 und 0,50 % (justETF, Stand 20.12.2026).
+
+Dazu kommen die Kosten deines Brokers: Ordergebühren, der Spread zwischen Kauf- und Verkaufskurs und eventuell Gebühren für Sparpläne. Wie stark sich Kosten über Jahrzehnte auswirken, zeigt eine Tabelle im Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
+
+### Vorteile und Nachteile von ETFs
+
+| Vorteile | Nachteile |
+|---|---|
+| **Günstig:** niedrige laufende Kosten | **Kursverluste möglich:** Auch weltweit gestreute Aktien fielen schon um bis zu 50 %. |
+| **Breit gestreut:** mit einem Kauf oft Hunderte Unternehmen | **Klumpen im Index:** Der MSCI World besteht zu über 70 % aus US-Unternehmen. |
+| **Flexibel:** Kauf und Verkauf an jedem Börsentag | **Kein Vorsprung vor dem Markt:** Du bekommst die Rendite des Index, abzüglich Kosten. |
+| **Geschützt, wenn der Anbieter pleitegeht:** Fonds sind Sondervermögen | **Große Auswahl:** Themen-ETFs wirken einfach, setzen aber alles auf einen Bereich. |
+
+### Sind ETFs sicher?
+
+ETFs sind Sondervermögen. Geht der Anbieter pleite, ist dein Geld also nicht weg. Vor Kursverlusten schützt das aber nicht: Fällt der Markt, fällt auch der ETF, bei Aktien-ETFs in Krisen auch um ein Drittel oder mehr. Breite Streuung senkt das Risiko einzelner Unternehmen, nicht das Risiko des gesamten Marktes.
+
+Wie viel die Haltedauer ausmacht, zeigt der DAX von 1976 bis 2025. Die Tabelle nennt die Rendite pro Jahr bei einer Einmalanlage:
+
+| Haltedauer | Schlechtester Fall | Bester Fall |
+|---|---|---|
+| 1 Jahr | −43,9 % | 84,1 % |
+| 5 Jahre | −9,4 % | 29,8 % |
+| 10 Jahre | −1,5 % | 16,5 % |
+| 15 Jahre | 2,3 % | 15,4 % |
+| 20 Jahre | 3,3 % | 15,2 % |
+| 30 Jahre | 6,8 % | 10,3 % |
+
+Im Durchschnitt brachten diese Haltedauern 8,4 bis 11,2 % pro Jahr. Die Zahlen stammen vom Deutschen Aktieninstitut (Stand Ende 2025), mit Dividenden, aber ohne Kosten und Steuern. Aus 10.000 € wären nach zehn Jahren im schlechtesten Fall rund 8.600 € geworden, im besten rund 46.000 €. Das sind Werte der Vergangenheit, keine Vorhersage.
+
+> Wer einen ETF kauft, sollte das Geld möglichst lange nicht brauchen. Je länger der Anlagehorizont, desto eher lassen sich Schwankungen aussitzen. Eine Garantie gibt es nicht.
+
+### ETF kaufen: So läuft es ab
+
+1. **Depot eröffnen:** bei einer Bank oder einem Broker.
+2. **ETFs vergleichen:** Index, laufende Kosten, Fondsgröße und Umgang mit Erträgen. Das Basisinformationsblatt nennt Kosten und Risiko auf höchstens drei Seiten.
+3. **Kaufen:** einmalig als Order oder regelmäßig als Sparplan.
+4. **Freistellungsauftrag stellen:** Damit bleiben Kapitalerträge bis 1.000 € im Jahr steuerfrei.
+
+Das beschreibt nur den Ablauf und ist keine Empfehlung für einen bestimmten ETF.
 
 ### ETF-Sparplan einfach erklärt
 
@@ -937,28 +1105,35 @@ Mit einem Sparplan kaufst du regelmäßig für einen festen Betrag ETF-Anteile, 
 
 Du hast im Schnitt 9,73 € pro Anteil bezahlt, obwohl der durchschnittliche Kurs bei 10 € lag. Dieser Durchschnittskosten-Effekt ist kein garantierter Vorteil. Er nimmt dir aber die Frage nach dem richtigen Zeitpunkt ab. Wie sich ein Sparplan über Jahre entwickeln kann, zeigt der Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
 
-### Sind ETFs sicher?
-
-ETFs sind Sondervermögen. Geht der Anbieter pleite, ist dein Geld also nicht weg. Vor Kursverlusten schützt das aber nicht: Fällt der Markt, fällt auch der ETF, bei Aktien-ETFs in Krisen auch um ein Drittel oder mehr. Breite Streuung senkt das Risiko einzelner Unternehmen, nicht das Risiko des gesamten Marktes.
-
-> Wer einen ETF kauft, sollte das Geld möglichst lange nicht brauchen. Je länger der Anlagehorizont, desto eher lassen sich Schwankungen aussitzen. Eine Garantie gibt es nicht.
-
 ### Thesaurierend oder ausschüttend?
 
-Bei einem **thesaurierenden** ETF bleiben Erträge im Fonds und wachsen mit, der [Zinseszins](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html) arbeitet automatisch. Bei einem **ausschüttenden** ETF bekommst du die [Dividenden](https://fotiadisapps.de/InQuestly/blog/dividende-einfach-erklaert.html) regelmäßig ausgezahlt und entscheidest selbst, was damit passiert. In Deutschland fällt zudem jährlich die Vorabpauschale an, vor allem bei thesaurierenden Fonds: wenn der Basiszins positiv ist und der Fonds im Jahr an Wert gewonnen hat. Sie ist höchstens so hoch wie dieser Wertzuwachs (plus Ausschüttungen), kann also auch ausschüttende Fonds treffen. Sie wird mit dem Sparerpauschbetrag verrechnet.
+Bei einem **thesaurierenden** ETF bleiben Erträge im Fonds und wachsen mit, der [Zinseszins](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html) arbeitet automatisch. Bei einem **ausschüttenden** ETF bekommst du die [Dividenden](https://fotiadisapps.de/InQuestly/blog/dividende-einfach-erklaert.html) regelmäßig ausgezahlt und entscheidest selbst, was damit passiert.
+
+### ETF und Steuern: die Vorabpauschale 2026
+
+Auf Gewinne und Ausschüttungen fällt in Deutschland Abgeltungsteuer an. Bei Aktienfonds sind 30 % der Erträge davon befreit. Dazu kommt die **Vorabpauschale**, eine Art Vorauszahlung, die beim späteren Verkauf angerechnet wird. Sie betrifft vor allem thesaurierende ETFs, kann aber auch ausschüttende treffen. Sie fällt nur an, wenn der Basiszins positiv ist und der Fonds im Jahr an Wert gewonnen hat, und ist nie höher als dieser Wertzuwachs.
+
+Ein Beispiel: Du hattest zu Jahresbeginn 2026 genau 10.000 € in einem thesaurierenden Aktien-ETF, und er ist im Jahr deutlich gestiegen. Der Basiszins für 2026 beträgt 3,20 %, davon zählen 70 %. Das ergibt 224 €, von denen 156,80 € steuerpflichtig sind. Reicht dein Freistellungsauftrag, zahlst du nichts. Sonst wären es rund 41 € ohne Kirchensteuer, fällig im Januar 2027.
+
+### Altersvorsorgedepot ab 2027
+
+Ab dem 1. Januar 2027 sollen Anbieter ein staatlich gefördertes Altersvorsorgedepot anbieten, in dem auch ETFs möglich sind. Der Staat gibt für die ersten 360 € Eigenbeitrag im Jahr 50 Cent je Euro dazu und für weitere Beiträge bis 1.800 € noch 25 Cent je Euro. Zusammen sind das höchstens 540 € Grundzulage. Ob sich ein Angebot für dich lohnt, hängt von seinen Kosten und deinem Zeitraum ab (Bundesregierung, Stand 16.11.2026).
 
 ### ETFs in InQuestly lernen
 
-Im Gratis-Kurs „Investieren 101“ lernst du Sparplan, Streuung und die Wahl eines Welt-ETFs in Lektionen von rund fünf Minuten, jeweils mit Quiz. Auch die Lektion „ETFs verstehen“ gehört zum kostenlosen Kurs „Investieren 101“. Wer erst einmal wissen will, welche Apps es für Anleger überhaupt gibt, findet einen Überblick im Artikel [Aktien-App für Anfänger](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html).
+Im Gratis-Kurs „Investieren 101“ geht es in acht Lektionen um Sparplan, Streuung, ETFs, Depotkosten und Altersvorsorge, jeweils in rund fünf Minuten mit Quiz. Wer erst einmal wissen will, welche Apps es für Anleger überhaupt gibt, findet einen Überblick im Artikel [Aktien-App für Anfänger](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html).
 
-Was vor dem ersten ETF-Sparplan kommt, etwa der Notgroschen und eine Sparrate, die du durchhältst, erklärt der Artikel
-[Geld anlegen lernen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html).
+Was vor dem ersten ETF-Sparplan kommt, etwa der Notgroschen und eine Sparrate, die du durchhältst, erklärt der Artikel [Geld anlegen lernen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html).
 
 ### Häufige Fragen
 
-**Was ist ein ETF einfach erklärt?** Ein ETF ist ein Fonds, der an der Börse gehandelt wird und meist einen Index nachbildet. Mit einem Anteil bist du an allen Unternehmen im Index beteiligt.
+**Was bedeutet die Abkürzung ETF?** ETF steht für Exchange Traded Fund, auf Deutsch börsengehandelter Fonds. Gemeint ist ein Fonds, den du wie eine Aktie an der Börse kaufst und der meist einen Index nachbildet.
 
-**Welcher ETF ist gut für Anfänger?** Viele Einsteiger beginnen mit einem breit gestreuten Welt-ETF, etwa auf den MSCI World oder den MSCI ACWI. Welcher passt, hängt von Zielen, Kosten und Risikobereitschaft ab. Das hier ist keine Anlageberatung.
+**Welcher ETF ist gut für Anfänger?** Das hängt von deinen Zielen, den Kosten und deiner Risikobereitschaft ab. Welt-ETFs verteilen das Geld auf viele Länder und Branchen, Themen-ETFs setzen auf einen Bereich. Das hier ist keine Anlageberatung.
+
+**Für wen lohnt sich ein ETF?** Eher für Menschen, die langfristig anlegen und Schwankungen aushalten. Für Geld, das du in naher Zukunft brauchst, etwa für eine größere Anschaffung, sind Aktien-ETFs ungeeignet.
+
+**Wie viel Geld habe ich nach 10 Jahren mit einem ETF?** Das kann niemand vorhersagen. Beim DAX lag die Rendite über zehn Jahre zwischen 1976 und 2025 im schlechtesten Fall bei minus 1,5 % und im besten bei 16,5 % pro Jahr, vor Kosten und Steuern. Aus 10.000 € wären so rund 8.600 € oder rund 46.000 € geworden.
 
 **Kann man mit ETFs Geld verlieren?** Ja. Fällt der Index, fällt auch der ETF. Breite Aktienindizes haben sich in der Vergangenheit über lange Zeiträume erholt, eine Garantie ist das aber nicht.
 
@@ -966,7 +1141,7 @@ Was vor dem ersten ETF-Sparplan kommt, etwa der Notgroschen und eine Sparrate, d
 
 **Wie viel kostet ein ETF-Sparplan?** Laufende Kosten (TER) plus mögliche Ausführungsgebühren beim Broker. Viele Broker bieten ETF-Sparpläne günstig oder ganz ohne Ordergebühr an.
 
-Quellen: MSCI, Factsheet MSCI World Index, Stand 30. November 2026: 1.249 Werte aus 23 Industrieländern; Investmentsteuergesetz § 18 (Vorabpauschale)
+Quellen: MSCI, Factsheet MSCI World Index, Stand 30. November 2026: 1.249 Werte aus 23 Industrieländern; ESMA, Costs and Performance of EU Retail Investment Products 2025, 3. März 2026: durchschnittliche laufende Kosten in der EU im Jahr 2024; justETF, laufende Kosten der ETFs auf den MSCI World, Stand 20. Dezember 2026; Deutsches Aktieninstitut, DAX-Rendite-Dreieck, Stand 31. Dezember 2025: Einmalanlage, Dividenden eingerechnet, ohne Kosten und Steuern; Verbraucherzentrale, Welche Vorteile und Nachteile haben ETFs?, Stand 21. Juli 2025; BaFin, ETFs: Was Sie wissen sollten (Zusammensetzung des MSCI World); Investmentsteuergesetz, § 18 (Vorabpauschale) und § 20 (Teilfreistellung), Basiszins 2026 laut BMF-Schreiben vom 13. Januar 2026; Bundesregierung, Reform der privaten Altersvorsorge, Stand 16. November 2026
 
 ## Geld anlegen lernen: So startest du ohne Vorwissen
 
@@ -1094,10 +1269,10 @@ Zwei Rechenbeispiele:
 Bevor du echtes Geld einsetzt, kannst du die wichtigsten Entscheidungen ohne Risiko durchspielen:
 
 - **Rechnen:** Spiel mit einem Sparplanrechner verschiedene Sparraten, Laufzeiten und Renditen durch.
-- **Schwankungen erleben:** In einem Börsenspiel oder Depot-Simulator siehst du, wie sich ein Minus von 20 % anfühlt, ohne dass es wehtut. Einen Überblick gibt der Artikel [Börsenspiel-App und Aktien-Simulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+- **Schwankungen erleben:** In einem Börsenspiel oder Depot-Simulator siehst du, wie sich ein Minus von 20 % anfühlt, ohne dass es wehtut. Einen Überblick gibt der Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 - **Grundlagen trainieren:** In der App InQuestly erklärt der Gratis-Kurs „Investieren 101“ Notgroschen, Depot, Kosten, Streuung und typische Fehler in Lektionen von rund fünf Minuten, jeweils mit Quiz. Mit Prognosen, die am Stichtag mit echten Schlusskursen ausgewertet werden, übst du, Märkte einzuschätzen, ganz ohne echtes Geld.
 
-Wenn die Grundlagen sitzen, kannst du mit einem kleinen Betrag beginnen und ihn später erhöhen.
+Wenn die Grundlagen sitzen, kannst du mit einem kleinen Betrag beginnen und ihn später erhöhen. Willst du auch Kurse, Charts und Kennzahlen verstehen, lies als Nächstes [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Häufige Fragen
 
@@ -1183,7 +1358,7 @@ Auch Fonds geben Dividenden weiter. Bei einem **ausschüttenden** ETF bekommst d
 
 ### Dividenden in InQuestly lernen
 
-Die Lektion „Dividenden“ gehört zum kostenlosen Kurs „Fundamentaldaten & Kennzahlen“. In vier kurzen Lernkarten mit Quiz geht es um die Ausschüttung, die Dividendenrendite und die Dividendenfalle. Begriffe wie Dividende und Dividendenrendite stehen auch im [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html).
+Die Lektion „Dividenden“ gehört zum kostenlosen Kurs „Fundamentaldaten & Kennzahlen“. In vier kurzen Lernkarten mit Quiz geht es um die Ausschüttung, die Dividendenrendite und die Dividendenfalle. Begriffe wie Dividende und Dividendenrendite stehen auch im [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html). Den Einstieg vor den Kennzahlen, von der Aktie bis zum Risiko, zeigt der Artikel [Aktien lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Häufige Fragen
 
@@ -1469,7 +1644,7 @@ Manche Ausbrüche aus Formationen beginnen mit einer [Kurslücke](https://fotiad
 
 ### Chartmuster üben
 
-Muster prägen sich am besten ein, wenn du sie immer wieder in Charts suchst. In InQuestly erklären die Gratis-Lektionen „Umkehrformationen“ und „Fortsetzungsmuster“ die Muster 1, 2, 4 und 6. Dreifach-Top, Wimpel und Rechteck gehören zum Kurs „Formationen für Fortgeschrittene“ mit InQuestly Pro. Im Gratis-Trainer „Muster-Detektiv“ übst du anschließend, Formationen in Charts zu erkennen.
+Muster prägen sich am besten ein, wenn du sie immer wieder in Charts suchst. In InQuestly erklären die Gratis-Lektionen „Umkehrformationen“ und „Fortsetzungsmuster“ die Muster 1, 2, 4 und 6. Dreifach-Top, Wimpel und Rechteck gehören zum Kurs „Formationen für Fortgeschrittene“ mit InQuestly Pro. Im Gratis-Trainer „Muster-Detektiv“ übst du anschließend, Formationen in Charts zu erkennen. Wie aus Muster, Stop und Positionsgröße ein Trading-Plan wird, zeigt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -1533,7 +1708,7 @@ Ein Unternehmen meldet Zahlen weit über den Erwartungen. Die Aktie eröffnet 8 
 
 ### Was Gaps für dein Risiko bedeuten
 
-Eine Kurslücke kann über deinen Stop hinwegspringen. Eröffnet die Aktie unter dem Stop, wird zum nächsten möglichen Kurs verkauft, und der Verlust fällt größer aus als geplant. Deshalb begrenzen Profis das Risiko pro Trade über die [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html) und prüfen vorher das [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html).
+Eine Kurslücke kann über deinen Stop hinwegspringen. Eröffnet die Aktie unter dem Stop, wird zum nächsten möglichen Kurs verkauft, und der Verlust fällt größer aus als geplant. Deshalb begrenzen Profis das Risiko pro Trade über die [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html) und prüfen vorher das [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html). Beides gehört zu den Grundlagen im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### So übst du Gaps ohne Risiko
 
@@ -1668,7 +1843,7 @@ Kerzenmuster zeigen die Stimmung weniger Tage, Chartmuster wie Schulter-Kopf-Sch
 
 ### Kerzenmuster üben
 
-Muster prägen sich ein, wenn du sie oft siehst. In InQuestly erklärt die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster den Aufbau einer Kerze. Alle hier gezeigten Muster behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Im Gratis-Spiel „Bulle oder Bär?“ übst du Formationen und Kerzen per Wischen, mit Erklärung nach jeder Runde.
+Muster prägen sich ein, wenn du sie oft siehst. In InQuestly erklärt die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster den Aufbau einer Kerze. Alle hier gezeigten Muster behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Im Gratis-Spiel „Bulle oder Bär?“ übst du Formationen und Kerzen per Wischen, mit Erklärung nach jeder Runde. Ein Kerzenmuster allein ist noch kein Plan: Was sonst dazugehört, steht im Artikel [Trading lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -1967,7 +2142,7 @@ Wiederkehrende Formen aus einer bis drei Kerzen zeigt der Überblick [Die 8 wich
 
 ### Kerzencharts lesen üben
 
-In InQuestly gibt es dafür die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster: kurze Lernkarten mit Skizzen, danach Fragen zum Mitmachen. Im Gratis-Spiel „Bulle oder Bär?“ siehst du Kerzencharts und entscheidest per Wischen, wie es weitergeht. Die wichtigsten Muster wie Hammer, Doji oder Engulfing behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel.
+In InQuestly gibt es dafür die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster: kurze Lernkarten mit Skizzen, danach Fragen zum Mitmachen. Im Gratis-Spiel „Bulle oder Bär?“ siehst du Kerzencharts und entscheidest per Wischen, wie es weitergeht. Die wichtigsten Muster wie Hammer, Doji oder Engulfing behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Charts sind nur einer von sieben Schritten, den ganzen Weg zeigt der Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Häufige Fragen
 
@@ -2158,7 +2333,7 @@ Viele [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html) bes
 
 ### Üben ohne echtes Geld
 
-Zonen erkennen ist Übungssache. In InQuestly erklärt die Lektion „Trends & Zonen“ im Gratis-Kurs Charttechnik & Muster die Grundidee an einem Chart. Danach übst du das Chartlesen in den Gratis-Spielen „Bulle oder Bär?“ (bullisch oder bärisch?) und „Muster-Detektiv“ (welche Formation steckt im Chart?, freigeschaltet nach der Lektion „Umkehrformationen“). Nach jeder Antwort erklärt die App, warum. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel.
+Zonen erkennen ist Übungssache. In InQuestly erklärt die Lektion „Trends & Zonen“ im Gratis-Kurs Charttechnik & Muster die Grundidee an einem Chart. Danach übst du das Chartlesen in den Gratis-Spielen „Bulle oder Bär?“ (bullisch oder bärisch?) und „Muster-Detektiv“ (welche Formation steckt im Chart?, freigeschaltet nach der Lektion „Umkehrformationen“). Nach jeder Antwort erklärt die App, warum. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Wie du solche Zonen für Einstieg, Stop und Ziel nutzt, gehört zum Trading-Plan im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -2501,7 +2676,7 @@ Beispiel: A = 100 €, B = 130 €, C = 115 €. Das 161,8-%-Ziel liegt bei 115 
 
 ### Fibonacci üben in InQuestly
 
-In InQuestly gehört Fibonacci zu InQuestly Pro: Die Lektion „Fibonacci: Zahlen, Level & Zeichnen“ im Kurs „Indikatoren lesen“ erklärt die Grundlagen, der Kurs „Fibonacci & Elliott“ vertieft Retracements, Extensions und Konfluenz. Im Fibonacci-Trainer tippst du Level direkt im Chart an, misst Rücksetzer und rechnest Kursziele aus. Die Kursverläufe zum Üben sind nachgebildet.
+In InQuestly gehört Fibonacci zu InQuestly Pro: Die Lektion „Fibonacci: Zahlen, Level & Zeichnen“ im Kurs „Indikatoren lesen“ erklärt die Grundlagen, der Kurs „Fibonacci & Elliott“ vertieft Retracements, Extensions und Konfluenz. Im Fibonacci-Trainer tippst du Level direkt im Chart an, misst Rücksetzer und rechnest Kursziele aus. Die Kursverläufe zum Üben sind nachgebildet. Wie Trader Rücksetzer im Trend als Strategie nutzen, steht unter „Pullback“ im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -2667,7 +2842,7 @@ Das spricht nicht gegen SMC. Es zeigt aber, dass hinter den Begriffen kein Gehei
 
 ### Smart Money und Liquidität üben in InQuestly
 
-In InQuestly erklärt die Lektion „Smart Money & Liquidität“ im Kurs „Profi-Methoden“ Liquidity Grab, Order Block, Fair Value Gap und Market Structure Shift, inklusive des Abschnitts „Kritisch bleiben“. Der Kurs gehört zu InQuestly Pro, ebenso die Wyckoff-Lektionen, auf denen er aufbaut. Gratis erklärt der Kurs Charttechnik & Muster Trend, Unterstützung, Widerstand und Kurslücken.
+In InQuestly erklärt die Lektion „Smart Money & Liquidität“ im Kurs „Profi-Methoden“ Liquidity Grab, Order Block, Fair Value Gap und Market Structure Shift, inklusive des Abschnitts „Kritisch bleiben“. Der Kurs gehört zu InQuestly Pro, ebenso die Wyckoff-Lektionen, auf denen er aufbaut. Gratis erklärt der Kurs Charttechnik & Muster Trend, Unterstützung, Widerstand und Kurslücken. Wer gerade erst anfängt, liest zuerst den Artikel [Trading lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -2856,7 +3031,7 @@ Auch für ganze Indizes wird ein KGV berechnet, etwa für den DAX oder den S&P 5
 
 ### Kennzahlen üben ohne echtes Geld
 
-In InQuestly erklärt die Lektion „Bewertung: KGV & Co.“ im Gratis-Kurs Fundamentaldaten & Kennzahlen, wie Anleger ein Unternehmen bewerten, zusammen mit Umsatz, Marge, Bilanz und Dividende. Ein kurzes Quiz prüft nach jeder Lektion, ob es sitzt. Wer danach langfristig anlegen will, findet den nächsten Schritt im Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
+In InQuestly erklärt die Lektion „Bewertung: KGV & Co.“ im Gratis-Kurs Fundamentaldaten & Kennzahlen, wie Anleger ein Unternehmen bewerten, zusammen mit Umsatz, Marge, Bilanz und Dividende. Ein kurzes Quiz prüft nach jeder Lektion, ob es sitzt. Wer danach langfristig anlegen will, findet den nächsten Schritt im Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html). Welche Grundlagen vor den Kennzahlen kommen, steht im Artikel [Aktien lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
 ### Häufige Fragen
 
@@ -2939,7 +3114,7 @@ Eine Divergenz ist ein Hinweis, keine Bestätigung. Erst wenn der Kurs zum Beisp
 
 ### Indikatoren üben ohne echtes Geld
 
-In InQuestly erklärt die Lektion „Indikatoren: erster Überblick“ im Gratis-Kurs Charttechnik & Muster, was Indikatoren wie der RSI zeigen. Vertiefen kannst du den RSI zusammen mit MACD, Bollinger-Bändern und Stochastik im Kurs „Indikatoren lesen“, der zu InQuestly Pro gehört. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel.
+In InQuestly erklärt die Lektion „Indikatoren: erster Überblick“ im Gratis-Kurs Charttechnik & Muster, was Indikatoren wie der RSI zeigen. Vertiefen kannst du den RSI zusammen mit MACD, Bollinger-Bändern und Stochastik im Kurs „Indikatoren lesen“, der zu InQuestly Pro gehört. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Ein Indikator ersetzt keinen Plan: Welche Schritte davor kommen, zeigt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -3020,7 +3195,7 @@ Kombiniert wird der Durchschnitt deshalb oft mit anderen Werkzeugen, etwa dem [R
 
 ### Trends und Indikatoren üben
 
-In InQuestly lernst du im Gratis-Kurs Charttechnik & Muster, wie Trends und Indikatoren funktionieren. Weitere Indikatoren wie [MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html) und [Bollinger-Bänder](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html) vertieft der Kurs „Indikatoren lesen“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel.
+In InQuestly lernst du im Gratis-Kurs Charttechnik & Muster, wie Trends und Indikatoren funktionieren. Weitere Indikatoren wie [MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html) und [Bollinger-Bänder](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html) vertieft der Kurs „Indikatoren lesen“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Welche Risiken Trendfolge als Strategie hat, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -3098,7 +3273,7 @@ Bollinger-Bänder zeigen die Schwankung, aber nicht die Kraft hinter einer Beweg
 
 ### Bollinger-Bänder üben in InQuestly
 
-Die Lektion „Bollinger-Bänder“ gehört zum Kurs „Indikatoren lesen“ in InQuestly Pro. Sie erklärt Aufbau, Squeeze, Walking the Band, %B und Bandbreite und prüft das Gelernte mit Rechenfragen wie: „SMA 20 = 50 €, Standardabweichung = 1,50 €. Wo liegt das obere Band?“ Im Indikator-Labor liest du die Bänder an Übungscharts. Gratis ist die Lektion „Indikatoren: erster Überblick“ im Kurs Charttechnik & Muster.
+Die Lektion „Bollinger-Bänder“ gehört zum Kurs „Indikatoren lesen“ in InQuestly Pro. Sie erklärt Aufbau, Squeeze, Walking the Band, %B und Bandbreite und prüft das Gelernte mit Rechenfragen wie: „SMA 20 = 50 €, Standardabweichung = 1,50 €. Wo liegt das obere Band?“ Im Indikator-Labor liest du die Bänder an Übungscharts. Gratis ist die Lektion „Indikatoren: erster Überblick“ im Kurs Charttechnik & Muster. Strategien wie Breakout und Mean Reversion stellt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html) vor.
 
 ### Häufige Fragen
 
@@ -3187,7 +3362,7 @@ Beide ergänzen sich, und die [Bollinger-Bänder](https://fotiadisapps.de/InQues
 
 ### Den MACD üben in InQuestly
 
-Die Gratis-Lektion „Indikatoren: erster Überblick“ im Kurs Charttechnik & Muster erklärt gleitende Durchschnitte, RSI, Volumen und Divergenzen. Den MACD selbst lernst du in der Lektion „MACD“ im Kurs „Indikatoren lesen“, der zu InQuestly Pro gehört: mit Signallinien-Kreuz, Nulllinie, Histogramm und Übungscharts. Im Indikator-Labor, ebenfalls Pro, liest du MACD, RSI und Bollinger-Bänder an Übungscharts.
+Die Gratis-Lektion „Indikatoren: erster Überblick“ im Kurs Charttechnik & Muster erklärt gleitende Durchschnitte, RSI, Volumen und Divergenzen. Den MACD selbst lernst du in der Lektion „MACD“ im Kurs „Indikatoren lesen“, der zu InQuestly Pro gehört: mit Signallinien-Kreuz, Nulllinie, Histogramm und Übungscharts. Im Indikator-Labor, ebenfalls Pro, liest du MACD, RSI und Bollinger-Bänder an Übungscharts. Wo Indikatoren in einem Trading-Plan ihren Platz haben, steht im Artikel [Trading lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -3356,7 +3531,7 @@ Ganz ohne Verlust geht Trading nicht: Auch gute Trader verlieren einzelne Trades
 
 ### 1. Die Grundlagen beherrschen
 
-Bevor es um Strategien geht, müssen die Werkzeuge sitzen: Orderarten wie Market-, Limit- und Stop-Order, der **Spread** zwischen Kauf- und Verkaufskurs und die Kosten pro Trade. Gerade bei häufigem Handeln fressen Gebühren schnell einen großen Teil der Gewinne auf.
+Bevor es um Strategien geht, müssen die Werkzeuge sitzen: Orderarten wie Market-, Limit- und Stop-Order, der **Spread** zwischen Kauf- und Verkaufskurs und die Kosten pro Trade. Gerade bei häufigem Handeln fressen Gebühren schnell einen großen Teil der Gewinne auf. Sind dir Begriffe wie Aktie, Index oder ETF noch neu, fang mit dem Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html) an.
 
 ### 2. Charts lesen
 
@@ -3414,7 +3589,7 @@ Fünf Übungen, die du ohne Konto und ohne echtes Geld machen kannst. Jede dauer
 | Stop und Ziel rechnen | Für einen gedachten Einstieg Stop und Ziel festlegen und das CRV ausrechnen | Risiko vor Gewinn planen |
 | Journal führen | Jede gedachte Entscheidung mit Grund aufschreiben und eine Woche später prüfen | ehrlich aus Fehlern lernen |
 
-Die ausführliche Fassung mit zehn Übungen und Lösungen steht im Artikel [Trading üben ohne Geld](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html).
+Die ausführliche Fassung mit zehn Aufgaben findest du unter [Trading-Übungen mit Lösungen](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html).
 
 ### Lern-App, Simulator oder Demokonto?
 
@@ -3425,7 +3600,7 @@ Die ausführliche Fassung mit zehn Übungen und Lösungen steht im Artikel [Trad
 | Demokonto beim Broker | Orderarten und Handelsplattform kennenlernen | erklärt kaum, warum ein Trade klappt |
 | Echtgeld in kleinen Beträgen | eigene Emotionen und Kosten erleben | echtes Verlustrisiko |
 
-Am sinnvollsten ist diese Reihenfolge: erst verstehen, dann üben, dann mit kleinen Beträgen und festen Regeln starten. Worauf du bei einer Lern-App achten solltest, steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html), Börsenspiele und Simulatoren vergleicht der Artikel [Börsenspiel-App und Aktien-Simulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+Am sinnvollsten ist diese Reihenfolge: erst verstehen, dann üben, dann mit kleinen Beträgen und festen Regeln starten. Worauf du bei einer Lern-App achten solltest, steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html), Börsenspiele und Simulatoren vergleicht der Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 ### Häufige Fragen
 
@@ -3603,7 +3778,7 @@ Du riskierst pro Trade 200 €, das ist 1 R. Trade A bringt 500 € Gewinn, Trad
 3. **Woche 3:** Risiko: Stop, CRV und Positionsgröße für jeden Übungs-Trade aufschreiben, wie in den Übungen 5 bis 8.
 4. **Ab Woche 4:** Paper-Trading mit festen Regeln und Journal. Nach etwa 50 Übungs-Trades siehst du, was bei dir funktioniert und was nicht.
 
-Erst danach entscheidest du, ob du überhaupt mit echtem Geld handeln willst. Ein Plan aus vier Wochen ist kein Ausweis, dass du bereit bist. Er zeigt dir aber, wo deine Fehler liegen.
+Erst danach entscheidest du, ob du überhaupt mit echtem Geld handeln willst. Ein Plan aus vier Wochen ist kein Ausweis, dass du bereit bist. Er zeigt dir aber, wo deine Fehler liegen. Wie es danach weitergeht, vom Trading-Plan bis zur Strategie, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Typische Fehler beim Üben
 
@@ -3614,7 +3789,7 @@ Erst danach entscheidest du, ob du überhaupt mit echtem Geld handeln willst. Ei
 
 ### Trading üben mit InQuestly
 
-InQuestly ist eine Lern-App fürs iPhone. Ein klassischer Simulator mit freiem Kaufen und Verkaufen ist sie nicht: Du trainierst die Fähigkeiten, die du für jeden Trade brauchst.
+InQuestly ist eine Lern-App fürs iPhone. Ein klassischer Simulator mit freiem Kaufen und Verkaufen ist sie nicht: Du trainierst die Fähigkeiten, die du für jeden Trade brauchst. Simulatoren mit Spielgeld vergleicht der Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 - **Gratis:** vier Kurse, darunter Börsen-Basics und Charttechnik & Muster, mit Lernkarten und Quizfragen. Dazu fünf Trainer: Markt-Charts, Bulle oder Bär, Muster-Detektiv, Blitzrunde und Fehler-Training. Im Prognose-Duell trittst du mit einer Kursprognose gegen Freunde an, gewertet wird mit echten Schlusskursen.
 - **Pro:** unter anderem der Trade-Planer, in dem du Stop, Ziel und Positionsgröße übst, der Strategie-Backtest und die Kurse zu Kerzenmustern, Indikatoren und Risikomanagement.
@@ -3739,7 +3914,7 @@ Kurz für Capital Expenditures, die Investitionsausgaben eines Unternehmens in S
 
 ### CFD (Contract for Difference)
 
-Ein Differenzkontrakt, mit dem Anleger mit [Hebel](https://fotiadisapps.de/InQuestly/blog/lexikon.html#hebel) auf steigende oder fallende Kurse setzen, ohne den Basiswert zu besitzen. Seit 2018 begrenzt die europäische Wertpapieraufsicht ESMA den Hebel für Privatanleger je nach Basiswert auf höchstens 30 : 1, Verluste über das eingesetzte Geld hinaus sind ausgeschlossen. Die meisten Privatanleger verlieren mit CFDs Geld, die Anbieter müssen den Anteil angeben.
+Ein Differenzkontrakt, mit dem Anleger mit [Hebel](https://fotiadisapps.de/InQuestly/blog/lexikon.html#hebel) auf steigende oder fallende Kurse setzen, ohne den Basiswert zu besitzen. Seit 2018 begrenzt die europäische Wertpapieraufsicht ESMA den Hebel für Privatanleger je nach Basiswert auf höchstens 30 : 1, Verluste über das eingesetzte Geld hinaus sind ausgeschlossen. Die meisten Privatanleger verlieren mit CFDs Geld, die Anbieter müssen den Anteil angeben. Ausführlich: https://fotiadisapps.de/InQuestly/blog/trading-lernen.html
 
 ### Chance-Risiko-Verhältnis (CRV)
 
@@ -3979,7 +4154,7 @@ Der allgemeine Anstieg der Preise für Waren und Dienstleistungen über einen Ze
 
 ### ISIN
 
-Die International Securities Identification Number ist eine zwölfstellige Kennung, mit der sich ein Wertpapier weltweit eindeutig bestimmen lässt. Sie beginnt mit einem Ländercode, zum Beispiel DE. In Deutschland ist daneben die [WKN](https://fotiadisapps.de/InQuestly/blog/lexikon.html#wkn) verbreitet.
+Die International Securities Identification Number ist eine zwölfstellige Kennung, mit der sich ein Wertpapier weltweit eindeutig bestimmen lässt. Sie beginnt mit einem Ländercode, zum Beispiel DE. In Deutschland ist daneben die [WKN](https://fotiadisapps.de/InQuestly/blog/lexikon.html#wkn) verbreitet. Ausführlich: https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html
 
 ### Kapitalerhöhung
 
@@ -4011,7 +4186,7 @@ Ein starkes Umkehrmuster aus zwei Kerzen: Auf eine Kerze folgt eine in der Gegen
 
 ### Knock-out-Zertifikat
 
-Ein Hebelprodukt mit einer Kursschwelle, der Knock-out-Schwelle. Berührt der Basiswert diese Schwelle, verfällt das Zertifikat sofort, meist nahezu wertlos. Laut BaFin machten 74,2 % der Privatanleger, die mit solchen Turbo-Zertifikaten handelten, Verlust (Auswertung 2019–2023, veröffentlicht 2025).
+Ein Hebelprodukt mit einer Kursschwelle, der Knock-out-Schwelle. Berührt der Basiswert diese Schwelle, verfällt das Zertifikat sofort, meist nahezu wertlos. Laut BaFin machten 74,2 % der Privatanleger, die mit solchen Turbo-Zertifikaten handelten, Verlust (Auswertung 2019–2023, veröffentlicht 2025). Ausführlich: https://fotiadisapps.de/InQuestly/blog/trading-lernen.html
 
 ### Korrektur
 
@@ -4251,7 +4426,7 @@ Der vereinbarte Preis, zu dem der Inhaber einer [Option](https://fotiadisapps.de
 
 ### Teilfreistellung
 
-Ein steuerfreier Anteil von Fondserträgen in Deutschland. Bei Aktienfonds und Aktien-ETFs mit mindestens 51 % Aktienanteil sind für Privatanleger 30 % der Erträge steuerfrei. So gleicht der Staat aus, dass der Fonds selbst schon Steuern zahlt. Die Regel gilt seit der Investmentsteuerreform 2018.
+Ein steuerfreier Anteil von Fondserträgen in Deutschland. Bei Aktienfonds und Aktien-ETFs mit mindestens 51 % Aktienanteil sind für Privatanleger 30 % der Erträge steuerfrei. So gleicht der Staat aus, dass der Fonds selbst schon Steuern zahlt. Die Regel gilt seit der Investmentsteuerreform 2018. Ausführlich: https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html
 
 ### TER (Gesamtkostenquote)
 
@@ -4311,7 +4486,7 @@ Die Zahl der gehandelten Stücke oder der Umsatz eines Wertpapiers in einem Zeit
 
 ### Vorabpauschale
 
-Eine jährliche Mindestbesteuerung für Fonds und ETFs in Deutschland, die wenig oder nichts ausschütten. Sie wird aus einem Basiszins berechnet, den das Finanzministerium jedes Jahr festlegt, und Anfang des Folgejahres von der Bank eingezogen. Beim späteren Verkauf wird sie angerechnet, damit nichts doppelt besteuert wird.
+Eine jährliche Mindestbesteuerung für Fonds und ETFs in Deutschland, die wenig oder nichts ausschütten. Sie wird aus einem Basiszins berechnet, den das Finanzministerium jedes Jahr festlegt, und Anfang des Folgejahres von der Bank eingezogen. Beim späteren Verkauf wird sie angerechnet, damit nichts doppelt besteuert wird. Ausführlich: https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html
 
 ### VWAP
 
@@ -4327,7 +4502,7 @@ Ein Kursbereich, an dem ein steigender Kurs in der Vergangenheit mehrfach gestop
 
 ### WKN
 
-Die Wertpapierkennnummer ist eine sechsstellige Kennung aus Ziffern und Buchstaben für Wertpapiere in Deutschland. International wird stattdessen die [ISIN](https://fotiadisapps.de/InQuestly/blog/lexikon.html#isin) verwendet. In deutschen ISINs ist die WKN meist enthalten.
+Die Wertpapierkennnummer ist eine sechsstellige Kennung aus Ziffern und Buchstaben für Wertpapiere in Deutschland. International wird stattdessen die [ISIN](https://fotiadisapps.de/InQuestly/blog/lexikon.html#isin) verwendet. In deutschen ISINs ist die WKN meist enthalten. Ausführlich: https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html
 
 ### Wyckoff-Methode
 
