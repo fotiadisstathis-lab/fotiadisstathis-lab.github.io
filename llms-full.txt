@@ -2,7 +2,7 @@
 
 > Alle Ratgeber-Artikel und das Börsenlexikon von fotiadisapps.de als reiner Text, dazu Fakten und häufige Fragen zur iPhone-App InQuestly. Die Kurzfassung steht unter https://fotiadisapps.de/llms.txt. Alle Inhalte dienen der Bildung und sind keine Anlageberatung.
 
-Stand: 21. Dezember 2026
+Stand: 25. Dezember 2026
 
 ## Fakten zur App InQuestly
 
@@ -13,9 +13,9 @@ Stand: 21. Dezember 2026
 - Kostenlos:
   - 4 Kurse mit 32 Lektionen, darunter „Investieren 101“ mit Sparplan und ETFs.
   - 5 Trainer, Prognosen und Duelle.
-  - Jeden Tag 4 neue Lektionen (mit Pro 8).
+  - Jeden Tag 3 neue Lektionen (mit Pro 8).
   - Keine Werbung, auch nicht in der Gratis-Version.
-- InQuestly Pro: alle Kurse und Trainer, doppeltes Lerntempo und unbegrenzte Energie. 9,99 € im Monat, 49,99 € im Jahr (einen Monat gratis testen) oder 129,99 € einmalig.
+- InQuestly Pro: alle Kurse und Trainer, der Aktien-Komplettcheck (echte Aktien in sechs Schritten prüfen), mehr als doppeltes Lerntempo (8 statt 3 neue Lektionen am Tag), drei Tagesprognosen und unbegrenzte Energie. 9,99 € im Monat, 49,99 € im Jahr (einen Monat gratis testen) oder 129,99 € einmalig.
 - Ohne Risiko:
   - Kein echtes Geld, kein Depot, kein Broker, keine Anlageberatung.
   - Die Übungscharts sind nachgebildet. Prognosen werden mit echten Schlusskursen gewertet.
@@ -46,7 +46,7 @@ Stand: 21. Dezember 2026
 
 **Sind die Charts echt?** Für Muster-Übungen erzeugt InQuestly Übungscharts. Fallstudien und Backtests nutzen Kursverläufe, die nach öffentlich bekannten historischen Eckdaten nachgebildet sind: Hochs, Tiefs und Ausgang stimmen, die einzelnen Tageskurse sind simuliert. Prognose-Duelle werden mit echten Tagesschlusskursen ausgewertet (Marketstack, Devisen: EZB-Referenzkurse); Indizes, Rohstoffe und Kryptowährungen über börsengehandelte ETFs. Den aktuellen Kurs zeigt auf Wunsch ein Live-Chart von TradingView.
 
-**Was ist kostenlos, was kostet?** Vier Kurse mit 32 Lektionen, fünf Trainer und das Prognose-Duell sind dauerhaft kostenlos. Neue Lektionen gibt es jeden Tag 4, mit Pro 8. Werbung gibt es keine. Alles Weitere gehört zu Pro – das Jahresabo kannst du einen Monat gratis testen. Dein Fortschritt bleibt immer erhalten.
+**Was ist kostenlos, was kostet?** Vier Kurse mit 32 Lektionen, fünf Trainer und das Prognose-Duell sind dauerhaft kostenlos. Neue Lektionen gibt es jeden Tag 3, mit Pro 8. Werbung gibt es keine. Alles Weitere gehört zu Pro – das Jahresabo kannst du einen Monat gratis testen. Dein Fortschritt bleibt immer erhalten.
 
 **Für wen ist InQuestly geeignet?** Für Einsteiger, die die Börse endlich verstehen wollen, und für Fortgeschrittene, die Charttechnik, Optionen und Profi-Methoden systematisch trainieren möchten. Auch für Schülerinnen und Schüler geeignet – ohne echtes Geld und ohne Konto.
 
@@ -478,7 +478,7 @@ Wer erst testen will, wie viel er schon weiß, kann das [Börsen-Quiz im Browser
 ## Bulle und Bär: Was die Begriffe an der Börse bedeuten
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html
-Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 19. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 25. Dezember 2026.
 
 Der Bulle steht für steigende, der Bär für fallende Kurse. Was die Begriffe genau bedeuten, ab wann man von einem Bärenmarkt spricht und warum die Bilder so gut passen.
 
@@ -3382,6 +3382,125 @@ Die Gratis-Lektion „Indikatoren: erster Überblick“ im Kurs Charttechnik & M
 
 Quellen: Gerald Appel: Technical Analysis – Power Tools for Active Investors, 2005
 
+## Aktie analysieren: in 6 Schritten zur eigenen Einschätzung
+
+Adresse: https://fotiadisapps.de/InQuestly/blog/aktie-analysieren.html
+Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 21. Dezember 2026.
+
+Eine Aktie zu analysieren heißt nicht, den Kurs vorherzusagen. Es heißt, ein Unternehmen so gut zu verstehen, dass du seine Chancen und Risiken selbst einschätzen kannst. Diese sechs Schritte geben dir eine feste Reihenfolge.
+
+Eine Aktie zu analysieren heißt nicht, den Kurs von morgen zu erraten. Es heißt, **ein Unternehmen so gut zu verstehen, dass du dir selbst eine Meinung bilden kannst**: Womit verdient es Geld, wie gesund ist es, was schützt es vor der Konkurrenz und wie viel ist der Markt bereit, dafür zu bezahlen?
+
+Profis gehen dabei immer ähnlich vor. Die folgenden sechs Schritte bringen Ordnung in die Arbeit. Nach jedem Schritt hältst du kurz fest, was du für eine **Stärke**, was für ein **Risiko** und was für **offen** hältst. Am Ende siehst du auf einen Blick, wo die Aktie überzeugt und wo nicht.
+
+### Schritt 1: Das Geschäft verstehen
+
+Beschreibe in zwei Sätzen, womit das Unternehmen Geld verdient. Gelingt dir das nicht, ist das schon ein Ergebnis. Wichtige Fragen:
+
+- **Was verkauft es, und an wen?** Privatkunden, Firmen oder Staaten?
+- **Wie verdient es?** Einmalige Verkäufe, Abos, Gebühren, Werbung?
+- **Wovon hängt es ab?** Von einem Produkt, wenigen Großkunden oder einem einzigen Land?
+
+Die besten Quellen sind die Unternehmen selbst: Geschäftsbericht, Quartalsbericht und die Präsentation für Anleger. US-Firmen veröffentlichen ihre Pflichtberichte (10-K für das Jahr, 10-Q für das Quartal) kostenlos in der Datenbank EDGAR der Börsenaufsicht SEC.
+
+### Schritt 2: Die Zahlen prüfen
+
+Du brauchst keine zwanzig Kennzahlen. Für den Anfang reichen vier Fragen, am besten über mehrere Jahre:
+
+| Frage | Kennzahl | Worauf du achtest |
+|---|---|---|
+| Wächst das Geschäft? | Umsatzwachstum | stetig statt sprunghaft |
+| Bleibt etwas übrig? | operative Marge | stabil oder steigend |
+| Kommt echtes Geld herein? | freier Cashflow | positiv, nicht nur auf dem Papier |
+| Wie hoch sind die Schulden? | Nettoverschuldung | tragbar im Verhältnis zum Gewinn |
+
+Ein einzelnes Jahr sagt wenig. Erst der Verlauf zeigt, ob ein gutes Ergebnis Zufall war oder System hat. Wie Umsatz, Gewinn und Bilanz zusammenhängen, erklärt der Artikel [Was ist eine Aktie?](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html).
+
+### Schritt 3: Den Burggraben suchen
+
+Der Begriff stammt von Warren Buffett: Ein **Burggraben** ist ein Vorteil, den die Konkurrenz nur schwer kopieren kann. Typische Burggräben sind:
+
+- **Marke:** Kunden zahlen mehr, weil sie dem Namen vertrauen.
+- **Netzwerkeffekt:** Jeder neue Nutzer macht das Angebot für alle wertvoller.
+- **Wechselkosten:** Kunden bleiben, weil ein Wechsel teuer oder mühsam wäre.
+- **Kostenvorteil:** Das Unternehmen kann günstiger herstellen als andere.
+- **Patente und Lizenzen:** Andere dürfen das Produkt nicht einfach nachbauen.
+
+Ein Hinweis auf einen Burggraben sind Margen, die über Jahre höher liegen als bei der Konkurrenz. Fehlt jeder Schutz, drücken neue Anbieter früher oder später die Preise.
+
+### Schritt 4: Das Umfeld einschätzen
+
+Auch ein starkes Unternehmen hängt von Dingen ab, die es nicht steuert:
+
+- **Branche:** Wächst der Markt oder schrumpft er?
+- **Konkurrenz:** Wer greift an, wer verliert?
+- **Regeln:** Drohen neue Gesetze, Zölle oder Kartellverfahren?
+- **Konjunktur und Zinsen:** Leidet das Geschäft stark, wenn die Wirtschaft schwächelt oder Kredite teurer werden?
+- **Währung:** Verdient die Firma in Dollar, während du in Euro rechnest?
+
+Notiere die zwei oder drei Risiken, die dir am wichtigsten erscheinen. Genau diese prüfst du später in jedem neuen Quartalsbericht.
+
+### Schritt 5: Die Bewertung einordnen
+
+Ein großartiges Unternehmen kann eine schlechte Geldanlage sein, wenn du zu viel dafür bezahlst. Die Bewertung beantwortet die Frage: **Wie viel Erfolg steckt schon im Kurs?**
+
+- Das **KGV** zeigt, wie viele Jahresgewinne du für die Aktie bezahlst. Wie du es berechnest und vergleichst, steht in [KGV einfach erklärt](https://fotiadisapps.de/InQuestly/blog/kgv-einfach-erklaert.html).
+- Das **Kurs-Umsatz-Verhältnis** hilft bei Firmen, die noch keinen Gewinn machen.
+- Die **Dividendenrendite** zeigt, wie viel das Unternehmen ausschüttet. Mehr dazu in [Dividende einfach erklärt](https://fotiadisapps.de/InQuestly/blog/dividende-einfach-erklaert.html).
+
+Vergleiche immer mit ähnlichen Unternehmen und mit dem eigenen Durchschnitt der Aktie. Ein hohes KGV ist nicht automatisch schlecht, es bedeutet nur: Der Markt erwartet viel, und Enttäuschungen werden teuer.
+
+### Schritt 6: Den Chart lesen
+
+Der Chart ersetzt keine Analyse, aber er zeigt, wie andere Anleger die Aktie gerade sehen:
+
+- **Trend:** Steigt, fällt oder pendelt der Kurs seit Monaten?
+- **Wichtige Marken:** Wo hat der Kurs mehrfach gedreht? Das erklärt [Unterstützung und Widerstand](https://fotiadisapps.de/InQuestly/blog/unterstuetzung-widerstand.html).
+- **Durchschnitte:** Liegt der Kurs über oder unter seinem [gleitenden Durchschnitt](https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html), etwa der 200-Tage-Linie?
+
+Passt das Bild zu deiner Einschätzung aus den Schritten 1 bis 5, oder sieht der Markt etwas, das du übersehen hast?
+
+### Die Checkliste auf einen Blick
+
+| Schritt | Kernfrage |
+|---|---|
+| 1. Geschäft | Womit verdient das Unternehmen Geld? |
+| 2. Zahlen | Wächst es profitabel und mit tragbaren Schulden? |
+| 3. Burggraben | Was schützt es vor der Konkurrenz? |
+| 4. Umfeld | Welche Risiken liegen außerhalb seiner Kontrolle? |
+| 5. Bewertung | Wie viel Erfolg ist schon im Kurs? |
+| 6. Chart | Wie sieht der Markt die Aktie gerade? |
+
+### Typische Fehler
+
+- **Mit dem Kurs anfangen:** Wer zuerst auf den Chart schaut, sucht danach nur noch Gründe, die zur eigenen Hoffnung passen.
+- **Nur ein Jahr anschauen:** Ein Rekordjahr kann ein Sondereffekt sein.
+- **Gutes Unternehmen mit guter Aktie verwechseln:** Entscheidend ist auch der Preis.
+- **Risiken weglassen:** Eine Analyse ohne Schwächen ist keine Analyse, sondern Werbung.
+- **Alles auf eine Aktie setzen:** Auch die beste Analyse kann falsch liegen. Streuung über viele Werte, zum Beispiel mit einem [ETF](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html), senkt das Risiko.
+
+### Aktien analysieren üben
+
+In InQuestly gehst du mit dem **Aktien-Komplettcheck** (mit InQuestly Pro) echte Aktien in genau diesen sechs Schritten durch: an echten Fällen aus den letzten Jahren und mit den veröffentlichten Zahlen der Unternehmen. Bei jedem Schritt entscheidest du selbst zwischen Stärke, offen und Risiko. Bei den Fällen siehst du danach, wie es im Jahr nach dem Stichtag wirklich weiterging; jeden Montag kommt ein neuer Fall dazu. Die Grundlagen, etwa Umsatz, Marge und KGV, erklärt der Kurs Fundamentaldaten & Kennzahlen, die ersten Lektionen sind kostenlos.
+
+Das ist Lernen, keine Anlageberatung: InQuestly sagt dir nicht, welche Aktie du kaufen sollst. Die Entscheidung und das Risiko bleiben bei dir.
+
+### Häufige Fragen
+
+**Wie analysiert man eine Aktie als Anfänger?** Mit einer festen Reihenfolge: erst das Geschäft verstehen, dann Zahlen, Burggraben, Umfeld und Bewertung prüfen und zum Schluss den Chart ansehen. Halte nach jedem Schritt Stärken und Risiken fest.
+
+**Welche Kennzahlen sind für die Aktienanalyse am wichtigsten?** Für den Anfang reichen Umsatzwachstum, operative Marge, freier Cashflow, Verschuldung und das KGV, jeweils über mehrere Jahre und im Vergleich mit ähnlichen Firmen.
+
+**Was ist der Unterschied zwischen Fundamentalanalyse und Chartanalyse?** Die Fundamentalanalyse bewertet das Unternehmen anhand von Geschäft und Zahlen. Die Chartanalyse untersucht den Kursverlauf und zeigt, wie andere Anleger die Aktie gerade sehen.
+
+**Was ist ein Burggraben bei Aktien?** Ein dauerhafter Vorteil gegenüber der Konkurrenz, etwa eine starke Marke, Netzwerkeffekte, hohe Wechselkosten, Kostenvorteile oder Patente.
+
+**Wo finde ich die Zahlen eines Unternehmens?** In Geschäfts- und Quartalsberichten auf der Website des Unternehmens. US-Firmen veröffentlichen ihre Pflichtberichte kostenlos in der SEC-Datenbank EDGAR.
+
+**Kann ich mit einer Aktienanalyse sicher Gewinne machen?** Nein. Eine Analyse hilft dir, Chancen und Risiken besser zu verstehen, aber niemand kann Kurse sicher vorhersagen. Investiere nur Geld, dessen Verlust du verkraften kannst.
+
+Quellen: Unternehmensberichte: Geschäftsberichte, Quartalsberichte und bei US-Firmen die Pflichtmeldungen 10-K und 10-Q in der SEC-Datenbank EDGAR (sec.gov); Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin), Verbraucherinformationen zu Aktien und Risiken auf bafin.de
+
 ## CRV berechnen: Chance-Risiko-Verhältnis einfach erklärt
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html
@@ -4537,9 +4656,9 @@ All English guides and the stock market glossary from https://fotiadisapps.de/In
 - Free:
   - 4 courses with 32 lessons, including "Investing 101" with savings plans and ETFs.
   - 5 trainers, forecasts and duels.
-  - 4 new lessons every day (8 with Pro).
+  - 3 new lessons every day (8 with Pro).
   - No ads, not even in the free version.
-- InQuestly Pro: all courses and trainers, double learning pace and unlimited energy. In the US $8.99 a month, $44.99 a year (first month free) or $119.99 once; in the UK £8.99, £44.99 or £99.99. Prices vary by country.
+- InQuestly Pro: all courses and trainers, the Full Stock Check (check real stocks in six steps), more than twice the learning pace (8 instead of 3 new lessons a day), three daily forecasts and unlimited energy. In the US $8.99 a month, $44.99 a year (first month free) or $119.99 once; in the UK £8.99, £44.99 or £99.99. Prices vary by country.
 - No risk:
   - No real money, no brokerage account, no broker and no investment advice.
   - The practice charts are reconstructed. Forecasts are scored with real closing prices.
@@ -4562,7 +4681,7 @@ All English guides and the stock market glossary from https://fotiadisapps.de/In
 
 **Are the charts real?** For pattern exercises, InQuestly generates practice charts. Case studies and backtests use price paths modelled on publicly known historical data: highs, lows and outcome are accurate, the individual daily prices are simulated. Forecast duels are scored with real daily closing prices (Marketstack; currencies: ECB reference rates); indices, commodities and cryptocurrencies via exchange-traded funds. If you like, a live chart from TradingView shows the current price.
 
-**What is free and what does it cost?** Four courses with 32 lessons, five trainers and the forecast duel are free forever. You get 4 new lessons a day, 8 with Pro. There are no ads. Everything else is part of Pro, and you can try the yearly plan free for one month. Your progress is always kept.
+**What is free and what does it cost?** Four courses with 32 lessons, five trainers and the forecast duel are free forever. You get 3 new lessons a day, 8 with Pro. There are no ads. Everything else is part of Pro, and you can try the yearly plan free for one month. Your progress is always kept.
 
 **Who is InQuestly for?** For beginners who finally want to understand the stock market, and for more advanced learners who want to practise chart analysis, options and professional methods step by step. It also suits school students: no real money and no account.
 

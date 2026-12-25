@@ -11,9 +11,9 @@
 - Kostenlos:
   - 4 Kurse mit 32 Lektionen, darunter „Investieren 101“ mit Sparplan und ETFs.
   - 5 Trainer, Prognosen und Duelle.
-  - Jeden Tag 4 neue Lektionen (mit Pro 8).
+  - Jeden Tag 3 neue Lektionen (mit Pro 8).
   - Keine Werbung, auch nicht in der Gratis-Version.
-- InQuestly Pro: alle Kurse und Trainer, doppeltes Lerntempo und unbegrenzte Energie. 9,99 € im Monat, 49,99 € im Jahr (einen Monat gratis testen) oder 129,99 € einmalig.
+- InQuestly Pro: alle Kurse und Trainer, der Aktien-Komplettcheck (echte Aktien in sechs Schritten prüfen), mehr als doppeltes Lerntempo (8 statt 3 neue Lektionen am Tag), drei Tagesprognosen und unbegrenzte Energie. 9,99 € im Monat, 49,99 € im Jahr (einen Monat gratis testen) oder 129,99 € einmalig.
 - Ohne Risiko:
   - Kein echtes Geld, kein Depot, kein Broker, keine Anlageberatung.
   - Die Übungscharts sind nachgebildet. Prognosen werden mit echten Schlusskursen gewertet.
@@ -36,7 +36,7 @@
 - [Börsenspiel-App und Börsensimulator im Vergleich: kostenlos üben](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html): Börsenspiel-App, Börsensimulator oder Planspiel? Bekannte Angebote im Vergleich: Startkapital, Zeitraum, Anmeldung und was kostenlos ist.
 - [Aktien-App für Anfänger: Welche Börsen-App wofür?](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html): Aktien-App, Börsen-App oder Lern-App? Was Broker-, Kurs- und Lern-Apps können, worauf Anfänger achten sollten und in welcher Reihenfolge du startest.
 - [Börse lernen App: So findest du die richtige Lern-App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html): Börse und Aktien per App lernen: Worauf es bei einer guten Lern-App ankommt, welche Arten von Börsen-Apps es gibt und wie du ohne echtes Geld übst.
-- [Bulle und Bär: Was die Begriffe an der Börse bedeuten](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html): Bulle und Bär einfach erklärt: Was bullish und bearish bedeutet, ab wann man von Bullen- und Bärenmarkt spricht und woher die Symbole der Börse kommen.
+- [Bulle und Bär: Was die Begriffe an der Börse bedeuten](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html): Bullisch oder bärisch? Was Bulle und Bär an der Börse bedeuten, was bullish und bearish heißt, ab wann man von Bullen- und Bärenmarkt spricht.
 - [Finanzbildung: Warum sie fehlt und wie du sie nachholst](https://fotiadisapps.de/InQuestly/blog/finanzbildung.html): Finanzbildung einfach erklärt: Was Finanzkompetenz bedeutet, wie es um Schule und Jugendliche steht und wie du dein Finanzwissen kostenlos nachholst.
 - [Was ist eine Aktie? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html): Was ist eine Aktie? Einfach erklärt: Anteil am Unternehmen, Kursentstehung, Kursgewinn und Dividende, Risiken und Unterschied zum ETF, mit Rechenbeispielen.
 - [Wie funktioniert die Börse? Einfach erklärt mit Beispiel](https://fotiadisapps.de/InQuestly/blog/wie-funktioniert-die-boerse.html): Wie funktioniert die Börse? Einfach erklärt: Orderbuch, Geld- und Briefkurs, Spread, Xetra-Handelszeiten, Handelsplätze und der Weg einer Order.
@@ -75,6 +75,7 @@
 - [Gleitender Durchschnitt (Moving Average): SMA, EMA und 200-Tage-Linie einfach erklärt](https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html): Moving Average heißt auf Deutsch gleitender Durchschnitt: So berechnest du SMA und EMA, was die 200-Tage-Linie zeigt und was Golden Cross und Death Cross bedeuten.
 - [Bollinger-Bänder einfach erklärt: Squeeze, %B und Strategie](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html): Was zeigen Bollinger-Bänder? Aufbau aus SMA 20 und zwei Standardabweichungen, Squeeze, Walking the Band, %B und Bandbreite, erklärt mit Rechenbeispiel.
 - [MACD einfach erklärt: Signallinie, Histogramm und Nulllinie](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html): Was zeigt der MACD? Aufbau aus EMA 12, EMA 26 und Signallinie, Kreuzungen, Histogramm, Nulllinie, Divergenz und Grenzen, erklärt mit Rechenbeispiel.
+- [Aktie analysieren: in 6 Schritten zur eigenen Einschätzung](https://fotiadisapps.de/InQuestly/blog/aktie-analysieren.html): Wie analysiert man eine Aktie? Sechs Schritte von Geschäftsmodell und Zahlen über Burggraben und Bewertung bis zum Chart, mit Checkliste und typischen Fehlern.
 
 ## Ratgeber: Trading & Risiko
 
@@ -87,7 +88,7 @@
 ## Ratgeber: Nachschlagen
 
 - [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html): 177 Börsenbegriffe von Aktie bis Zinseszins, kurz erklärt.
-- [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/): Übersicht über alle 39 Ratgeber-Artikel.
+- [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/): Übersicht über alle 40 Ratgeber-Artikel.
 - [Vollständige Textfassung](https://fotiadisapps.de/llms-full.txt): alle Artikel und das Börsenlexikon als reiner Text.
 
 ## English: InQuestly – Learn Investing (iPhone)
@@ -101,9 +102,9 @@ The app is also available in English (App Store name "InQuestly: Learn Investing
 - Free:
   - 4 courses with 32 lessons, including "Investing 101" with savings plans and ETFs.
   - 5 trainers, forecasts and duels.
-  - 4 new lessons every day (8 with Pro).
+  - 3 new lessons every day (8 with Pro).
   - No ads, not even in the free version.
-- InQuestly Pro: all courses and trainers, double learning pace and unlimited energy. In the US $8.99 a month, $44.99 a year (first month free) or $119.99 once; in the UK £8.99, £44.99 or £99.99. Prices vary by country.
+- InQuestly Pro: all courses and trainers, the Full Stock Check (check real stocks in six steps), more than twice the learning pace (8 instead of 3 new lessons a day), three daily forecasts and unlimited energy. In the US $8.99 a month, $44.99 a year (first month free) or $119.99 once; in the UK £8.99, £44.99 or £99.99. Prices vary by country.
 - No risk:
   - No real money, no brokerage account, no broker and no investment advice.
   - The practice charts are reconstructed. Forecasts are scored with real closing prices.
