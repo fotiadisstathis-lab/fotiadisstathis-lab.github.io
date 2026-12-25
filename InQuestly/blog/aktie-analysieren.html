@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aktie analysieren: in 6 Schritten zur eigenen Einschätzung | InQuestly</title>
+<meta name="description" content="Wie analysiert man eine Aktie? Sechs Schritte von Geschäftsmodell und Zahlen über Burggraben und Bewertung bis zum Chart, mit Checkliste und typischen Fehlern.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/blog/aktie-analysieren.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/blog/aktie-analysieren.html">
+<meta property="og:title" content="Aktie analysieren: in 6 Schritten zur eigenen Einschätzung | InQuestly">
+<meta property="og:description" content="Wie analysiert man eine Aktie? Sechs Schritte von Geschäftsmodell und Zahlen über Burggraben und Bewertung bis zum Chart, mit Checkliste und typischen Fehlern.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/blog/og-aktie-analysieren.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../inapp.js" defer></script>
+<style>/* InQuestly Blog im Look der Website (Store-Look v67): Weiß und Violett, runde Überschriften, App-Bilder im Handyrahmen. Keine fremden Dateien. */
+@font-face { font-family: "IQ Nunito"; src: url("../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+/* Kopfzeile wie auf der Startseite */
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+
+/* Artikel */
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+
+/* Häufige Fragen */
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+
+/* Quiz-Kasten nach dem Artikeltext */
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+
+/* Quellen und Autor */
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+
+/* Aufruf zur App */
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+/* Ruhige Variante: helle Fläche, violetter Knopf */
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+
+/* Weiterlesen */
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+
+/* Übersicht */
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+
+/* Börsenlexikon: Buchstabenleiste bleibt unter der Kopfzeile stehen */
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+
+/* Fuß wie auf der Startseite */
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Aktie analysieren: in 6 Schritten zur eigenen Einschätzung", "description": "Wie analysiert man eine Aktie? Sechs Schritte von Geschäftsmodell und Zahlen über Burggraben und Bewertung bis zum Chart, mit Checkliste und typischen Fehlern.", "datePublished": "2026-12-21T12:00:00+01:00", "dateModified": "2026-12-21T12:00:00+01:00", "inLanguage": "de-DE", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/blog/og-aktie-analysieren.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/aktie-analysieren.html", "keywords": "Aktie analysieren, Aktienanalyse, Aktien analysieren für Anfänger, Aktie bewerten, Fundamentalanalyse, Burggraben, Aktien Checkliste, Unternehmen analysieren", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "Aktie analysieren: in 6 Schritten zur eigenen Einschätzung", "item": "https://fotiadisapps.de/InQuestly/blog/aktie-analysieren.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie analysiert man eine Aktie als Anfänger?", "acceptedAnswer": {"@type": "Answer", "text": "Mit einer festen Reihenfolge: erst das Geschäft verstehen, dann Zahlen, Burggraben, Umfeld und Bewertung prüfen und zum Schluss den Chart ansehen. Halte nach jedem Schritt Stärken und Risiken fest."}}, {"@type": "Question", "name": "Welche Kennzahlen sind für die Aktienanalyse am wichtigsten?", "acceptedAnswer": {"@type": "Answer", "text": "Für den Anfang reichen Umsatzwachstum, operative Marge, freier Cashflow, Verschuldung und das KGV, jeweils über mehrere Jahre und im Vergleich mit ähnlichen Firmen."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen Fundamentalanalyse und Chartanalyse?", "acceptedAnswer": {"@type": "Answer", "text": "Die Fundamentalanalyse bewertet das Unternehmen anhand von Geschäft und Zahlen. Die Chartanalyse untersucht den Kursverlauf und zeigt, wie andere Anleger die Aktie gerade sehen."}}, {"@type": "Question", "name": "Was ist ein Burggraben bei Aktien?", "acceptedAnswer": {"@type": "Answer", "text": "Ein dauerhafter Vorteil gegenüber der Konkurrenz, etwa eine starke Marke, Netzwerkeffekte, hohe Wechselkosten, Kostenvorteile oder Patente."}}, {"@type": "Question", "name": "Wo finde ich die Zahlen eines Unternehmens?", "acceptedAnswer": {"@type": "Answer", "text": "In Geschäfts- und Quartalsberichten auf der Website des Unternehmens. US-Firmen veröffentlichen ihre Pflichtberichte kostenlos in der SEC-Datenbank EDGAR."}}, {"@type": "Question", "name": "Kann ich mit einer Aktienanalyse sicher Gewinne machen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Eine Analyse hilft dir, Chancen und Risiken besser zu verstehen, aber niemand kann Kurse sicher vorhersagen. Investiere nur Geld, dessen Verlust du verkraften kannst."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="../">Die App</a><a href="./">Blog</a><a href="../quiz.html">Börsen-Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Gratis laden</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Brotkrumen"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Indikatoren &amp; Kennzahlen</p>
+  <h1>Aktie analysieren: in 6 Schritten zur eigenen Einschätzung</h1>
+  <p class="meta">Von Stathis Fotiadis am 21. Dezember 2026. Lesezeit 6 Minuten.</p>
+  <p class="lead">Eine Aktie zu analysieren heißt nicht, den Kurs vorherzusagen. Es heißt, ein Unternehmen so gut zu verstehen, dass du seine Chancen und Risiken selbst einschätzen kannst. Diese sechs Schritte geben dir eine feste Reihenfolge.</p>
+  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#schritt-1-das-geschaeft-verstehen">Schritt 1: Das Geschäft verstehen</a></li><li><a href="#schritt-2-die-zahlen-pruefen">Schritt 2: Die Zahlen prüfen</a></li><li><a href="#schritt-3-den-burggraben-suchen">Schritt 3: Den Burggraben suchen</a></li><li><a href="#schritt-4-das-umfeld-einschaetzen">Schritt 4: Das Umfeld einschätzen</a></li><li><a href="#schritt-5-die-bewertung-einordnen">Schritt 5: Die Bewertung einordnen</a></li><li><a href="#schritt-6-den-chart-lesen">Schritt 6: Den Chart lesen</a></li><li><a href="#die-checkliste-auf-einen-blick">Die Checkliste auf einen Blick</a></li><li><a href="#typische-fehler">Typische Fehler</a></li><li><a href="#aktien-analysieren-ueben">Aktien analysieren üben</a></li></ol></nav>
+  <figure class="appbild"><img src="bild-aktie-analysieren.jpg" alt="Der Aktien-Komplettcheck in InQuestly: sechs Schritte von Geschäft bis Chart." width="540" height="1174" loading="lazy"><figcaption>Der Aktien-Komplettcheck in InQuestly: sechs Schritte von Geschäft bis Chart.</figcaption></figure>
+  <div class="text">
+<p>Eine Aktie zu analysieren heißt nicht, den Kurs von morgen zu erraten. Es heißt, <strong>ein Unternehmen so gut zu verstehen, dass du dir selbst eine Meinung bilden kannst</strong>: Womit verdient es Geld, wie gesund ist es, was schützt es vor der Konkurrenz und wie viel ist der Markt bereit, dafür zu bezahlen?</p>
+<p>Profis gehen dabei immer ähnlich vor. Die folgenden sechs Schritte bringen Ordnung in die Arbeit. Nach jedem Schritt hältst du kurz fest, was du für eine <strong>Stärke</strong>, was für ein <strong>Risiko</strong> und was für <strong>offen</strong> hältst. Am Ende siehst du auf einen Blick, wo die Aktie überzeugt und wo nicht.</p>
+<h2 id="schritt-1-das-geschaeft-verstehen">Schritt 1: Das Geschäft verstehen</h2>
+<p>Beschreibe in zwei Sätzen, womit das Unternehmen Geld verdient. Gelingt dir das nicht, ist das schon ein Ergebnis. Wichtige Fragen:</p>
+<ul><li><strong>Was verkauft es, und an wen?</strong> Privatkunden, Firmen oder Staaten?</li><li><strong>Wie verdient es?</strong> Einmalige Verkäufe, Abos, Gebühren, Werbung?</li><li><strong>Wovon hängt es ab?</strong> Von einem Produkt, wenigen Großkunden oder einem einzigen Land?</li></ul>
+<p>Die besten Quellen sind die Unternehmen selbst: Geschäftsbericht, Quartalsbericht und die Präsentation für Anleger. US-Firmen veröffentlichen ihre Pflichtberichte (10-K für das Jahr, 10-Q für das Quartal) kostenlos in der Datenbank EDGAR der Börsenaufsicht SEC.</p>
+<h2 id="schritt-2-die-zahlen-pruefen">Schritt 2: Die Zahlen prüfen</h2>
+<p>Du brauchst keine zwanzig Kennzahlen. Für den Anfang reichen vier Fragen, am besten über mehrere Jahre:</p>
+<div class="tabelle"><table><thead><tr><th>Frage</th><th>Kennzahl</th><th>Worauf du achtest</th></tr></thead><tbody><tr><td>Wächst das Geschäft?</td><td>Umsatzwachstum</td><td>stetig statt sprunghaft</td></tr><tr><td>Bleibt etwas übrig?</td><td>operative Marge</td><td>stabil oder steigend</td></tr><tr><td>Kommt echtes Geld herein?</td><td>freier Cashflow</td><td>positiv, nicht nur auf dem Papier</td></tr><tr><td>Wie hoch sind die Schulden?</td><td>Nettoverschuldung</td><td>tragbar im Verhältnis zum Gewinn</td></tr></tbody></table></div>
+<p>Ein einzelnes Jahr sagt wenig. Erst der Verlauf zeigt, ob ein gutes Ergebnis Zufall war oder System hat. Wie Umsatz, Gewinn und Bilanz zusammenhängen, erklärt der Artikel <a href="was-ist-eine-aktie.html">Was ist eine Aktie?</a>.</p>
+<h2 id="schritt-3-den-burggraben-suchen">Schritt 3: Den Burggraben suchen</h2>
+<p>Der Begriff stammt von Warren Buffett: Ein <strong>Burggraben</strong> ist ein Vorteil, den die Konkurrenz nur schwer kopieren kann. Typische Burggräben sind:</p>
+<ul><li><strong>Marke:</strong> Kunden zahlen mehr, weil sie dem Namen vertrauen.</li><li><strong>Netzwerkeffekt:</strong> Jeder neue Nutzer macht das Angebot für alle wertvoller.</li><li><strong>Wechselkosten:</strong> Kunden bleiben, weil ein Wechsel teuer oder mühsam wäre.</li><li><strong>Kostenvorteil:</strong> Das Unternehmen kann günstiger herstellen als andere.</li><li><strong>Patente und Lizenzen:</strong> Andere dürfen das Produkt nicht einfach nachbauen.</li></ul>
+<p>Ein Hinweis auf einen Burggraben sind Margen, die über Jahre höher liegen als bei der Konkurrenz. Fehlt jeder Schutz, drücken neue Anbieter früher oder später die Preise.</p>
+<h2 id="schritt-4-das-umfeld-einschaetzen">Schritt 4: Das Umfeld einschätzen</h2>
+<p>Auch ein starkes Unternehmen hängt von Dingen ab, die es nicht steuert:</p>
+<ul><li><strong>Branche:</strong> Wächst der Markt oder schrumpft er?</li><li><strong>Konkurrenz:</strong> Wer greift an, wer verliert?</li><li><strong>Regeln:</strong> Drohen neue Gesetze, Zölle oder Kartellverfahren?</li><li><strong>Konjunktur und Zinsen:</strong> Leidet das Geschäft stark, wenn die Wirtschaft schwächelt oder Kredite teurer werden?</li><li><strong>Währung:</strong> Verdient die Firma in Dollar, während du in Euro rechnest?</li></ul>
+<p>Notiere die zwei oder drei Risiken, die dir am wichtigsten erscheinen. Genau diese prüfst du später in jedem neuen Quartalsbericht.</p>
+<h2 id="schritt-5-die-bewertung-einordnen">Schritt 5: Die Bewertung einordnen</h2>
+<p>Ein großartiges Unternehmen kann eine schlechte Geldanlage sein, wenn du zu viel dafür bezahlst. Die Bewertung beantwortet die Frage: <strong>Wie viel Erfolg steckt schon im Kurs?</strong></p>
+<ul><li>Das <strong>KGV</strong> zeigt, wie viele Jahresgewinne du für die Aktie bezahlst. Wie du es berechnest und vergleichst, steht in <a href="kgv-einfach-erklaert.html">KGV einfach erklärt</a>.</li><li>Das <strong>Kurs-Umsatz-Verhältnis</strong> hilft bei Firmen, die noch keinen Gewinn machen.</li><li>Die <strong>Dividendenrendite</strong> zeigt, wie viel das Unternehmen ausschüttet. Mehr dazu in <a href="dividende-einfach-erklaert.html">Dividende einfach erklärt</a>.</li></ul>
+<p>Vergleiche immer mit ähnlichen Unternehmen und mit dem eigenen Durchschnitt der Aktie. Ein hohes KGV ist nicht automatisch schlecht, es bedeutet nur: Der Markt erwartet viel, und Enttäuschungen werden teuer.</p>
+<h2 id="schritt-6-den-chart-lesen">Schritt 6: Den Chart lesen</h2>
+<p>Der Chart ersetzt keine Analyse, aber er zeigt, wie andere Anleger die Aktie gerade sehen:</p>
+<ul><li><strong>Trend:</strong> Steigt, fällt oder pendelt der Kurs seit Monaten?</li><li><strong>Wichtige Marken:</strong> Wo hat der Kurs mehrfach gedreht? Das erklärt <a href="unterstuetzung-widerstand.html">Unterstützung und Widerstand</a>.</li><li><strong>Durchschnitte:</strong> Liegt der Kurs über oder unter seinem <a href="gleitender-durchschnitt.html">gleitenden Durchschnitt</a>, etwa der 200-Tage-Linie?</li></ul>
+<p>Passt das Bild zu deiner Einschätzung aus den Schritten 1 bis 5, oder sieht der Markt etwas, das du übersehen hast?</p>
+<h2 id="die-checkliste-auf-einen-blick">Die Checkliste auf einen Blick</h2>
+<div class="tabelle"><table><thead><tr><th>Schritt</th><th>Kernfrage</th></tr></thead><tbody><tr><td>1. Geschäft</td><td>Womit verdient das Unternehmen Geld?</td></tr><tr><td>2. Zahlen</td><td>Wächst es profitabel und mit tragbaren Schulden?</td></tr><tr><td>3. Burggraben</td><td>Was schützt es vor der Konkurrenz?</td></tr><tr><td>4. Umfeld</td><td>Welche Risiken liegen außerhalb seiner Kontrolle?</td></tr><tr><td>5. Bewertung</td><td>Wie viel Erfolg ist schon im Kurs?</td></tr><tr><td>6. Chart</td><td>Wie sieht der Markt die Aktie gerade?</td></tr></tbody></table></div>
+<h2 id="typische-fehler">Typische Fehler</h2>
+<ul><li><strong>Mit dem Kurs anfangen:</strong> Wer zuerst auf den Chart schaut, sucht danach nur noch Gründe, die zur eigenen Hoffnung passen.</li><li><strong>Nur ein Jahr anschauen:</strong> Ein Rekordjahr kann ein Sondereffekt sein.</li><li><strong>Gutes Unternehmen mit guter Aktie verwechseln:</strong> Entscheidend ist auch der Preis.</li><li><strong>Risiken weglassen:</strong> Eine Analyse ohne Schwächen ist keine Analyse, sondern Werbung.</li><li><strong>Alles auf eine Aktie setzen:</strong> Auch die beste Analyse kann falsch liegen. Streuung über viele Werte, zum Beispiel mit einem <a href="etf-einfach-erklaert.html">ETF</a>, senkt das Risiko.</li></ul>
+<h2 id="aktien-analysieren-ueben">Aktien analysieren üben</h2>
+<p>In InQuestly gehst du mit dem <strong>Aktien-Komplettcheck</strong> (mit InQuestly Pro) echte Aktien in genau diesen sechs Schritten durch: an echten Fällen aus den letzten Jahren und mit den veröffentlichten Zahlen der Unternehmen. Bei jedem Schritt entscheidest du selbst zwischen Stärke, offen und Risiko. Bei den Fällen siehst du danach, wie es im Jahr nach dem Stichtag wirklich weiterging; jeden Montag kommt ein neuer Fall dazu. Die Grundlagen, etwa Umsatz, Marge und KGV, erklärt der Kurs Fundamentaldaten &amp; Kennzahlen, die ersten Lektionen sind kostenlos.</p>
+<p>Das ist Lernen, keine Anlageberatung: InQuestly sagt dir nicht, welche Aktie du kaufen sollst. Die Entscheidung und das Risiko bleiben bei dir.</p>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Wie analysiert man eine Aktie als Anfänger?</summary><p>Mit einer festen Reihenfolge: erst das Geschäft verstehen, dann Zahlen, Burggraben, Umfeld und Bewertung prüfen und zum Schluss den Chart ansehen. Halte nach jedem Schritt Stärken und Risiken fest.</p></details>
+<details><summary>Welche Kennzahlen sind für die Aktienanalyse am wichtigsten?</summary><p>Für den Anfang reichen Umsatzwachstum, operative Marge, freier Cashflow, Verschuldung und das KGV, jeweils über mehrere Jahre und im Vergleich mit ähnlichen Firmen.</p></details>
+<details><summary>Was ist der Unterschied zwischen Fundamentalanalyse und Chartanalyse?</summary><p>Die Fundamentalanalyse bewertet das Unternehmen anhand von Geschäft und Zahlen. Die Chartanalyse untersucht den Kursverlauf und zeigt, wie andere Anleger die Aktie gerade sehen.</p></details>
+<details><summary>Was ist ein Burggraben bei Aktien?</summary><p>Ein dauerhafter Vorteil gegenüber der Konkurrenz, etwa eine starke Marke, Netzwerkeffekte, hohe Wechselkosten, Kostenvorteile oder Patente.</p></details>
+<details><summary>Wo finde ich die Zahlen eines Unternehmens?</summary><p>In Geschäfts- und Quartalsberichten auf der Website des Unternehmens. US-Firmen veröffentlichen ihre Pflichtberichte kostenlos in der SEC-Datenbank EDGAR.</p></details>
+<details><summary>Kann ich mit einer Aktienanalyse sicher Gewinne machen?</summary><p>Nein. Eine Analyse hilft dir, Chancen und Risiken besser zu verstehen, aber niemand kann Kurse sicher vorhersagen. Investiere nur Geld, dessen Verlust du verkraften kannst.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Börsen-Quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Teste dich:</b> Börsen-Quiz im Browser, 2 Minuten</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  <section class="quellen" aria-label="Quellen"><h2>Quellen und Stand</h2><ul><li>Unternehmensberichte: Geschäftsberichte, Quartalsberichte und bei US-Firmen die Pflichtmeldungen 10-K und 10-Q in der SEC-Datenbank EDGAR (sec.gov)</li><li>Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin), Verbraucherinformationen zu Aktien und Risiken auf bafin.de</li></ul><p>Stand: 21. Dezember 2026.</p></section>
+  <aside class="autor">
+  <img src="../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> entwickelt InQuestly, eine App zum Börse lernen ohne echtes Geld. Der Blog erklärt die Grundlagen dazu verständlich und mit Beispielen. <a href="ueber-uns.html">Wie die Artikel entstehen</a></p>
+</aside>
+  <p class="hinweis-klein">Dieser Artikel dient der Bildung und ist keine Anlageberatung. Beispiele sind vereinfacht und ohne Steuern dargestellt.</p>
+  <aside class="cta">
+  <img src="../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Üben statt nur lesen</h2>
+  <p>In <strong>InQuestly</strong> lernst du solche Dinge in 5 Minuten am Tag: kurze Lektionen mit Quiz, Chart-Training und Prognosen gegen Freunde, ohne echtes Geld.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Im App Store laden</a> <span class="klein">Gratis für iPhone, mit In-App-Käufen</span></div>
+</aside>
+  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="bollinger-baender.html">Bollinger-Bänder einfach erklärt: Squeeze, %B und Strategie</a></li><li><a href="macd-einfach-erklaert.html">MACD einfach erklärt: Signallinie, Histogramm und Nulllinie</a></li><li><a href="gleitender-durchschnitt.html">Gleitender Durchschnitt (Moving Average): SMA, EMA und 200-Tage-Linie einfach erklärt</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../haftungsausschluss.html">Haftungsausschluss</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="lexikon.html">Börsenlexikon</a><a href="ueber-uns.html">Über uns</a><a href="feed.xml">RSS</a><a href="../quiz.html">Börsen-Quiz</a><a href="../presse.html">Presse</a><a href="../schule.html">Für Lehrkräfte</a>
+</div></footer>
+</body>
+</html>
