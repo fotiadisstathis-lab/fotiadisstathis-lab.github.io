@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.stathisfo.tradequest",
+      "sha256_cert_fingerprints": ["83:66:E8:7B:58:B8:42:FA:6F:DE:2B:4F:EB:50:CE:1A:B2:B9:42:61:78:68:60:7A:F3:EC:06:C1:0C:58:02:DD"]
+    }
+  }
+]
