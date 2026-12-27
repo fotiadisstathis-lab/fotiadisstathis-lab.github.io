@@ -2,7 +2,7 @@
 
 > Alle Ratgeber-Artikel und das Börsenlexikon von fotiadisapps.de als reiner Text, dazu Fakten und häufige Fragen zur iPhone-App InQuestly. Die Kurzfassung steht unter https://fotiadisapps.de/llms.txt. Alle Inhalte dienen der Bildung und sind keine Anlageberatung.
 
-Stand: 25. Dezember 2026
+Stand: 27. Dezember 2026
 
 ## Fakten zur App InQuestly
 
@@ -3628,7 +3628,7 @@ Für langfristige Anleger mit Sparplan oder ETF gilt die Regel so nicht, weil do
 ## Trading lernen für Anfänger: kostenlos und ohne Risiko üben
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/trading-lernen.html
-Rubrik: Trading & Risiko. Veröffentlicht am 24. November 2026, aktualisiert am 19. Dezember 2026.
+Rubrik: Trading & Risiko. Veröffentlicht am 24. November 2026, aktualisiert am 27. Dezember 2026.
 
 Trading sieht in Videos leicht aus. In Wirklichkeit entscheidet nicht der eine geniale Trade, sondern ein Plan, der Verluste klein hält. So lernst du es Schritt für Schritt.
 
@@ -3696,7 +3696,7 @@ Bevor du echtes Geld riskierst, solltest du Entscheidungen viele Male geübt hab
 
 Besonders riskant sind Hebelprodukte wie CFDs oder Knock-out-Zertifikate: Sie vervielfachen Gewinne und Verluste. Für Einsteiger sind sie keine Übungswiese.
 
-### Trading-Übungen für Anfänger
+### Fünf schnelle Übungen für den Start
 
 Fünf Übungen, die du ohne Konto und ohne echtes Geld machen kannst. Jede dauert nur wenige Minuten:
 
@@ -3801,10 +3801,10 @@ In InQuestly gibst du Prognosen ab, ohne Geld einzusetzen. Gewertet wird mit ech
 
 **Wie kann ich Prognosen ohne Risiko üben?** Zum Beispiel mit der Tagesprognose in InQuestly: jeden Tag eine Einschätzung abgeben, mit echten Schlusskursen auswerten und die eigene Trefferquote verfolgen.
 
-## Trading üben ohne echtes Geld: 10 Übungen mit Lösungen
+## Trading üben ohne echtes Geld: 10 Trading-Übungen mit Lösungen
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/trading-ueben.html
-Rubrik: Trading & Risiko. Veröffentlicht am 14. Dezember 2026.
+Rubrik: Trading & Risiko. Veröffentlicht am 14. Dezember 2026, aktualisiert am 27. Dezember 2026.
 
 Wer Trading lernen will, sollte zuerst ohne echtes Geld üben. Hier findest du drei Wege dazu und zehn Übungen mit Lösungen, von der Kerze über den Stop-Loss bis zur Positionsgröße. Rechne erst selbst, dann schau in die Lösung.
 
@@ -3826,7 +3826,7 @@ In Videos sieht Trading leicht aus: Chart öffnen, Linie ziehen, kaufen. In Wirk
 
 **Lern-App:** Statt frei zu handeln, trainierst du die Bausteine: Kerzen lesen, Muster erkennen, Stop und Positionsgröße berechnen. So lernst du die Regeln, bevor du sie im Paper-Trading anwendest.
 
-### 10 Übungen mit Lösungen
+### 10 Trading-Übungen mit Lösungen
 
 Rechne jede Aufgabe zuerst selbst, mit Stift oder Taschenrechner. Erst dann liest du die Lösung.
 
