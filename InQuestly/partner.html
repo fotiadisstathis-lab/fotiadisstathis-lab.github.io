@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partnerprogramm für Creator und Streamer – InQuestly</title>
+<meta name="description" content="Zeig deiner Community die Börsen-Lern-App InQuestly: 30 % Provision auf jedes Abo über deinen Link, zwölf Monate lang. Dazu Pro gratis, eigener Link mit QR-Code und das Stream-Spiel „Bulle oder Bär live“.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/partner.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Partner von InQuestly werden">
+<meta property="og:description" content="30 % Provision auf jedes Abo über deinen Link, zwölf Monate lang. Für Creator, Streamer und Podcasts über Geld, Börse und Lernen.">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/partner.html">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/og-start.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<script src="inapp.js" defer></script>
+<style>
+/* Partnerseite im Look der Website (wie schule.html): Weiß und Violett, runde Überschriften, Drache. Keine fremden Dateien. */
+@font-face { font-family: "IQ Nunito"; src: url("fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root { --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif; --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; --raus: cubic-bezier(.2, .8, .2, 1); }
+@media (prefers-color-scheme: dark) { :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.0625rem/1.65 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.top nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.top nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.top nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); }
+@media (max-width: 640px) { .top nav a:not(.laden) { display: none; } }
+main { max-width: 760px; margin: 0 auto; padding: 44px 20px 72px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 1.875rem); line-height: 1.15; margin: 56px 0 14px; }
+h3 { font-size: 1.25rem; font-weight: 800; line-height: 1.25; letter-spacing: -0.01em; }
+ul { padding-left: 22px; margin: 14px 0 0; } li + li { margin-top: 8px; } li::marker { color: var(--violett); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 18px; }
+.einleitung { margin-top: 18px; }
+
+/* Fakten wie auf der Presseseite */
+.card { background: var(--karte); border: 1px solid var(--linie); border-radius: 22px; padding: 20px 22px; margin: 32px 0 0; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 10px 22px; margin: 0; }
+.facts dt { color: var(--text-2); }
+.facts dd { margin: 0; }
+@media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin: 0 0 12px; } .facts dd:last-child { margin-bottom: 0; } }
+
+/* Drei Formate für den Unterricht */
+.methode { display: grid; grid-template-columns: 48px 1fr; gap: 18px; padding: 26px 0; border-top: 1px solid var(--linie); }
+.methode:last-of-type { border-bottom: 1px solid var(--linie); }
+.nr { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--violett); color: #fff; font: 900 1.375rem/1 var(--rund); }
+.methode h3 { margin: 10px 0 10px; }
+.methode p + p { margin-top: 12px; }
+.tipp { padding: 14px 18px; background: var(--nebel); border-radius: 16px; font-size: 1rem; }
+.tipp b { font-family: var(--rund); font-weight: 900; }
+@media (max-width: 520px) { .methode { grid-template-columns: 1fr; gap: 12px; } .methode h3 { margin-top: 0; } }
+
+/* Themen und passende Lektionen */
+.themen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.thema { background: var(--karte); border: 1px solid var(--linie); border-radius: 20px; padding: 18px 20px; }
+.thema h4 { margin: 0; font: 900 1.125rem/1.2 var(--rund); letter-spacing: -0.01em; }
+.thema .kurs { margin-top: 6px; color: var(--text-2); font-size: .9375rem; }
+.thema ul { margin-top: 10px; font-size: 1rem; }
+.thema li + li { margin-top: 4px; }
+.marke { display: inline-block; margin-left: 4px; padding: 3px 8px; border-radius: 999px; font: 800 .75rem/1.2 var(--rund); vertical-align: 1px; }
+.marke.frei { background: #E3F6EA; color: #0F7A40; }
+.marke.pro { background: var(--nebel); color: var(--violett); }
+@media (prefers-color-scheme: dark) { .marke.frei { background: #123A26; color: #4FD889; } .marke.pro { color: #C9C2FF; } }
+@media (max-width: 600px) { .themen { grid-template-columns: 1fr; } }
+
+/* Links zum Nachlesen */
+.liste { list-style: none; padding: 0; margin: 8px 0 0; }
+.liste li + li { margin: 0; }
+.liste a { display: block; padding: 13px 0; border-bottom: 1px solid var(--linie); color: var(--text); text-decoration: none; font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.liste a span { display: block; font-weight: 400; font-size: .9375rem; color: var(--text-2); }
+.liste a:hover { color: var(--link); padding-left: 6px; }
+
+.knopf { display: inline-flex; align-items: center; margin-top: 18px; background: var(--violett); color: #fff; text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.klein { color: var(--text-2); font-size: .875rem; }
+
+/* Ruhiger Aufruf zur App wie im Blog */
+.cta { display: flex; gap: 24px; align-items: center; margin: 56px 0 0; padding: 30px 32px; background: var(--nebel); border-radius: 30px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.cta h2 { margin: 0 0 8px; font-size: 1.75rem; }
+.cta p { color: var(--text-2); }
+.cta .knopf { margin-right: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .lead { font-size: 1.125rem; } }
+
+.foot { background: var(--nacht); color: #CFC9F2; padding: 40px 0 calc(40px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; } .foot a:hover { color: #fff; text-decoration: underline; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+
+/* Partnerseite: Rechenbeispiele und Spielregeln */
+.beispiele { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.beispiel { background: var(--karte); border: 1px solid var(--linie); border-radius: 20px; padding: 18px 20px; }
+.beispiel p { color: var(--text-2); font-size: .9375rem; }
+.beispiel .betrag { display: block; margin-top: 8px; color: var(--text); font: 900 1.875rem/1.1 var(--rund); letter-spacing: -0.02em; }
+.beispiel .betrag small { display: block; margin-top: 4px; font: 700 .9375rem/1.3 var(--rund); color: var(--text-2); letter-spacing: 0; }
+@media (max-width: 640px) { .beispiele { grid-template-columns: 1fr; } }
+.liste .eintrag { padding: 13px 0; border-bottom: 1px solid var(--linie); font-weight: 600; }
+.liste .eintrag span { display: block; font-weight: 400; font-size: .9375rem; color: var(--text-2); }
+.regeln { list-style: none; padding: 0; }
+.regeln li { position: relative; padding-left: 34px; }
+.regeln li::before { content: ""; position: absolute; left: 0; top: .25em; width: 22px; height: 22px; border-radius: 50%; background: var(--gruen) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat; }
+.regeln li + li { margin-top: 12px; }
+</style>
+</head>
+<body><header class="top"><div class="wrap"><a class="brand" href="./"><img src="icon-180.png" alt="" width="36" height="36">InQuestly</a><nav aria-label="Hauptnavigation"><a href="./">Die App</a><a href="blog/">Blog</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&amp;ct=partner&amp;mt=8">Gratis laden</a></nav></div></header><main>
+<p class="kicker">Für Creator, Streamer und Podcasts</p>
+<h1>Partner von InQuestly werden</h1>
+<p class="lead">Du sprichst über Geld, Börse oder Lernen? Dann zeig deiner Community InQuestly. Für jedes Abo über deinen Link bekommst du 30&nbsp;% Provision, zwölf Monate lang.</p>
+<p class="einleitung">InQuestly ist eine Lern-App für das iPhone: kurze Lektionen, Chart-Spiele und Prognose-Duelle gegen Freunde, ohne echtes Geld. Der Kern ist gratis, InQuestly Pro schaltet alle Kurse und Spiele frei. Im App Store steht die App bei 5,0 Sternen (Stand: Dezember 2026).</p>
+
+<div class="card"><dl class="facts">
+<dt>Provision</dt><dd>30&nbsp;% von dem Preis, den der Kunde laut Apple bezahlt, in Deutschland inklusive Umsatzsteuer. Das gilt für jede Zahlung in den ersten 12 Monaten nach dem Kauf.</dd>
+<dt>Für dich</dt><dd>InQuestly Pro gratis, dein eigener Link und ein QR-Code.</dd>
+<dt>Abrechnung</dt><dd>Monatlich nach den Verkaufsberichten von Apple. Die Überweisung folgt innerhalb von 14 Tagen nach der Aufstellung.</dd>
+<dt>Pflichten</dt><dd>Keine Mindestzahl an Beiträgen. Wann und wie oft du InQuestly zeigst, entscheidest du.</dd>
+<dt>Vertrag</dt><dd>Eine kurze Vereinbarung auf zwei Seiten, die du vorher in Ruhe liest.</dd>
+</dl></div>
+
+<h2>Das kann ein Abo bringen</h2>
+<p>Rechenbeispiele mit den Preisen in Deutschland:</p>
+<div class="beispiele">
+  <div class="beispiel"><p>Jahresabo, 49,99&nbsp;€ im Jahr</p><span class="betrag">15,00&nbsp;€</span></div>
+  <div class="beispiel"><p>Monatsabo, 9,99&nbsp;€ im Monat</p><span class="betrag">3,00&nbsp;€ <small>je Monat, bis zu 36&nbsp;€</small></span></div>
+  <div class="beispiel"><p>Lebenslang, einmal 129,99&nbsp;€</p><span class="betrag">39,00&nbsp;€</span></div>
+</div>
+<p class="klein" style="margin-top:12px">Erstattete Käufe zählen nicht. Mit einem Rabattcode zählt der Preis, den der Kunde tatsächlich zahlt.</p>
+
+<h2>Was du bekommst</h2>
+<ul class="liste">
+  <li><div class="eintrag">InQuestly Pro gratis<span>Alle 16 Kurse und alle 17 Spiele und Trainer, damit du die App wirklich kennst, bevor du darüber sprichst</span></div></li>
+  <li><div class="eintrag">Deinen eigenen Link<span>Etwa fotiadisapps.de/deinname, dazu ein QR-Code für dein Stream-Bild, deine Story oder deine Folien</span></div></li>
+  <li><a href="presse.html">Fertiges Material<span>App-Symbol, Bildschirmfotos und kurze Clips aus dem Pressebereich, auf Wunsch auch passend zu deinem Thema</span></a></li>
+  <li><div class="eintrag">Das Stream-Spiel „Bulle oder Bär live“<span>Dein Chat tippt, ob ein Chart steigt oder fällt, und sieht danach, wer richtig lag. Läuft im Browser und in OBS</span></div></li>
+</ul>
+<p style="margin-top:14px">Auf Wunsch richten wir für deine Community einen eigenen Code mit Rabatt auf das erste Jahr oder den ersten Monat ein.</p>
+
+<h2>So läuft es ab</h2>
+<section class="methode" aria-labelledby="s1"><span class="nr" aria-hidden="true">1</span><div>
+<h3 id="s1">Du schreibst uns</h3>
+<p>Eine kurze E-Mail reicht: der Link zu deinem Kanal und deine Idee, wie du InQuestly zeigen möchtest. Auch kleine Kanäle sind willkommen. Wichtiger als die Zahl der Follower ist, dass deine Community dir vertraut.</p>
+</div></section>
+<section class="methode" aria-labelledby="s2"><span class="nr" aria-hidden="true">2</span><div>
+<h3 id="s2">Du bekommst Pro, Link und Vereinbarung</h3>
+<p>Wir schicken dir den Pro-Zugang, deinen Link mit QR-Code und die Vereinbarung. Wenn du einverstanden bist, unterschreiben beide, und es kann losgehen.</p>
+</div></section>
+<section class="methode" aria-labelledby="s3"><span class="nr" aria-hidden="true">3</span><div>
+<h3 id="s3">Du zeigst InQuestly auf deine Art</h3>
+<p>Im Stream, im Video, im Podcast oder in der Story. Jeden Monat bekommst du eine Aufstellung, was über deinen Link und deinen Code gekauft wurde.</p>
+<p class="tipp"><b>Tipp:</b> Am besten funktioniert, was du selbst spielst. Fordere deinen Chat im Prognose-Duell heraus oder starte eine Runde „Bulle oder Bär live“.</p>
+</div></section>
+
+<h2 id="messen">Wie gezählt wird</h2>
+<p>Dein Link führt über unsere Website in den App Store. Apple ordnet Downloads und Käufe deinem Link zu, wenn der Download innerhalb von 24 Stunden nach dem Klick passiert. Bei einem Rabattcode zählt jede Einlösung. Abgerechnet wird, was Apple deinem Link oder deinem Code zuordnet.</p>
+
+<h2>Spielregeln</h2>
+<ul class="regeln">
+  <li>Du kennzeichnest Beiträge über InQuestly als Werbung, zum Beispiel mit „Werbung“ oder „Anzeige“ gleich am Anfang.</li>
+  <li>Du versprichst keine Gewinne und gibst keine Anlageberatung. InQuestly ist eine Lern-App ohne echtes Geld.</li>
+  <li>Link und Code teilst du nur in deinen eigenen Kanälen, nicht auf Gutschein-Seiten. Anzeigen auf den Namen InQuestly schaltest du nicht.</li>
+  <li>Keine gekauften Follower, keine Bots und keine gefälschten Bewertungen.</li>
+  <li>Du bist mindestens 18 Jahre alt und versteuerst deine Einnahmen selbst.</li>
+</ul>
+
+<h2>Gut zu wissen</h2>
+<ul>
+  <li>InQuestly gibt es bisher nur für das iPhone, auf Deutsch und Englisch.</li>
+  <li>Die App zeigt keine Werbung, auch nicht in der Gratis-Version, und braucht kein Konto.</li>
+  <li>Übungscharts und Fallstudien sind nachgebildet. Prognose-Duelle werden mit echten Schlusskursen ausgewertet.</li>
+  <li>Du hast eine Schule oder einen Börsenverein? Dann schau auf die Seite <a href="schule.html">für Lehrkräfte</a>.</li>
+</ul>
+
+<aside class="cta">
+  <img src="app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Lust auf eine Partnerschaft?</h2>
+  <p>Schreib uns, wir antworten in der Regel innerhalb weniger Tage.</p>
+  <a class="knopf" href="mailto:support@fotiadisapps.de?subject=Partnerprogramm%20InQuestly&amp;body=Hallo%20Stathis%2C%0D%0A%0D%0Amein%20Kanal%3A%20%0D%0AWie%20viele%20mir%20folgen%3A%20%0D%0AWie%20ich%20InQuestly%20zeigen%20m%C3%B6chte%3A%20%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe">E-Mail an support@fotiadisapps.de</a></div>
+</aside>
+</main><footer class="foot"><div class="wrap"><span>© 2026 Fotiadis Apps</span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="haftungsausschluss.html">Haftungsausschluss</a><a href="support.html">Support</a><a href="blog/">Blog</a><a href="presse.html">Presse</a><a href="schule.html">Für Lehrkräfte</a><a href="mailto:support@fotiadisapps.de">support@fotiadisapps.de</a></div></footer>
+</body>
+</html>
