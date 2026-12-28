@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' wss://irc-ws.chat.twitch.tv; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Bulle oder Bär live: das Chart-Spiel für Stream und Klasse | InQuestly</title>
+<meta name="description" content="Dein Chat oder deine Klasse tippt, ob ein Chart steigt oder fällt, dann zeigt die Seite die Auflösung. Für Twitch, YouTube, Discord und den Beamer. Gratis, ohne Login.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/live/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/live/">
+<meta property="og:title" content="Bulle oder Bär live">
+<meta property="og:description" content="Das Chart-Spiel für Stream und Klasse: Der Chat tippt, die Seite löst auf.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/og-start.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#5A46E6">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="live.css">
+</head>
+<body>
+<!-- Tintenstruktur für den Stempel bei der Auflösung -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="tinte" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="11" result="korn"/>
+    <feColorMatrix in="korn" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.6 2.25" result="maske"/>
+    <feComposite in="SourceGraphic" in2="maske" operator="in" result="fleckig"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="welle"/>
+    <feDisplacementMap in="fleckig" in2="welle" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<div class="buehne" id="buehne">
+
+  <!-- 1. Einrichten -->
+  <section class="ansicht einrichten" id="einrichten" aria-labelledby="titel">
+    <div class="einr-links">
+      <h1 id="titel">Bulle oder Bär live</h1>
+      <img class="drache drache-setup" src="../mascot.svg" alt="" width="252" height="240">
+      <p class="einleitung">Dein Publikum tippt, ob ein Chart steigt oder fällt. Danach zeigt die Seite, wie es weiterging.</p>
+    </div>
+
+    <form class="formular" id="formular" novalidate>
+      <div class="optionen" role="radiogroup" aria-label="So stimmt dein Publikum ab">
+        <div class="option" data-modus="twitch">
+          <label class="option-kopf"><input type="radio" name="modus" value="twitch"><span>Mit Twitch-Chat</span></label>
+          <div class="kanal-zeile">
+            <input id="kanal" name="kanal" type="text" inputmode="text" placeholder="Name deines Kanals" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" aria-label="Twitch-Kanal" aria-describedby="kanal-hinweis setup-status">
+            <button type="button" class="knopf knopf-dunkel" id="verbinden">Verbinden</button>
+          </div>
+          <p class="hinweis" id="kanal-hinweis">Die Seite liest den Chat nur mit, ohne Login. Es wird nichts gespeichert oder gesendet.</p>
+          <p class="status" id="setup-status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="option" data-modus="manuell">
+          <label class="option-kopf"><input type="radio" name="modus" value="manuell"><span>Ohne Chat</span></label>
+          <p class="hinweis">Du zählst per Taste oder Klick mit: für YouTube, Discord oder die Schulklasse.</p>
+        </div>
+      </div>
+
+      <div class="regler">
+        <fieldset class="chips" id="chips-runden">
+          <legend>Runden</legend>
+        </fieldset>
+        <fieldset class="chips" id="chips-zeit">
+          <legend>Sekunden zum Abstimmen</legend>
+        </fieldset>
+      </div>
+
+      <div class="start-zeile">
+        <button type="submit" class="knopf knopf-start" id="start">Start</button>
+        <p class="tasten"><kbd>Leertaste</kbd> schließt die Abstimmung und geht weiter. Ohne Chat: <kbd>→</kbd> Bulle, <kbd>←</kbd> Bär, <kbd>Shift</kbd> +10</p>
+      </div>
+
+    </form>
+
+    <div class="obs">
+      <label class="obs-titel" for="obs-link">Link für OBS</label>
+      <button type="button" class="knopf knopf-klein" id="kopieren">Kopieren</button>
+      <input id="obs-link" type="text" readonly>
+      <p class="obs-hinweis">Als Browserquelle mit 1920 × 1080. Tasten gehen in OBS über „Interagieren“.</p>
+    </div>
+  </section>
+
+  <!-- 2./3. Runde und Auflösung -->
+  <section class="ansicht runde" id="runde" aria-label="Spielrunde" hidden>
+    <div class="spalte-links">
+      <div class="tafel" id="tafel">
+        <div class="tafel-kopf">
+          <b id="tafel-titel">KRN</b>
+          <span id="tafel-info">Übungschart</span>
+          <span class="tafel-rechts" id="tafel-rechts">Tageschart</span>
+        </div>
+        <div class="chart-box">
+          <svg id="chart" class="chart" viewBox="0 0 1184 640" role="img" aria-label="Chart"></svg>
+          <div class="stempel" id="stempel" aria-hidden="true" hidden><span class="stempel-wort" id="stempel-wort">Bulle</span><span class="stempel-rest">hatte recht</span></div>
+        </div>
+      </div>
+      <div class="unten">
+        <div class="frage-block" id="frage-block">
+          <h2 class="frage" id="frage">Steigt der Kurs oder fällt er?</h2>
+        </div>
+        <div class="aufloesung" id="aufloesung" hidden>
+          <p class="aufl-titel"><span id="aufl-name"></span><span class="aufl-chip" id="aufl-chip" hidden>Fehlausbruch</span></p>
+        </div>
+        <div class="unten-zeile">
+          <p class="anleitung" id="anleitung" aria-live="polite">Schreib !bulle oder !bär in den Chat.</p>
+          <button type="button" class="knopf knopf-hell" id="aktion"><span id="aktion-text">Auflösen</span><kbd>Leertaste</kbd></button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="spalte-rechts" aria-label="Abstimmung">
+      <p class="runde-zahl" id="runde-zahl">Runde 1 von 10</p>
+      <div class="uhr-zeile">
+        <div class="uhr" id="uhr">
+          <svg viewBox="0 0 160 160" aria-hidden="true"><circle class="uhr-spur" cx="80" cy="80" r="68"/><circle class="uhr-lauf" id="uhr-lauf" cx="80" cy="80" r="68"/></svg>
+          <b class="uhr-zahl" id="uhr-zahl">20</b>
+        </div>
+        <div class="uhr-text" role="status" aria-live="polite">
+          <p class="uhr-status" id="uhr-status">Abstimmung läuft</p>
+          <p class="uhr-sub" id="uhr-sub">!bulle oder !bär</p>
+        </div>
+      </div>
+
+      <div class="stimmen">
+        <div class="seite" data-seite="bulle">
+          <p class="seite-kopf"><span class="tier" aria-hidden="true">🐂</span><b>Bulle</b><span class="haken" aria-hidden="true"></span><span class="anzahl" id="anzahl-bulle">0</span><span class="anteil" id="anteil-bulle">–</span></p>
+          <div class="balken"><i id="balken-bulle"></i></div>
+        </div>
+        <div class="seite" data-seite="baer">
+          <p class="seite-kopf"><span class="tier" aria-hidden="true">🐻</span><b>Bär</b><span class="haken" aria-hidden="true"></span><span class="anzahl" id="anzahl-baer">0</span><span class="anteil" id="anteil-baer">–</span></p>
+          <div class="balken"><i id="balken-baer"></i></div>
+        </div>
+        <p class="quelle" id="quelle"></p>
+      </div>
+
+      <div class="bestenliste" id="bestenliste">
+        <p class="liste-kopf"><b>Top 5 im Chat</b><span>richtig</span></p>
+        <ol class="liste" id="liste"></ol>
+        <p class="liste-leer" id="liste-leer">Wer richtig tippt, landet hier.</p>
+      </div>
+
+      <div class="zaehlen" id="zaehlen" hidden>
+        <div class="zaehl-knoepfe">
+          <button type="button" class="zaehl zaehl-bulle" data-seite="bulle" data-n="1"><span aria-hidden="true">🐂</span> Bulle +1</button>
+          <button type="button" class="zaehl zaehl-baer" data-seite="baer" data-n="1"><span aria-hidden="true">🐻</span> Bär +1</button>
+          <button type="button" class="zaehl zaehl-bulle zaehl-zehn" data-seite="bulle" data-n="10">+10</button>
+          <button type="button" class="zaehl zaehl-baer zaehl-zehn" data-seite="baer" data-n="10">+10</button>
+        </div>
+        <p class="zaehl-tasten"><span><kbd>→</kbd> Bulle <kbd>←</kbd> Bär <kbd>Shift</kbd> +10</span><span><kbd>⌫</kbd> letzte Zählung zurück</span></p>
+      </div>
+
+      <div class="qr-klein">
+        <div class="qr-feld" id="qr-klein" aria-hidden="true"></div>
+        <p>Weiterspielen in InQuestly, gratis fürs iPhone</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- 4. Ende -->
+  <section class="ansicht ende" id="ende" aria-labelledby="ende-titel" hidden>
+    <div class="ende-links">
+      <h2 id="ende-titel">Der Chat lag 0 von 10 Mal richtig</h2>
+      <ol class="streifen" id="streifen" aria-label="Runden im Überblick"></ol>
+      <div class="ende-liste" id="ende-liste">
+        <p class="liste-kopf"><b>Top 5 im Chat</b><span>richtig</span></p>
+        <ol class="liste" id="ende-top"></ol>
+        <p class="liste-leer" id="ende-leer">Diesmal hat niemand richtig getippt.</p>
+      </div>
+      <p class="ende-summe" id="ende-summe" hidden></p>
+      <div class="ende-knoepfe">
+        <button type="button" class="knopf knopf-gelb" id="nochmal">Nochmal spielen</button>
+        <button type="button" class="knopf knopf-rand" id="zurueck">Zurück zum Setup</button>
+      </div>
+    </div>
+    <div class="ende-rechts">
+      <img class="drache drache-ende" src="../mascot.svg" alt="" width="252" height="240">
+      <div class="qr-karte">
+        <div class="qr-feld qr-gross" id="qr-gross" aria-hidden="true"></div>
+        <p class="qr-adresse">fotiadisapps.de/InQuestly</p>
+        <p class="qr-text">Weiterspielen in InQuestly, gratis fürs iPhone</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="fuss">
+    <p>Übungscharts aus Mustern und nachgebildete Verläufe. Keine Anlageberatung.</p>
+    <p class="recht" id="recht"><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></p>
+    <p class="marke"><img src="../icon-180.png" alt="" width="44" height="44">InQuestly</p>
+  </footer>
+</div>
+
+<script src="qrcode.min.js"></script>
+<script src="chat.js"></script>
+<script src="muster.js"></script>
+<script src="faelle.js"></script>
+<script src="live.js"></script>
+</body>
+</html>
