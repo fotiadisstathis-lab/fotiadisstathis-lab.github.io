@@ -3,15 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fotiadis Apps</title>
+<title>Fotiadis Apps: InQuestly und DeepVault</title>
 <meta name="description" content="Fotiadis Apps entwickelt durchdachte Apps: DeepVault für Fokuszeit und InQuestly, mit dem du die Börse spielerisch verstehst.">
 <link rel="canonical" href="https://fotiadisapps.de/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fotiadisapps.de/">
-<meta property="og:title" content="Fotiadis Apps">
+<meta property="og:title" content="Fotiadis Apps: InQuestly und DeepVault">
 <meta property="og:description" content="Fotiadis Apps entwickelt durchdachte Apps: DeepVault für Fokuszeit und InQuestly, mit dem du die Börse spielerisch verstehst.">
 <meta property="og:locale" content="de_DE">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/og-start.jpg">
+<meta property="og:image:alt" content="InQuestly: Börse lernen wie ein Spiel">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fotiadisapps.de/#organization","name":"Fotiadis Apps","url":"https://fotiadisapps.de/","logo":{"@type":"ImageObject","url":"https://fotiadisapps.de/InQuestly/icon-512.png"},"email":"support@fotiadisapps.de","founder":{"@type":"Person","name":"Stathis Fotiadis"}},{"@type":"WebSite","@id":"https://fotiadisapps.de/#website","url":"https://fotiadisapps.de/","name":"Fotiadis Apps","inLanguage":"de-DE","publisher":{"@id":"https://fotiadisapps.de/#organization"}}]}</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -40,6 +42,9 @@ h2 { font: 700 0.8rem/1 var(--sans); letter-spacing: 0.12em; text-transform: upp
 .app p { margin: 0; color: var(--muted); font-size: 0.98rem; }
 .app .more { color: var(--accent); font-weight: 600; font-size: 0.95rem; margin-top: 6px; display: inline-block; }
 .app .new { display: inline-block; margin-left: 8px; font: 700 .7rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: #fff; background: #12916A; padding: 4px 7px; border-radius: 6px; vertical-align: 3px; }
+.themen-titel { margin-top: 40px; }
+.themen { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px 24px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.themen a { font-weight: 600; }
 .promise { margin: 40px 0 0; color: var(--muted); }
 footer { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; border-top: 1px solid var(--line);
          color: var(--muted); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 8px 20px; }
@@ -48,7 +53,7 @@ footer { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; border-top: 
 <body>
 <main>
   <h1>Fotiadis Apps</h1>
-  <p class="lead">Kleine, durchdachte Apps, die dich respektieren: kein Tracking, deine Daten bleiben unter deiner Kontrolle.<br><span lang="en">Thoughtful apps that respect you and your data.</span></p>
+  <p class="lead">Kleine, durchdachte Apps, die dich respektieren: kein Werbe-Tracking, deine Daten bleiben unter deiner Kontrolle.<br><span lang="en">Thoughtful apps that respect you and your data.</span></p>
 
   <h2>Apps</h2>
   <div class="apps">
@@ -70,7 +75,19 @@ footer { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; border-top: 
     </a>
   </div>
 
-  <p class="promise">Kein Tracking. DeepVault arbeitet komplett ohne Server und ohne Werbung. Auch InQuestly braucht kein Konto – dein Fortschritt bleibt auf deinem iPhone und in deiner iCloud. Werbung zeigt InQuestly ebenfalls keine.</p>
+    <h2 class="themen-titel">Börse lernen mit InQuestly</h2>
+  <ul class="themen">
+    <li><a href="InQuestly/blog/boerse-lernen-einstieg.html">Börse und Aktien lernen für Anfänger</a></li>
+    <li><a href="InQuestly/blog/chartanalyse-lernen.html">Chartanalyse lernen: der Fahrplan</a></li>
+    <li><a href="InQuestly/blog/kerzenmuster.html">Kerzenmuster: die 8 wichtigsten Candlesticks</a></li>
+    <li><a href="InQuestly/blog/etf-einfach-erklaert.html">Was ist ein ETF?</a></li>
+    <li><a href="InQuestly/blog/zinseszinsrechner.html">Zinseszinsrechner mit Sparplan</a></li>
+    <li><a href="InQuestly/quiz.html">Börsen-Quiz: Steigt oder fällt der Kurs?</a></li>
+    <li><a href="InQuestly/blog/lexikon.html">Börsenlexikon mit 177 Begriffen</a></li>
+    <li><a href="InQuestly/blog/">Alle Artikel im Blog</a></li>
+  </ul>
+
+  <p class="promise">Kein Werbe-Tracking. DeepVault arbeitet komplett ohne Server und ohne Werbung. Auch InQuestly braucht kein Konto: Dein Fortschritt bleibt auf deinem iPhone und in deiner iCloud, ausgewertet werden nur pseudonyme Nutzungsdaten. Werbung zeigt InQuestly ebenfalls keine.</p>
 </main>
 <footer>
   <span>© 2026 Fotiadis Apps</span>
