@@ -32,23 +32,25 @@
 
 ## Ratgeber: Einstieg
 
-- [Börse lernen für Anfänger: Aktien verstehen in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html): Börse lernen für Anfänger: 7 Schritte von Aktie und ETF über Risiko und Kosten bis zum Chart. Mit Lernplan für vier Wochen, kostenlos und ohne echtes Geld.
-- [Börsenspiel-App und Börsensimulator im Vergleich: kostenlos üben](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html): Börsenspiel-App, Börsensimulator oder Planspiel? Bekannte Angebote im Vergleich: Startkapital, Zeitraum, Anmeldung und was kostenlos ist.
-- [Aktien-App für Anfänger: Welche Börsen-App wofür?](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html): Aktien-App, Börsen-App oder Lern-App? Was Broker-, Kurs- und Lern-Apps können, worauf Anfänger achten sollten und in welcher Reihenfolge du startest.
+- [Börse lernen für Anfänger: kostenlos und online in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html): Börse lernen für Anfänger, kostenlos und online: 7 Schritte von Aktie und ETF über Risiko und Kosten bis zum Chart. Mit Lernplan für vier Wochen.
+- [Börsenspiel-App und Börsensimulator im Vergleich: kostenlos üben](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html): Börsenspiel-App, Börsensimulator oder Planspiel? Angebote im Vergleich, die Termine 2027 und ein Chart-Spiel, das ohne Anmeldung im Browser läuft.
+- [Aktien-App für Anfänger: Welche Börsen-App wofür?](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html): Aktien-App, Börsen-App oder Lern-App? Was Broker-, Kurs- und Lern-Apps können, welche Apps mit Spielgeld arbeiten und womit Anfänger starten.
 - [Börse lernen App: So findest du die richtige Lern-App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html): Börse und Aktien per App lernen: Worauf es bei einer guten Lern-App ankommt, welche Arten von Börsen-Apps es gibt und wie du ohne echtes Geld übst.
-- [Bulle und Bär: Was die Begriffe an der Börse bedeuten](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html): Bullisch oder bärisch? Was Bulle und Bär an der Börse bedeuten, was bullish und bearish heißt, ab wann man von Bullen- und Bärenmarkt spricht.
+- [Bärisch, bullisch, Bulle und Bär: Was heißt das?](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html): Bärisch heißt: Anleger erwarten fallende Kurse, bullisch: steigende. Was Bulle und Bär bedeuten und ab wann man vom Bärenmarkt spricht.
 - [Finanzbildung: Warum sie fehlt und wie du sie nachholst](https://fotiadisapps.de/InQuestly/blog/finanzbildung.html): Finanzbildung einfach erklärt: Was Finanzkompetenz bedeutet, wie es um Schule und Jugendliche steht und wie du dein Finanzwissen kostenlos nachholst.
 - [Was ist eine Aktie? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html): Was ist eine Aktie? Einfach erklärt: Anteil am Unternehmen, Kursentstehung, Kursgewinn und Dividende, Risiken und Unterschied zum ETF, mit Rechenbeispielen.
 - [Wie funktioniert die Börse? Einfach erklärt mit Beispiel](https://fotiadisapps.de/InQuestly/blog/wie-funktioniert-die-boerse.html): Wie funktioniert die Börse? Einfach erklärt: Orderbuch, Geld- und Briefkurs, Spread, Xetra-Handelszeiten, Handelsplätze und der Weg einer Order.
+- [Börsen-Wissenstest: 30 Fragen in drei Stufen](https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html): Börsenwissen testen: 30 Fragen in drei Stufen zu Aktien, ETFs, Charts und Risiko, mit Erklärung und Ergebniskarte. Kostenlos und ohne Anmeldung.
 
 ## Ratgeber: Geldanlage
 
 - [Investieren lernen: Der Fahrplan für Einsteiger](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html): Investieren lernen ohne Vorwissen: Notgroschen, Ziele, Risiko, ETF und Sparplan, Zinseszins, Kosten und Steuern, Schritt für Schritt mit Rechenbeispiel.
-- [Was ist der DAX? Einfach erklärt für Einsteiger](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html): Was ist der DAX? Die 40 größten deutschen Börsenunternehmen in einem Index: Berechnung, Gewichtung, Performanceindex und DAX-ETF einfach erklärt.
-- [Was ist ein ETF? Einfach erklärt für Anfänger](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html): Was ist ein ETF? Ein börsengehandelter Fonds, der meist einen Index nachbildet. Kosten, Arten, Risiko, Sparplan und Steuern 2026 einfach erklärt.
+- [Was ist der DAX 40? Der Aktienindex einfach erklärt](https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html): Was ist der DAX? Definition: der Index der 40 größten deutschen Börsenunternehmen. Berechnung, Gewichtung, Performanceindex und DAX-ETF einfach erklärt.
+- [Was ist ein ETF und wie funktioniert er?](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html): Ein ETF ist ein börsengehandelter Fonds, der meist einen Index nachbildet. So funktioniert er, dazu Kosten, Arten, Risiko, Sparplan und Steuern 2026.
 - [Geld anlegen lernen: So startest du ohne Vorwissen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html): Geld anlegen lernen ohne Vorwissen: Kassensturz, Notgroschen, Sparrate, ETF-Sparplan, Risiko, Kosten und typische Anfängerfehler einfach erklärt.
 - [Dividende einfach erklärt: Rendite, Ex-Tag und Steuern](https://fotiadisapps.de/InQuestly/blog/dividende-einfach-erklaert.html): Was ist eine Dividende? Dividendenrendite berechnen, Ex-Tag und Zahltag, Steuern mit Sparerpauschbetrag und die typische Dividendenfalle, einfach erklärt.
-- [Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html): Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.
+- [Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html): Zinseszins berechnen: Formel, Rechner, Rechenbeispiel, Tabelle und 72er-Regel. So wächst Geld über die Jahre und darum bringt früh anfangen so viel.
+- [Zinseszinsrechner und Sparplanrechner: Endwert, Zinsen und Tabelle](https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html): Zinseszinsrechner und Sparplanrechner: Startbetrag, Rate, Rendite und Jahre eingeben, optional Kosten und Inflation. Mit Kurve, Jahrestabelle und Formeln.
 
 ## Ratgeber: Charttechnik
 
@@ -67,10 +69,12 @@
 - [Shooting Star Kerze: So erkennst und deutest du die Sternschnuppe](https://fotiadisapps.de/InQuestly/blog/shooting-star-kerze.html): Shooting Star Kerze (Sternschnuppe): Merkmale, Bedeutung nach einem Anstieg, Bestätigung, Unterschied zu umgekehrtem Hammer und Grabstein-Doji, mit Beispiel.
 - [Smart Money Concepts einfach erklärt: Order Block, Fair Value Gap und Liquidität](https://fotiadisapps.de/InQuestly/blog/smart-money-concepts.html): Smart Money Concepts (SMC) einfach erklärt: Liquidity Grab, Order Block, Fair Value Gap und Market Structure Shift, mit Beispielen und kritischem Blick.
 - [Wyckoff-Methode einfach erklärt: Akkumulation, Spring und Distribution](https://fotiadisapps.de/InQuestly/blog/wyckoff-methode.html): Die Wyckoff-Methode einfach erklärt: drei Gesetze, vier Marktphasen, Akkumulation mit Spring, Distribution mit UTAD, Phasen A bis E, Volumen und Kritik.
+- [Chartanalyse lernen: Der Fahrplan von der ersten Kerze bis zum Risiko](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html): Chartanalyse lernen in sechs Stufen: Kerzen, Zonen, Kerzenmuster, Chartmuster, Indikatoren und Risiko. Alle Artikel in Lernreihenfolge, dazu ein PDF.
+- [Kerzenmuster als PDF: Der Spickzettel mit Kerzen- und Chartmustern](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html): Kerzenmuster und Chartmuster als PDF: kostenloser Spickzettel zum Ausdrucken, zwei Seiten A4, ohne Anmeldung und ohne E-Mail. Dazu jedes Muster erklärt.
 
 ## Ratgeber: Indikatoren & Kennzahlen
 
-- [KGV einfach erklärt: Wann ist eine Aktie günstig?](https://fotiadisapps.de/InQuestly/blog/kgv-einfach-erklaert.html): Was ist das KGV (Kurs-Gewinn-Verhältnis), wie berechnest du es und was sagt es über eine Aktie? Mit Formel, Rechenbeispiel und typischen Fehlern.
+- [KGV einfach erklärt: Wann ist eine Aktie günstig?](https://fotiadisapps.de/InQuestly/blog/kgv-einfach-erklaert.html): Was ist das KGV (Kurs-Gewinn-Verhältnis), wie berechnest du es und ab wann ist ein KGV gut? Mit Formel, Rechenbeispiel, PEG und typischen Fehlern.
 - [RSI einfach erklärt: Überkauft, überverkauft und Divergenz](https://fotiadisapps.de/InQuestly/blog/rsi-einfach-erklaert.html): Was zeigt der RSI-Indikator? Formel, Einstellung (14 Tage), die Grenzen 70 und 30, Divergenzen und typische Fehler, einfach erklärt mit Rechenbeispiel.
 - [Gleitender Durchschnitt (Moving Average): SMA, EMA und 200-Tage-Linie einfach erklärt](https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html): Moving Average heißt auf Deutsch gleitender Durchschnitt: So berechnest du SMA und EMA, was die 200-Tage-Linie zeigt und was Golden Cross und Death Cross bedeuten.
 - [Bollinger-Bänder einfach erklärt: Squeeze, %B und Strategie](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html): Was zeigen Bollinger-Bänder? Aufbau aus SMA 20 und zwei Standardabweichungen, Squeeze, Walking the Band, %B und Bandbreite, erklärt mit Rechenbeispiel.
@@ -84,11 +88,12 @@
 - [Trading lernen für Anfänger: kostenlos und ohne Risiko üben](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html): Trading lernen als Anfänger: So übst du zuerst ohne echtes Geld. Grundlagen, Charts, Risiko, Trading-Plan und kostenlos üben ohne echtes Geld.
 - [Kann man Aktienkurse vorhersagen? Was Prognosen leisten](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html): Kann man Aktienkurse oder den DAX vorhersagen? Warum Prognosen so schwer sind, was Charttechnik leistet und wie du Prognosen ohne Geld übst.
 - [Trading üben ohne echtes Geld: 10 Trading-Übungen mit Lösungen](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html): Trading üben ohne Geld: 10 Trading-Übungen mit Lösungen zu Kerzen, Orderarten, Stop-Loss und Positionsgröße, plus Demokonto und Paper-Trading im Vergleich.
+- [Daytrading: Wie viele verlieren Geld?](https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html): Wie viele Daytrader verlieren Geld? Geprüfte Zahlen aus Pflichtangaben der CFD-Anbieter, von BaFin und SEBI und aus der Brasilien-Studie, mit Quelle.
 
 ## Ratgeber: Nachschlagen
 
 - [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html): 177 Börsenbegriffe von Aktie bis Zinseszins, kurz erklärt.
-- [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/): Übersicht über alle 40 Ratgeber-Artikel.
+- [Alle Artikel](https://fotiadisapps.de/InQuestly/blog/): Übersicht über alle 45 Ratgeber-Artikel.
 - [Vollständige Textfassung](https://fotiadisapps.de/llms-full.txt): alle Artikel und das Börsenlexikon als reiner Text.
 
 ## English: InQuestly – Learn Investing (iPhone)

@@ -2,7 +2,7 @@
 
 > Alle Ratgeber-Artikel und das Börsenlexikon von fotiadisapps.de als reiner Text, dazu Fakten und häufige Fragen zur iPhone-App InQuestly. Die Kurzfassung steht unter https://fotiadisapps.de/llms.txt. Alle Inhalte dienen der Bildung und sind keine Anlageberatung.
 
-Stand: 27. Dezember 2026
+Stand: 29. Dezember 2026
 
 ## Fakten zur App InQuestly
 
@@ -58,12 +58,12 @@ Stand: 27. Dezember 2026
 
 **Welche Daten speichert ihr?** Dein Fortschritt liegt auf deinem iPhone und in deiner eigenen iCloud, ein Konto gibt es nicht. Nur wenn du in der App zustimmst, wird erfasst, wie du sie nutzt: mit einer Zufallsnummer, ohne Namen und ohne IP-Adresse. Abschalten kannst du das jederzeit in den Einstellungen. Werbung zeigt die App nicht. Details in der Datenschutzerklärung.
 
-## Börse lernen für Anfänger: Aktien verstehen in 7 Schritten
+## Börse lernen für Anfänger: kostenlos und online in 7 Schritten
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html
-Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 21. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 29. Dezember 2026.
 
-Börse lernen heißt: erst Grundbegriffe und Risiko verstehen, dann Kosten, Charts und Kennzahlen. Geld brauchst du dafür nicht, nur die richtige Reihenfolge und ein paar Minuten am Tag.
+Börse lernen heißt: erst Grundbegriffe und Risiko verstehen, dann Kosten, Charts und Kennzahlen. Das geht kostenlos und online. Geld brauchst du dafür nicht, nur die richtige Reihenfolge und ein paar Minuten am Tag.
 
 Für Anfänger zählt die Reihenfolge mehr als das Tempo. Wer mit Charts und Strategien beginnt, ohne Risiko und Kosten zu kennen, zahlt schnell Lehrgeld. Ein BWL-Studium brauchst du trotzdem nicht: Die sieben Schritte bauen aufeinander auf, und der Lernplan darunter verteilt sie auf vier Wochen. Genau so ist auch der Lernpfad in InQuestly aufgebaut.
 
@@ -113,7 +113,7 @@ Ein Chart zeigt, wie sich ein Kurs entwickelt hat. Für den Anfang reichen drei 
 - **Unterstützung und Widerstand:** Zonen, an denen der Kurs schon mehrfach gedreht hat. Wie du sie einzeichnest, steht im Artikel [Unterstützung und Widerstand](https://fotiadisapps.de/InQuestly/blog/unterstuetzung-widerstand.html).
 - **Volumen:** Wie viele Aktien gehandelt wurden. Bewegungen mit hohem Volumen gelten als aussagekräftiger.
 
-Wer tiefer einsteigt, lernt [Kerzencharts](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html), [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html) und [Kurslücken](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html). Wie Profis dabei ihr Risiko planen, erklären die Artikel zum [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html) und zur [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html).
+Wer tiefer einsteigt, lernt [Kerzencharts](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html), [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html) und [Kurslücken](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html). Die passende Reihenfolge zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html). Wie Profis dabei ihr Risiko planen, erklären die Artikel zum [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html) und zur [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html).
 
 ### Schritt 6: Unternehmen bewerten
 
@@ -127,7 +127,7 @@ Ein Chart zeigt den Preis, aber nicht, ob ein Unternehmen gut ist. Dafür gibt e
 
 Wissen bleibt erst hängen, wenn du es anwendest. Kurze, regelmäßige Einheiten wirken dabei besser als seltene lange Lernsessions. In der Lernforschung heißt das verteiltes Lernen.
 
-Genau dafür gibt es InQuestly: jeden Tag eine Lektion von rund 5 Minuten mit Quiz, dazu Chart-Training wie „Bulle oder Bär?“ und Prognosen, die mit echten Schlusskursen gewertet werden, ohne echtes Geld. Wer erst einmal testen will, wie fit er schon ist, kann das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html) spielen. Welche Spiele und Simulatoren es sonst noch gibt, zeigt der Vergleich [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+Genau dafür gibt es InQuestly: jeden Tag eine Lektion von rund 5 Minuten mit Quiz, dazu Chart-Training wie „Bulle oder Bär?“ und Prognosen, die mit echten Schlusskursen gewertet werden, ohne echtes Geld. Wer erst einmal testen will, wie fit er schon ist, kann das [Börsen-Quiz im Browser](https://fotiadisapps.de/InQuestly/quiz.html) spielen oder den [Börsen-Wissenstest](https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html) mit 30 Fragen in drei Stufen machen. Welche Spiele und Simulatoren es sonst noch gibt, zeigt der Vergleich [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 ### Lernplan: Börse lernen in vier Wochen
 
@@ -154,11 +154,11 @@ Zum Lernen brauchst du kein Depot. Es hilft aber zu wissen, was bei einem Kauf p
 
 Ob und wann du wirklich kaufst, entscheidest du selbst. Dieser Artikel ist keine Anlageberatung.
 
-### Kurs, Buch, Podcast oder App: Was passt zu dir?
+### Buch, Podcast, YouTube oder App: Was passt zu dir?
 
 - **App:** kurze Einheiten und Aufgaben mit Rückmeldung. Achte darauf, dass falsche Antworten erklärt werden.
 - **Buch:** Tiefe und ein roter Faden. Achte auf das Erscheinungsjahr, denn Steuern und Kosten ändern sich.
-- **Podcast und Video:** nebenbei und mit vielen Beispielen. Frag dich, ob jemand an der Empfehlung mitverdient.
+- **Podcast und YouTube:** nebenbei und mit vielen Beispielen. Frag dich, ob jemand an der Empfehlung mitverdient.
 - **Online-Kurs:** feste Struktur, oft mit Fragerunde. Prüfe Preis, Widerruf und Versprechen.
 - **Musterdepot:** zeigt, wie Orders und ein Depot funktionieren, erklärt aber selten, warum ein Kurs steigt oder fällt.
 
@@ -182,6 +182,8 @@ Am besten ergänzen sich zwei Wege: einer zum Verstehen, einer zum Üben. Woran 
 
 **Kann man Börse kostenlos lernen?** Ja. Die BaFin, die Verbraucherzentralen und viele Banken erklären die Grundlagen kostenlos. In InQuestly sind vier Kurse mit 32 Lektionen dauerhaft gratis.
 
+**Kann man Börse online lernen?** Ja. Artikel, Online-Kurse, Podcasts, YouTube und Lern-Apps erklären die Grundlagen im Netz. Wichtig sind eine feste Reihenfolge und regelmäßiges Üben, etwa mit dem Lernplan für vier Wochen auf dieser Seite.
+
 **Brauche ich viel Geld, um anzufangen?** Nein. Zum Lernen brauchst du gar kein Geld. Ob und wann du später investierst, ist eine eigene Entscheidung und keine Voraussetzung fürs Lernen.
 
 **Welche Aktien sind für Anfänger geeignet?** Eine Aktie, die für alle Anfänger passt, gibt es nicht. Wichtiger ist, ob du das Geschäft verstehst, wie breit du streust und wie lange du auf das Geld verzichten kannst. Das ist keine Anlageberatung.
@@ -197,9 +199,9 @@ Quellen: Deutsches Aktieninstitut, DAX-Rendite-Dreieck, Stand 31. Dezember 2025:
 ## Börsenspiel-App und Börsensimulator im Vergleich: kostenlos üben
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/boersenspiel.html
-Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 21. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 29. Dezember 2026.
 
-Ein Börsensimulator zeigt dir Orders und Depot, ein Planspiel den Wettbewerb, ein Lernspiel die Gründe hinter den Kursen. Hier siehst du bekannte Angebote im Vergleich. An der Börse riskierst du bei keinem davon echtes Geld.
+Ein Börsenspiel ist ein Spiel oder Wettbewerb, in dem du die Börse kennenlernst, ohne echtes Geld zu riskieren. Hier siehst du bekannte Angebote im Vergleich, die Termine 2027 und ein Chart-Spiel, das ohne Anmeldung im Browser läuft.
 
 Welches **Börsenspiel** passt, hängt von deinem Ziel ab. Willst du Orders und Depotführung üben, nimm einen Börsensimulator mit Spielgeld. Willst du gegen andere antreten, passt ein Planspiel mit festem Zeitraum. Willst du verstehen, warum Kurse steigen oder fallen, hilft ein Lernspiel, das jede Antwort erklärt.
 
@@ -234,7 +236,7 @@ Fünf bekannte Angebote und unsere eigene App, jeweils mit denselben Eckdaten. D
 #### Trader von Société Générale
 
 - **Für wen:** ab 18 Jahren
-- **Spiel:** Wettbewerb mit zwei Depots zu je 100.000 € Spielgeld, auch mit Hebelprodukten, nächste Runde ab 6. September 2027
+- **Spiel:** Wettbewerb mit zwei Depots zu je 100.000 € Spielgeld, auch mit Hebelprodukten. Einen Termin für 2027 nannte die offizielle Seite am 29. Dezember 2026 noch nicht.
 - **Zugang:** kostenlos, mit Registrierung
 
 #### Best Brokers
@@ -249,7 +251,19 @@ Fünf bekannte Angebote und unsere eigene App, jeweils mit denselben Eckdaten. D
 - **Spiel:** Lernspiel mit Charts, Quiz und Prognosen, ohne Depot
 - **Zugang:** 32 Lektionen und fünf Trainer gratis, Pro kostet extra, kein Konto nötig
 
-Stand der Angaben ist der 21. Dezember 2026, Grundlage sind die offiziellen Seiten und App-Store-Einträge.
+Stand der Angaben ist der 21. Dezember 2026, die Termine haben wir am 29. Dezember 2026 noch einmal geprüft. Grundlage sind die offiziellen Seiten und App-Store-Einträge.
+
+### Börsenspiele 2027: die Termine
+
+| Börsenspiel | Spielzeit | Anmeldung |
+|---|---|---|
+| Planspiel Börse der Sparkassen | 1. Oktober 2026 bis 25. Januar 2027 | für diese Runde beendet, Schluss war am 11. November 2026 |
+| VR-Börsenspiel für Schulen, bundesweit | 15. Februar bis 14. Mai 2027 | seit November 2026, mit Code der örtlichen VR-Bank |
+| VR-Börsenspiel für Azubis (Verbände GV Weser-Ems und Genoverband) | 25. Januar bis 25. Mai 2027 | seit Dezember 2026 |
+| VR-Börsenspiel für Azubis (Verbände in Baden-Württemberg und Bayern) | 21. Juni bis 21. Oktober 2027 | ab Mai 2027 |
+| Trader von Société Générale | Termin 2027 noch nicht genannt | noch nicht genannt |
+
+Stand: 29. Dezember 2026, Grundlage sind die offiziellen Seiten der Spiele. Termine können sich ändern. Üben kannst du schon vorher, zum Beispiel mit dem Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) im Browser.
 
 ### Börsensimulator richtig nutzen: fünf Tipps
 
@@ -286,6 +300,8 @@ Für Schulklassen passt ein Planspiel mit festem Zeitraum. Wer ein Depot mit Spi
 ### Aktien-Simulator ohne Anmeldung
 
 Viele Musterdepots und Simulatoren verlangen eine Registrierung mit E-Mail-Adresse, manche sogar ein echtes Konto beim Broker. Das ist für einen ersten Versuch eine unnötige Hürde. InQuestly funktioniert ohne Konto: App laden, Lernziel wählen, loslegen. Dein Fortschritt bleibt auf deinem iPhone und in deiner iCloud.
+
+Ganz ohne App und ohne Konto geht es im Browser: Beim Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) tippst du oder deine Gruppe, ob ein Chart steigt oder fällt, danach zeigt die Seite, wie es weiterging. Gedacht ist es für Streams und Schulklassen, du kannst aber auch allein per Taste oder Klick abstimmen. Im [Börsen-Quiz](https://fotiadisapps.de/InQuestly/quiz.html) schätzt du fünf echte Börsenmomente, ebenfalls ohne Anmeldung.
 
 Ein klassischer Simulator mit freiem Kaufen und Verkaufen ist InQuestly nicht. Statt eines Depots mit Spielgeld gibt es Aufgaben mit Erklärung: Charts deuten, Muster erkennen, Prognosen abgeben. Wer Orders und Depotführung ausprobieren will, findet bei vielen Brokern ein Demokonto. Wie du damit sinnvoll anfängst, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
@@ -324,9 +340,9 @@ Welche Muster du dabei kennen solltest, erklärt der Artikel [Chartmuster](https
 
 **Gibt es ein kostenloses Börsenspiel?** Ja. Planspiel Börse, Tradity und Trader sind kostenlos, dafür brauchst du einen Code oder eine Registrierung. In InQuestly sind zum Beispiel Bulle oder Bär, der Muster-Detektiv und vier Grundkurse gratis.
 
-**Wann startet das nächste Börsenspiel?** Das VR-Börsenspiel für Schulen läuft vom 15. Februar bis 14. Mai 2027, Trader beginnt wieder am 6. September 2027. Das Planspiel Börse endet am 25. Januar 2027, die Anmeldung für diese Runde ist beendet (Stand 21. Dezember 2026).
+**Wann startet das nächste Börsenspiel?** Das VR-Börsenspiel für Schulen läuft vom 15. Februar bis 14. Mai 2027, für Azubis je nach Region ab dem 25. Januar oder ab dem 21. Juni 2027. Das Planspiel Börse endet am 25. Januar 2027, die Anmeldung für diese Runde ist beendet. Für Trader war der Termin 2027 noch nicht veröffentlicht (Stand 29. Dezember 2026).
 
-**Gibt es einen Aktien-Simulator ohne Anmeldung?** InQuestly funktioniert ohne Konto und ohne E-Mail. Statt freiem Handel mit Spielgeld gibt es Aufgaben mit Erklärung, Chart-Spiele und Prognosen.
+**Gibt es einen Aktien-Simulator ohne Anmeldung?** InQuestly funktioniert ohne Konto und ohne E-Mail. Statt freiem Handel mit Spielgeld gibt es Aufgaben mit Erklärung, Chart-Spiele und Prognosen. Im Browser laufen das Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) und das [Börsen-Quiz](https://fotiadisapps.de/InQuestly/quiz.html) ebenfalls ohne Anmeldung.
 
 **Lernt man mit einem Börsensimulator wirklich etwas?** Ja, vor allem Abläufe wie Orderarten und Depotführung. Damit du auch verstehst, warum ein Kurs steigt oder fällt, brauchst du zusätzlich Erklärungen, etwa aus kurzen Lektionen.
 
@@ -336,14 +352,14 @@ Welche Muster du dabei kennen solltest, erklärt der Artikel [Chartmuster](https
 
 **Was ist der Unterschied zwischen Börsenspiel und Trading-App?** Eine Trading-App führt echte Orders mit echtem Geld aus. Ein Börsenspiel simuliert Entscheidungen oder fragt Wissen ab, ohne dass Geld fließt.
 
-Quellen: Planspiel Börse der Sparkassen, Regeln und Termine auf planspiel-boerse.de und sparkasse.de; VR-Börsenspiel, Termine und Spielzeiten 2027 auf info.vr-boersenspiel.de; Tradity, tradity.de; Trader, Teilnahmebedingungen auf trader-boersenspiel.de; Best Brokers Börsenspiel, Eintrag im deutschen App Store; Alle Angaben abgerufen am 21. Dezember 2026. Termine und Bedingungen können sich ändern.
+Quellen: Planspiel Börse der Sparkassen, Regeln und Termine auf planspiel-boerse.de und sparkasse.de; VR-Börsenspiel, Termine und Spielzeiten 2027 auf info.vr-boersenspiel.de; Tradity, tradity.de; Trader, Startseite und Teilnahmebedingungen auf trader-boersenspiel.de; Best Brokers Börsenspiel, Eintrag im deutschen App Store; Termine 2027 am 29. Dezember 2026 auf den offiziellen Seiten geprüft, übrige Angaben abgerufen am 21. Dezember 2026. Termine und Bedingungen können sich ändern.
 
 ## Aktien-App für Anfänger: Welche Börsen-App wofür?
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html
-Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 12. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
 
-„Aktien-App“ kann drei sehr verschiedene Dinge bedeuten: handeln, beobachten oder lernen. So findest du heraus, welche App du als Anfänger wirklich brauchst.
+Eine Aktien-App ist eine App, mit der du Aktien kaufst, Kurse beobachtest oder die Börse lernst. Diese drei Arten lösen sehr verschiedene Aufgaben. So findest du heraus, welche App du als Anfänger wirklich brauchst.
 
 Wer im App Store „Aktien-App“ oder „Börsen-App“ sucht, bekommt eine bunte Mischung: Broker, Kurs-Apps, Nachrichten und Lern-Apps. Sie lösen völlig verschiedene Aufgaben. Wer das nicht auseinanderhält, lädt schnell die falsche App, und im schlimmsten Fall handelt er, bevor er versteht, was er tut.
 
@@ -375,6 +391,16 @@ Mit Watchlists und Kurs-Alarmen behältst du Aktien und ETFs im Blick, Nachricht
 
 Lern-Apps erklären, was hinter Kursen, Charts und Kennzahlen steckt, und lassen dich üben, ohne Geld zu riskieren. Eine gute Lern-App hat kurze Lektionen, Quizfragen mit Erklärungen und Chart-Training. Worauf du genau achten solltest, steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html).
 
+### Aktien-App mit Spielgeld
+
+Wer erst einmal ohne echtes Geld handeln will, hat drei Möglichkeiten:
+
+- **Musterdepot in einer Kurs-App:** Du kaufst mit virtuellem Geld zu aktuellen Kursen und siehst, wie sich dein Depot entwickelt. Das bieten zum Beispiel die Apps von onvista und finanzen.net.
+- **Börsenspiel-App:** Planspiel Börse und VR-Börsenspiel sind Wettbewerbe mit 50.000 € Spielgeld, festem Zeitraum und Zugangscode. Der Simulator von Best Brokers startet mit 25.000 € Spielgeld. Alle Angebote mit Terminen vergleicht der Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+- **Demokonto beim Broker:** Viele Broker bieten ein Demokonto, mit dem du Orders ausprobierst, bevor echtes Geld fließt.
+
+Spielgeld zeigt dir, wie eine Order abläuft, aber nicht, warum ein Kurs steigt oder fällt. Dafür brauchst du Erklärungen. Ohne App und ohne Anmeldung kannst du im Browser das Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) oder das [Börsen-Quiz](https://fotiadisapps.de/InQuestly/quiz.html) ausprobieren.
+
 ### Die richtige Reihenfolge für Anfänger
 
 1. **Grundlagen lernen:** Was sind Aktien, ETFs, Risiko und Kosten? Zum Beispiel mit einer Lern-App oder dem Artikel [Börse lernen in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
@@ -398,11 +424,13 @@ InQuestly ist eine Lern-App, kein Broker: Du kannst darin nichts kaufen oder ver
 
 **Ist eine Aktien-App sicher?** Bei regulierten Brokern bleiben Wertpapiere im Depot dein Eigentum. Guthaben, die als Einlage bei einer Bank liegen, schützt die gesetzliche Einlagensicherung bis 100.000 € je Kunde und Bank; Geld in Geldmarktfonds ist davon nicht gedeckt. Vor Kursverlusten schützt das nicht.
 
+**Gibt es eine Aktien-App mit Spielgeld?** Ja. Musterdepots in Kurs-Apps, Börsenspiel-Apps wie Planspiel Börse oder VR-Börsenspiel und Demokonten bei Brokern arbeiten mit virtuellem Geld. Echtes Geld riskierst du dabei nicht.
+
 **Kann ich mit einer App ohne Geld Aktien üben?** Ja. Lern-Apps, Börsenspiele und Simulatoren funktionieren ohne echtes Geld. Mehr dazu im Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 **Brauche ich für InQuestly ein Depot?** Nein. InQuestly ist kein Broker. Du lernst und übst ohne Depot und ohne echtes Geld.
 
-Quellen: Verbraucherzentrale, Risiko und Einlagensicherung: Fragen und Antworten zur Geldanlage, Stand 27. Februar 2026
+Quellen: Verbraucherzentrale, Risiko und Einlagensicherung: Fragen und Antworten zur Geldanlage, Stand 27. Februar 2026; Planspiel Börse der Sparkassen (planspiel-boerse.de) und VR-Börsenspiel (info.vr-boersenspiel.de): Spielgeld je 50.000 €, abgerufen am 21. Dezember 2026; Best Brokers Börsenspiel, Eintrag im deutschen App Store: 25.000 € Spielgeld, abgerufen am 21. Dezember 2026
 
 ## Börse lernen App: So findest du die richtige Lern-App
 
@@ -475,12 +503,12 @@ Wer erst testen will, wie viel er schon weiß, kann das [Börsen-Quiz im Browser
 
 **Gibt es InQuestly auch für Android?** Derzeit gibt es InQuestly nur für das iPhone.
 
-## Bulle und Bär: Was die Begriffe an der Börse bedeuten
+## Bärisch, bullisch, Bulle und Bär: Was heißt das?
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html
-Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 25. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
 
-Der Bulle steht für steigende, der Bär für fallende Kurse. Was die Begriffe genau bedeuten, ab wann man von einem Bärenmarkt spricht und warum die Bilder so gut passen.
+Bärisch heißt an der Börse, dass jemand mit fallenden Kursen rechnet, bullisch, dass er steigende erwartet. Dafür stehen der Bär und der Bulle. Hier liest du, ab wann man von einem Bärenmarkt spricht und warum die Bilder so gut passen.
 
 Kaum ein Börsenbegriff ist so bekannt wie **Bulle und Bär**. Der Bulle steht für steigende Kurse und Zuversicht, der Bär für fallende Kurse und Vorsicht. Eine beliebte Eselsbrücke: Der Bulle stößt mit seinen Hörnern nach oben, der Bär schlägt mit seinen Tatzen nach unten.
 
@@ -535,6 +563,8 @@ Vor der Frankfurter Wertpapierbörse stehen Bulle und Bär als Bronzefiguren. Si
 Im Gratis-Spiel „Bulle oder Bär?“ in InQuestly siehst du eine Formation oder ein Kerzenmuster und wischst: bullisch oder bärisch? Nach jeder Runde folgt die Erklärung, warum. So trainierst du den Blick für Charts, ohne echtes Geld. Mehr über spielerisches Lernen steht im Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
 ### Häufige Fragen
+
+**Was heißt bärisch und bullisch an der Börse?** Bärisch heißt, dass jemand mit fallenden Kursen rechnet, bullisch, dass er steigende erwartet. Auf Englisch sagt man bearish und bullish. Beides beschreibt eine Erwartung, keine Gewissheit.
 
 **Was bedeutet Bulle an der Börse?** Der Bulle steht für steigende Kurse und optimistische Anleger. Wer bullish ist, erwartet steigende Preise.
 
@@ -855,12 +885,61 @@ In InQuestly erklärt die Lektion „Wie funktioniert die Börse?“ im Gratis-K
 
 Quellen: Deutsche Börse, Handelszeiten auf Xetra (live.deutsche-boerse.com, abgerufen Dezember 2026); Deutsche Börse, Handelsplätze: Anteil von Xetra am Aktienhandel an deutschen Börsen (abgerufen Dezember 2026); Senatsverwaltung für Wirtschaft Berlin, Börsenaufsicht: Tradegate Exchange und Börse Berlin; Europäische Union, Änderung der Zentralverwahrer-Verordnung (CSDR): Abwicklung nach einem Handelstag (T+1) ab 11. Oktober 2027
 
+## Börsen-Wissenstest: 30 Fragen in drei Stufen
+
+Adresse: https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html
+Rubrik: Einstieg. Veröffentlicht am 29. Dezember 2026.
+
+Der Börsen-Wissenstest prüft mit 30 Fragen in drei Stufen, wie gut du die Grundlagen von Aktien, ETFs, Charts und Risiko kennst. Nach jeder Antwort siehst du die Erklärung, am Ende eine Ergebniskarte zum Teilen.
+
+Der Test läuft direkt hier im Browser, ohne Anmeldung und ohne dass etwas gespeichert wird. Wähle eine Stufe oder spiel alle 30 Fragen am Stück. Jede Erklärung verlinkt auf einen passenden Artikel oder einen Eintrag im [Börsenlexikon](https://fotiadisapps.de/InQuestly/blog/lexikon.html), damit du Lücken gleich schließen kannst.
+
+### So funktioniert der Test
+
+- **Stufe 1: Einstieg.** Grundbegriffe wie Aktie, ETF, Dividende, Depot und Sparplan.
+- **Stufe 2: Fortgeschritten.** Kerzenchart, Unterstützung, Spread, Orderarten, Kosten und Kennzahlen.
+- **Stufe 3: Profi.** Verlust-Mathematik, Indikatoren, Chance und Risiko, Positionsgröße und Hebel.
+
+Die Antworten werden bei jedem Durchgang neu gemischt. Am Ende siehst du deine Punkte und bekommst eine Ergebniskarte als Bild. Unterstützt dein Browser das Teilen, öffnet sich das Teilen-Menü, sonst wird das Bild als Datei gespeichert.
+
+### Was der Test abfragt
+
+Alle Fragen betreffen Grundlagen, die lange gültig bleiben: keine aktuellen Kurse, keine Steuersätze und keine Tipps zu einzelnen Aktien. Wer eine Stufe nicht schafft, findet die Themen in diesen Artikeln:
+
+- Stufe 1: [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html), [Was ist ein ETF?](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html) und [Zinseszins einfach erklärt](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html)
+- Stufe 2: [Kerzenchart lesen](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html), [Unterstützung und Widerstand](https://fotiadisapps.de/InQuestly/blog/unterstuetzung-widerstand.html) und [KGV einfach erklärt](https://fotiadisapps.de/InQuestly/blog/kgv-einfach-erklaert.html)
+- Stufe 3: [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html), [Positionsgröße berechnen](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html), [RSI](https://fotiadisapps.de/InQuestly/blog/rsi-einfach-erklaert.html) und [MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html)
+
+Manche Anbieter nennen ihre Kurse und Tests „Börsenführerschein“. Dieser Test ist ein kostenloser Selbsttest ohne Zertifikat: Er zeigt dir, wo du stehst, und führt dich zu den Erklärungen.
+
+### Weiter üben
+
+Wenn du wissen willst, ob du Kursbewegungen richtig einschätzt, spiel das [Börsen-Quiz](https://fotiadisapps.de/InQuestly/quiz.html) mit fünf echten Börsenmomenten oder das Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/). Beide laufen ohne Anmeldung im Browser. Den Lernweg für Charts zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
+
+In InQuestly lernst du die Grundlagen in Lektionen von rund fünf Minuten mit Lernkarten und Quiz. Vier Kurse sind gratis, darunter „Investieren 101“ und „Charttechnik & Muster“.
+
+### Häufige Fragen
+
+**Wie viele Fragen hat der Börsen-Wissenstest?** 30 Fragen in drei Stufen mit je 10 Fragen: Einstieg, Fortgeschritten und Profi. Du kannst eine Stufe einzeln spielen oder alle 30 am Stück.
+
+**Ist der Test kostenlos?** Ja. Er läuft im Browser, ohne Anmeldung und ohne E-Mail-Adresse. Deine Antworten werden nicht gespeichert oder gesendet.
+
+**Bekomme ich ein Zertifikat?** Nein. Der Test ist ein Selbsttest zum Lernen. Am Ende bekommst du eine Ergebniskarte als Bild, die du teilen kannst.
+
+**Wie schwer sind die Fragen?** Stufe 1 fragt Grundbegriffe ab, Stufe 2 Charts, Orders und Kosten, Stufe 3 Risiko, Indikatoren und kleine Rechnungen. Für alle Stufen reicht Grundwissen aus den verlinkten Artikeln.
+
+**Was ist ein guter Wert im Wissenstest?** Ab 7 von 10 richtigen Antworten sitzen die Grundlagen einer Stufe gut. Wichtiger als die Punkte sind die Erklärungen zu den falschen Antworten.
+
+**Kann ich den Test mehrmals machen?** Ja, so oft du willst. Die Antworten werden bei jedem Durchgang neu gemischt.
+
+**Ersetzt der Test eine Anlageberatung?** Nein. Er prüft Wissen über Begriffe und Zusammenhänge und gibt keine Empfehlungen für Käufe oder Verkäufe.
+
 ## Investieren lernen: Der Fahrplan für Einsteiger
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html
-Rubrik: Geldanlage. Veröffentlicht am 24. November 2026, aktualisiert am 12. Dezember 2026.
+Rubrik: Geldanlage. Veröffentlicht am 24. November 2026, aktualisiert am 29. Dezember 2026.
 
-Investieren ist kein Glücksspiel, sondern Handwerk. Dieser Fahrplan zeigt, in welcher Reihenfolge du die wichtigsten Grundlagen lernst.
+Investieren lernen heißt, Schritt für Schritt zu verstehen, wie du Geld langfristig anlegst: vom Notgroschen über ETF und Sparplan bis zu Kosten und Steuern. Dieser Fahrplan zeigt die Reihenfolge in acht Schritten.
 
 Investieren heißt, Geld heute einzusetzen, damit es später mehr wert sein kann. Das klingt einfach, scheitert aber oft an der Reihenfolge: Viele kaufen die erste Aktie, bevor sie wissen, wie viel Risiko sie tragen können. Dieser Fahrplan sortiert die Grundlagen so, wie man sie am besten lernt.
 
@@ -888,7 +967,7 @@ Auch Welt-ETFs haben Schwerpunkte. Der MSCI World enthält nur Industrieländer 
 
 Mit einem **Sparplan** investierst du regelmäßig einen festen Betrag, zum Beispiel monatlich. Du musst nicht den richtigen Zeitpunkt abpassen, und bei niedrigen Kursen kaufst du automatisch mehr Anteile.
 
-Die eigentliche Kraft liegt im **Zinseszins**: Erträge werfen selbst wieder Erträge ab. Formel und 72er-Regel erklärt der Artikel [Zinseszins einfach erklärt](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html). Ein vereinfachtes Beispiel mit 100 € im Monat und angenommenen 7 % pro Jahr, vor Kosten und Steuern (gerechnet mit monatlicher Verzinsung von 7 % ÷ 12, Einzahlung jeweils am Monatsende):
+Die eigentliche Kraft liegt im **Zinseszins**: Erträge werfen selbst wieder Erträge ab. Formel und 72er-Regel erklärt der Artikel [Zinseszins einfach erklärt](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html), eigene Zahlen rechnest du mit dem [Zinseszinsrechner und Sparplanrechner](https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html) durch. Ein vereinfachtes Beispiel mit 100 € im Monat und angenommenen 7 % pro Jahr, vor Kosten und Steuern (gerechnet mit monatlicher Verzinsung von 7 % ÷ 12, Einzahlung jeweils am Monatsende):
 
 | Laufzeit | Eingezahlt | Depotwert (gerundet) |
 |---|---|---|
@@ -931,12 +1010,12 @@ Wie du Schritt für Schritt startest, vom Kassensturz über den Notgroschen bis 
 
 **Wann ist der beste Zeitpunkt zum Einstieg?** Niemand kann ihn zuverlässig vorhersagen. Ein Sparplan nimmt dir die Entscheidung ab, weil du regelmäßig zu unterschiedlichen Kursen kaufst.
 
-## Was ist der DAX? Einfach erklärt für Einsteiger
+## Was ist der DAX 40? Der Aktienindex einfach erklärt
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html
-Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 12. Dezember 2026.
+Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
 
-Jeden Abend in den Nachrichten: „Der DAX schloss mit einem Plus von 0,8 Prozent.“ Was dahintersteckt, wie der Index berechnet wird und was er nicht zeigt.
+Der DAX ist der wichtigste deutsche Aktienindex: eine Zahl für die Kursentwicklung der 40 größten Unternehmen an der Frankfurter Börse. Was dahintersteckt, wie er berechnet wird und was er nicht zeigt.
 
 Der **DAX** (Deutscher Aktienindex) ist der wichtigste Aktienindex Deutschlands. Er bündelt die Kursentwicklung der **40 größten Unternehmen**, die an der Frankfurter Wertpapierbörse gelistet sind, in einer einzigen Zahl. Steigt der DAX um 1 %, haben diese 40 Aktien im Schnitt um 1 % zugelegt, gewichtet nach ihrer Größe. Grundbegriffe wie Aktie, Index und Order erklärt der Artikel [Börse lernen in 7 Schritten](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
@@ -986,6 +1065,12 @@ In InQuestly erklären die Gratis-Kurse „Börsen-Basics“ und „Investieren 
 
 ### Häufige Fragen
 
+**Was ist der DAX 40?** Der DAX 40 ist der DAX, der wichtigste deutsche Aktienindex. Seit dem 20. September 2021 umfasst er 40 statt 30 Unternehmen, daher sprechen viele vom DAX 40.
+
+**Wofür steht die Abkürzung DAX?** DAX steht für Deutscher Aktienindex.
+
+**Wann wurde der DAX gegründet?** Der DAX startete am 1. Juli 1988 mit 1.163,52 Punkten. Als Basis gilt ein Stand von 1.000 Punkten am 30. Dezember 1987.
+
 **Wie viele Unternehmen sind im DAX?** Seit dem 20. September 2021 sind es 40. Vorher bestand der DAX 33 Jahre lang aus 30 Unternehmen.
 
 **Wann wird der DAX berechnet?** An jedem Börsentag sekündlich von 9:00 bis 17:30 Uhr auf Basis der Kurse im elektronischen Handelssystem Xetra.
@@ -1002,10 +1087,10 @@ In InQuestly erklären die Gratis-Kurse „Börsen-Basics“ und „Investieren 
 
 Quellen: Deutsche Börse und STOXX (Indexanbieter), Leitfaden zu den DAX-Indizes: Start am 1. Juli 1988, Erweiterung auf 40 Werte am 20. September 2021, Kappungsgrenze von 15 % je Unternehmen seit März 2024 (vierteljährlich angewendet); Deutsche Börse, „Fakten aus gut 35 Jahren DAX“: Basis 1.000 Punkte am 30. Dezember 1987, erster Stand am 1. Juli 1988 bei 1.163,52 Punkten (abgerufen am 12. Dezember 2026)
 
-## Was ist ein ETF? Einfach erklärt für Anfänger
+## Was ist ein ETF und wie funktioniert er?
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html
-Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 21. Dezember 2026.
+Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
 
 Ein ETF ist ein Fonds, den du wie eine Aktie an der Börse kaufst. Die meisten ETFs bilden einen Index nach: Mit einem Anteil bist du an vielen Unternehmen beteiligt. Vor Kursverlusten schützt das nicht.
 
@@ -1103,7 +1188,7 @@ Mit einem Sparplan kaufst du regelmäßig für einen festen Betrag ETF-Anteile, 
 | 3 | 12 € | 50 € | 4,17 |
 | Summe | | 150 € | 15,42 |
 
-Du hast im Schnitt 9,73 € pro Anteil bezahlt, obwohl der durchschnittliche Kurs bei 10 € lag. Dieser Durchschnittskosten-Effekt ist kein garantierter Vorteil. Er nimmt dir aber die Frage nach dem richtigen Zeitpunkt ab. Wie sich ein Sparplan über Jahre entwickeln kann, zeigt der Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
+Du hast im Schnitt 9,73 € pro Anteil bezahlt, obwohl der durchschnittliche Kurs bei 10 € lag. Dieser Durchschnittskosten-Effekt ist kein garantierter Vorteil. Er nimmt dir aber die Frage nach dem richtigen Zeitpunkt ab. Wie sich ein Sparplan über Jahre entwickeln kann, zeigt der Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html). Mit eigenen Zahlen rechnest du das im [Zinseszinsrechner und Sparplanrechner](https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html) nach.
 
 ### Thesaurierend oder ausschüttend?
 
@@ -1128,6 +1213,8 @@ Was vor dem ersten ETF-Sparplan kommt, etwa der Notgroschen und eine Sparrate, d
 ### Häufige Fragen
 
 **Was bedeutet die Abkürzung ETF?** ETF steht für Exchange Traded Fund, auf Deutsch börsengehandelter Fonds. Gemeint ist ein Fonds, den du wie eine Aktie an der Börse kaufst und der meist einen Index nachbildet.
+
+**Wie funktioniert ein ETF?** Ein ETF bildet einen Index nach: Meist kauft er dessen Aktien in passender Gewichtung, manchmal bildet er ihn über ein Tauschgeschäft (Swap) nach. Steigt der Index, steigt der ETF, fällt der Index, fällt auch der ETF. Kaufen und verkaufen kannst du ihn wie eine Aktie über deinen Broker.
 
 **Welcher ETF ist gut für Anfänger?** Das hängt von deinen Zielen, den Kosten und deiner Risikobereitschaft ab. Welt-ETFs verteilen das Geld auf viele Länder und Branchen, Themen-ETFs setzen auf einen Bereich. Das hier ist keine Anlageberatung.
 
@@ -1377,9 +1464,9 @@ Quellen: Aktiengesetz § 58 Abs. 4: Die Dividende ist am dritten Geschäftstag n
 ## Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html
-Rubrik: Geldanlage. Veröffentlicht am 1. Dezember 2026, aktualisiert am 12. Dezember 2026.
+Rubrik: Geldanlage. Veröffentlicht am 1. Dezember 2026, aktualisiert am 29. Dezember 2026.
 
-Beim Zinseszins bringen Erträge selbst wieder Erträge. Am Anfang merkt man davon wenig, über Jahrzehnte macht er den größten Unterschied. Mit Formel, Tabellen und Rechenbeispielen.
+Zinseszins heißt, dass Erträge selbst wieder Erträge bringen, weil sie angelegt bleiben. Am Anfang merkt man davon wenig, über Jahrzehnte macht er den größten Unterschied. Mit Formel, Rechner, Tabellen und Rechenbeispielen.
 
 Den **Zinseszins** gibt es, wenn du Zinsen nicht abhebst, sondern angelegt lässt. Im nächsten Jahr bekommst du dann Zinsen auf dein Startkapital und zusätzlich auf die Zinsen aus dem Vorjahr. Dein Geld wächst dadurch nicht gleichmäßig, sondern jedes Jahr ein bisschen schneller.
 
@@ -1414,6 +1501,10 @@ Nach 30 Jahren liegt der Unterschied bei über 45.000 €, also bei mehr als dem
 Den Zinssatz setzt du als Dezimalzahl ein, 7 % also als 0,07. Für das Beispiel oben gilt 10.000 € × 1,07^10 = 19.671,51 €. „Hoch 10“ heißt: zehnmal mit 1,07 malnehmen. Jede Tabellenkalkulation rechnet das mit der Formel =10000*1,07^10.
 
 Wie oft die Zinsen gutgeschrieben werden, spielt eine kleinere Rolle. Werden die 7 % monatlich anteilig verzinst, werden aus 10.000 € in zehn Jahren 20.097 € statt 19.672 €.
+
+### Zinseszins berechnen: der Rechner
+
+Trag deine eigenen Zahlen ein. Voreingestellt ist das Beispiel von oben: 10.000 €, 7 % pro Jahr, 10 Jahre, jährliche Verzinsung. Mit monatlicher Sparrate, Kosten, Inflation und Tabelle für jedes Jahr rechnet der [Zinseszinsrechner und Sparplanrechner](https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html).
 
 ### Die 72er-Regel
 
@@ -1460,16 +1551,111 @@ Die Lektion „Zinseszins & Sparplan“ gehört zum kostenlosen Kurs „Investie
 
 **Wie berechnet man den Zinseszins?** Endkapital = Startkapital × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €.
 
+**Ab wann ist der Zinseszinseffekt spürbar?** Von Anfang an, aber zuerst kaum. Bei 10.000 € und 7 % pro Jahr bringt der Zinseszins nach zwei Jahren 49 € mehr als der einfache Zins, nach 10 Jahren 2.672 € und nach 30 Jahren über 45.000 €. Je länger das Geld liegt, desto stärker wirkt er.
+
+**Gibt es einen Zinseszinsrechner?** Ja, oben auf dieser Seite und ausführlicher als [Zinseszinsrechner und Sparplanrechner](https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html) mit Sparrate, Kosten, Inflation und Tabelle. Beide rechnen direkt in deinem Browser und speichern nichts.
+
 **Was ist die 72er-Regel?** Eine Faustregel für die Verdopplungszeit: 72 geteilt durch den Zinssatz in Prozent. Bei 6 % verdoppelt sich Geld also in etwa 12 Jahren.
 
 **Gibt es den Zinseszins auch bei Aktien und ETFs?** Streng genommen gibt es dort keine Zinsen. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden im Depot bleiben. Eine bestimmte Rendite ist dabei nicht garantiert.
 
 **Wann lohnt sich der Zinseszins am meisten?** Je früher du anfängst, desto stärker wirkt er. Kleine Beträge über lange Zeit bringen oft mehr als große Beträge über kurze Zeit.
 
+## Zinseszinsrechner und Sparplanrechner: Endwert, Zinsen und Tabelle
+
+Adresse: https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html
+Rubrik: Geldanlage. Veröffentlicht am 29. Dezember 2026.
+
+Ein Zinseszinsrechner zeigt, wie viel aus einem Startbetrag und einer monatlichen Rate über die Jahre werden kann, wenn die Erträge angelegt bleiben. Trag deine Zahlen ein und sieh Endwert, Einzahlungen und Zinsen auf einen Blick.
+
+Der Rechner rechnet mit einer festen Rendite pro Jahr. Das ist eine Annahme, keine Vorhersage: Echte Anlagen schwanken, und einzelne Jahre können deutlich im Minus liegen. Nutze ihn deshalb, um Szenarien zu vergleichen, etwa 3 %, 5 % und 7 %.
+
+### So benutzt du den Rechner
+
+1. **Startbetrag:** Geld, das du heute einmal anlegst. Ohne Startbetrag trägst du 0 ein.
+2. **Monatliche Rate:** dein Sparplan. Der Rechner nimmt an, dass die Rate am Ende jedes Monats eingeht.
+3. **Rendite pro Jahr:** deine Annahme, zum Beispiel für einen Zinssatz oder einen breiten Aktienindex.
+4. **Laufzeit:** wie viele Jahre das Geld liegen bleibt.
+5. **Kosten und Inflation (optional):** Kosten werden von der Rendite abgezogen. Mit Inflation siehst du zusätzlich, was der Endwert in heutigem Geld wert ist.
+
+Darunter zeigt dir die Kurve, wie Wert und Einzahlungen auseinanderlaufen. Die Tabelle listet jedes Jahr einzeln auf.
+
+### Drei Beispiele zum Nachrechnen
+
+Alle Beispiele vor Steuern, gerundet auf ganze Euro:
+
+- **10.000 € einmal, 7 %, 10 Jahre, jährlich verzinst:** eingezahlt 10.000 €, Endwert 19.672 €, davon 9.672 € Zinsen.
+- **100 € im Monat, 7 %, 30 Jahre, monatlich verzinst:** eingezahlt 36.000 €, Endwert 121.997 €, davon 85.997 € Zinsen und Erträge.
+- **5.000 € plus 200 € im Monat, 6 %, 25 Jahre, 0,3 % Kosten:** eingezahlt 65.000 €, Endwert 153.092 €, davon 88.092 € Zinsen und Erträge.
+
+Im dritten Beispiel ist auch die Inflation interessant: Bei 2 % pro Jahr entsprechen die 153.092 € nach 25 Jahren etwa 93.314 € in heutigem Geld. Trag die Werte oben ein, dann siehst du dieselben Zahlen.
+
+### Was Kosten über 30 Jahre ausmachen
+
+Kosten wirken wie eine geringere Rendite, Jahr für Jahr. Beim Sparplan mit 100 € im Monat, 7 % und 30 Jahren zeigt der Rechner:
+
+| Kosten pro Jahr | Endwert | Minus durch Kosten |
+|---|---|---|
+| 0 % | 121.997 € | – |
+| 0,2 % | 117.290 € | 4.707 € |
+| 1,5 % | 91.361 € | 30.636 € |
+
+1,5 % Kosten pro Jahr kosten hier also rund ein Viertel des Endwerts. Was die laufenden Kosten (TER) bei ETFs bedeuten, erklärt der Artikel [Was ist ein ETF?](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html).
+
+### Die Formeln hinter dem Rechner
+
+Für einen **Einmalbetrag** gilt die Zinseszinsformel:
+
+**Endwert = Startbetrag × (1 + r)^n**
+
+Dabei ist r die Rendite pro Jahr als Dezimalzahl (7 % = 0,07) und n die Zahl der Jahre. Für 10.000 € mit 7 % über 10 Jahre: 10.000 × 1,07^10 = 19.671,51 €.
+
+Für einen **Sparplan** mit monatlicher Verzinsung und Raten am Monatsende gilt:
+
+**Endwert = Rate × ((1 + r/12)^(12 × n) − 1) ÷ (r/12)**
+
+Für 100 € im Monat, 7 % und 30 Jahre ergibt das 121.997,10 €. Hast du Startbetrag und Rate, rechnet der Rechner beide Teile zusammen. Wie der Zinseszins entsteht und was die 72er-Regel ist, steht im Artikel [Zinseszins einfach erklärt](https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html).
+
+### Monatlich oder jährlich verzinst?
+
+Bei monatlicher Verzinsung gibt es jeden Monat ein Zwölftel der Jahresrendite, und die Erträge arbeiten sofort mit. Das bringt etwas mehr: Aus 10.000 € werden mit 7 % in zehn Jahren 20.097 € statt 19.672 € bei jährlicher Verzinsung. Bei Aktien und ETFs gibt es keine feste Gutschrift. Hier ist die Einstellung nur ein Modell, wie sich Kursgewinne und Dividenden über das Jahr verteilen.
+
+### Was der Rechner nicht weiß
+
+- **Schwankungen:** Er rechnet jedes Jahr mit derselben Rendite. Ein Börsenjahr mit minus 20 % kommt darin nicht vor, in der Wirklichkeit schon.
+- **Steuern:** Kapitalerträge über dem Sparerpauschbetrag von 1.000 € pro Jahr (2.000 € bei Zusammenveranlagung) kosten 25 % Abgeltungsteuer, dazu Solidaritätszuschlag und gegebenenfalls Kirchensteuer.
+- **Deine Zukunft:** Raten ändern sich, manchmal brauchst du Geld früher. Rechne lieber mit mehreren Szenarien als mit einem Wunschwert.
+
+Bevor du einen Sparplan startest, sollten Notgroschen und Ziel stehen. Den Fahrplan dazu findest du im Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
+
+> Der Rechner läuft nur in deinem Browser. Deine Eingaben werden nicht gesendet und nicht gespeichert.
+
+### Sparplan und Zinseszins in InQuestly lernen
+
+Die Lektion „Zinseszins & Sparplan“ gehört zum kostenlosen Kurs „Investieren 101“ in InQuestly. In rund fünf Minuten siehst du mit Lernkarten und Quiz, wie Sparrate, Zeit und Rendite zusammenwirken.
+
+### Häufige Fragen
+
+**Wie berechne ich den Zinseszins?** Endwert = Startbetrag × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % pro Jahr in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €.
+
+**Wie viel bringt ein Sparplan mit 100 € im Monat?** Das hängt von der Rendite ab. Bei angenommenen 7 % pro Jahr werden aus 36.000 € Einzahlungen in 30 Jahren rund 122.000 €, vor Kosten und Steuern. Garantiert ist diese Rendite nicht.
+
+**Was ist besser, Sparplan oder Einmalanlage?** Rechnerisch arbeitet ein Betrag, der früher angelegt ist, länger mit. Ein Sparplan verteilt den Einstieg dafür auf viele Zeitpunkte und passt zu Geld, das du jeden Monat übrig hast. Was für dich passt, ist keine Rechenfrage allein. Das hier ist keine Anlageberatung.
+
+**Ab wann ist der Zinseszinseffekt spürbar?** Er wirkt ab dem zweiten Jahr, fällt aber erst nach vielen Jahren deutlich ins Gewicht. Beim Sparplan mit 100 € im Monat und 7 % sind nach 10 Jahren 12.000 € eingezahlt und rund 17.300 € angespart, nach 30 Jahren 36.000 € eingezahlt und rund 122.000 € angespart.
+
+**Gibt es den Zinseszins auch bei ETFs?** Zinsen im engeren Sinn gibt es bei ETFs nicht. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden angelegt bleiben, zum Beispiel bei einem thesaurierenden ETF. Eine feste Rendite gibt es dabei nicht.
+
+**Rechnet der Rechner mit Steuern?** Nein. Alle Werte sind vor Steuern. Wie viel Steuer anfällt, hängt unter anderem vom Sparerpauschbetrag und vom Produkt ab.
+
+**Werden meine Eingaben gespeichert?** Nein. Der Rechner läuft vollständig in deinem Browser, ohne Konto und ohne Tracking.
+
+Quellen: Rechenweg: Zinseszinsformel und Endwert einer Rate am Monatsende, alle Beispiele selbst gerechnet und mit einer zweiten, unabhängigen Rechnung geprüft; Einkommensteuergesetz, § 20 Absatz 9 (Sparerpauschbetrag 1.000 € bzw. 2.000 €) und § 32d (Abgeltungsteuer 25 %)
+
 ## Chartmuster erkennen: Die 7 wichtigsten Formationen einfach erklärt
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/chartmuster.html
-Rubrik: Charttechnik. Veröffentlicht am 24. November 2026, aktualisiert am 14. Dezember 2026.
+Rubrik: Charttechnik. Veröffentlicht am 24. November 2026, aktualisiert am 29. Dezember 2026.
 
 Wer Charts liest, sieht immer wieder dieselben Formen. Diese sieben Chartmuster kennt jeder Profi, und so erkennst du, ob sie wirklich gelten. Dazu eine Übersicht über 60 weitere Formationen.
 
@@ -1488,6 +1674,8 @@ Wer Charts liest, sieht immer wieder dieselben Formen. Diese sieben Chartmuster 
 | Wimpel | Fortsetzung | kurze, spitz zulaufende Pause |
 | Dreiecke und Keile | meist Fortsetzung | Ausbruch nach einer Verengung |
 | Rechteck | meist Fortsetzung | Seitwärtsphase mit klaren Grenzen |
+
+Alle sieben Muster gibt es auch als [kostenlosen Spickzettel (PDF)](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html) zum Ausdrucken, zusammen mit den wichtigsten Kerzenmustern.
 
 ### 1. Schulter-Kopf-Schulter
 
@@ -1644,9 +1832,11 @@ Manche Ausbrüche aus Formationen beginnen mit einer [Kurslücke](https://fotiad
 
 ### Chartmuster üben
 
-Muster prägen sich am besten ein, wenn du sie immer wieder in Charts suchst. In InQuestly erklären die Gratis-Lektionen „Umkehrformationen“ und „Fortsetzungsmuster“ die Muster 1, 2, 4 und 6. Dreifach-Top, Wimpel und Rechteck gehören zum Kurs „Formationen für Fortgeschrittene“ mit InQuestly Pro. Im Gratis-Trainer „Muster-Detektiv“ übst du anschließend, Formationen in Charts zu erkennen. Wie aus Muster, Stop und Positionsgröße ein Trading-Plan wird, zeigt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
+Muster prägen sich am besten ein, wenn du sie immer wieder in Charts suchst. In InQuestly erklären die Gratis-Lektionen „Umkehrformationen“ und „Fortsetzungsmuster“ die Muster 1, 2, 4 und 6. Dreifach-Top, Wimpel und Rechteck gehören zum Kurs „Formationen für Fortgeschrittene“ mit InQuestly Pro. Im Gratis-Trainer „Muster-Detektiv“ übst du anschließend, Formationen in Charts zu erkennen. Wie aus Muster, Stop und Positionsgröße ein Trading-Plan wird, zeigt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html). Den ganzen Lernweg von der ersten Kerze bis zum Risiko zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
 
 ### Häufige Fragen
+
+**Gibt es eine Chartmuster-Übersicht als PDF?** Ja. Der [Spickzettel](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html) zeigt die sieben Muster dieser Seite und die acht wichtigsten Kerzenmuster auf zwei Seiten A4, kostenlos und ohne E-Mail-Adresse.
 
 **Wie erkenne ich Chartmuster?** Zuerst den Trend davor bestimmen, dann die Zonen einzeichnen und auf die Bestätigung warten: Erst ein Schlusskurs jenseits der entscheidenden Linie, am besten mit höherem Volumen, macht aus einer Form ein gültiges Muster.
 
@@ -1725,7 +1915,7 @@ Die Lektion „Kurslücken (Gaps)“ in InQuestly zeigt die vier Typen im Überb
 ## Kerzenmuster für Anfänger: Die 8 wichtigsten Candlesticks
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html
-Rubrik: Charttechnik. Veröffentlicht am 25. November 2026, aktualisiert am 14. Dezember 2026.
+Rubrik: Charttechnik. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
 
 Eine einzelne Kerze erzählt, wie ein Handelstag verlief. Wer die wichtigsten Kerzenmuster kennt, erkennt Stimmungswechsel früher. Mit Bildern aus der App und einer Übersicht aller 34 Muster.
 
@@ -1753,6 +1943,8 @@ Schritt für Schritt mit Beispiel erklärt der Artikel [Kerzenchart lesen](https
 | Morgenstern | 3 | bullisch | nach einem Abwärtstrend |
 | Abendstern | 3 | bärisch | nach einem Aufwärtstrend |
 | Drei weiße Soldaten / drei schwarze Krähen | 3 | starke Bewegung | als Umkehr oder Bestätigung |
+
+Alle acht Muster gibt es auch als [kostenlosen Spickzettel (PDF)](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html) zum Ausdrucken, zusammen mit den wichtigsten Chartmustern.
 
 ### 1. Hammer
 
@@ -1843,9 +2035,11 @@ Kerzenmuster zeigen die Stimmung weniger Tage, Chartmuster wie Schulter-Kopf-Sch
 
 ### Kerzenmuster üben
 
-Muster prägen sich ein, wenn du sie oft siehst. In InQuestly erklärt die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster den Aufbau einer Kerze. Alle hier gezeigten Muster behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Im Gratis-Spiel „Bulle oder Bär?“ übst du Formationen und Kerzen per Wischen, mit Erklärung nach jeder Runde. Ein Kerzenmuster allein ist noch kein Plan: Was sonst dazugehört, steht im Artikel [Trading lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
+Muster prägen sich ein, wenn du sie oft siehst. In InQuestly erklärt die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster den Aufbau einer Kerze. Alle hier gezeigten Muster behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Im Gratis-Spiel „Bulle oder Bär?“ übst du Formationen und Kerzen per Wischen, mit Erklärung nach jeder Runde. Ein Kerzenmuster allein ist noch kein Plan: Was sonst dazugehört, steht im Artikel [Trading lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html). Wie die Muster in den Lernweg der Charttechnik passen, zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
 
 ### Häufige Fragen
+
+**Gibt es die Kerzenmuster als PDF?** Ja. Der [Spickzettel](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html) zeigt die acht Muster dieser Seite und die sieben wichtigsten Chartmuster auf zwei Seiten A4, kostenlos und ohne E-Mail-Adresse.
 
 **Welches Kerzenmuster ist das zuverlässigste?** Keines funktioniert für sich allein zuverlässig. Aussagekräftiger werden Muster an wichtigen Zonen, mit hohem Volumen und mit Bestätigung durch die nächste Kerze.
 
@@ -2077,7 +2271,7 @@ Quellen: Steve Nison, Japanese Candlestick Charting Techniques, New York Institu
 ## Kerzenchart lesen: So verstehst du jede Kerze
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html
-Rubrik: Charttechnik. Veröffentlicht am 27. November 2026, aktualisiert am 12. Dezember 2026.
+Rubrik: Charttechnik. Veröffentlicht am 27. November 2026, aktualisiert am 29. Dezember 2026.
 
 Kerzencharts sehen auf den ersten Blick kompliziert aus. Dabei steckt in jeder Kerze nur eine einfache Geschichte aus vier Kursen. So liest du sie in wenigen Minuten.
 
@@ -2142,7 +2336,7 @@ Wiederkehrende Formen aus einer bis drei Kerzen zeigt der Überblick [Die 8 wich
 
 ### Kerzencharts lesen üben
 
-In InQuestly gibt es dafür die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster: kurze Lernkarten mit Skizzen, danach Fragen zum Mitmachen. Im Gratis-Spiel „Bulle oder Bär?“ siehst du Kerzencharts und entscheidest per Wischen, wie es weitergeht. Die wichtigsten Muster wie Hammer, Doji oder Engulfing behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Charts sind nur einer von sieben Schritten, den ganzen Weg zeigt der Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
+In InQuestly gibt es dafür die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster: kurze Lernkarten mit Skizzen, danach Fragen zum Mitmachen. Im Gratis-Spiel „Bulle oder Bär?“ siehst du Kerzencharts und entscheidest per Wischen, wie es weitergeht. Die wichtigsten Muster wie Hammer, Doji oder Engulfing behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Charts sind nur einer von sieben Schritten, den ganzen Weg zeigt der Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html). Wie es nach dem Kerzenchart weitergeht, zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
 
 ### Häufige Fragen
 
@@ -2966,12 +3160,174 @@ In InQuestly gehört Wyckoff zum Kurs „Profi-Methoden“ in InQuestly Pro: Die
 
 Quellen: Richard D. Wyckoff: The Richard D. Wyckoff Method of Trading and Investing in Stocks (Kurs), 1931; Hank Pruden: The Three Skills of Top Trading, 2007
 
+## Chartanalyse lernen: Der Fahrplan von der ersten Kerze bis zum Risiko
+
+Adresse: https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html
+Rubrik: Charttechnik. Veröffentlicht am 29. Dezember 2026.
+
+Chartanalyse heißt, aus dem Kursverlauf Trends, wichtige Zonen und Muster abzulesen, um Wahrscheinlichkeiten einzuschätzen, nicht um die Zukunft sicher vorherzusagen. Hier findest du alle Artikel dazu in einer sinnvollen Reihenfolge.
+
+Bei der Chartanalyse zählt die Reihenfolge mehr als die Menge. Wer mit Elliott-Wellen beginnt, bevor er eine Kerze lesen kann, verliert schnell den Überblick. Arbeite die sechs Stufen deshalb von oben nach unten durch. Jede baut auf der vorigen auf, und zu jedem Artikel steht hier in ein, zwei Sätzen, was dich erwartet.
+
+### Stufe 1: Charts lesen
+
+- **[Kerzenchart lesen](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html):** Jede Kerze erzählt eine einfache Geschichte aus vier Kursen: Eröffnung, Hoch, Tief und Schluss. Hier lernst du, Körper und Dochte zu deuten.
+- **[Bulle und Bär](https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html):** Was bullisch und bärisch heißt und ab wann man von einem Bärenmarkt spricht. Diese Wörter begegnen dir in jeder Chartanalyse.
+- **[Unterstützung und Widerstand](https://fotiadisapps.de/InQuestly/blog/unterstuetzung-widerstand.html):** die wichtigsten Linien im Chart. Du lernst, sie als Zone einzuzeichnen und einen echten Ausbruch von einer Falle zu unterscheiden.
+
+### Stufe 2: Kerzenmuster
+
+- **[Kerzenmuster für Anfänger](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html):** die acht wichtigsten Candlesticks mit Bildern, dazu eine Übersicht über 34 Muster.
+- **[Hammer-Kerze](https://fotiadisapps.de/InQuestly/blog/hammer-kerze.html):** Der Hammer kann das Ende eines Abwärtstrends ankündigen, aber nur, wenn Form, Ort und Bestätigung stimmen.
+- **[Doji-Kerze](https://fotiadisapps.de/InQuestly/blog/doji-kerze.html):** Eröffnung und Schluss liegen fast gleich auf. Die vier wichtigsten Doji-Arten und wann sie zählen.
+- **[Engulfing-Kerze](https://fotiadisapps.de/InQuestly/blog/engulfing-kerze.html):** Eine Kerze verschluckt die vorherige komplett. Das zeigt, dass eine Seite die Kontrolle übernommen hat.
+- **[Shooting Star](https://fotiadisapps.de/InQuestly/blog/shooting-star-kerze.html):** die Sternschnuppe mit langem oberem Docht, ein mögliches Warnzeichen nach einem Anstieg.
+- **[Kerzenmuster als PDF](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html):** der kostenlose Spickzettel mit den wichtigsten Kerzen- und Chartmustern auf zwei Seiten A4.
+
+### Stufe 3: Chartmuster
+
+- **[Chartmuster erkennen](https://fotiadisapps.de/InQuestly/blog/chartmuster.html):** die sieben wichtigsten Formationen und wie du prüfst, ob sie wirklich gelten. Dazu eine Übersicht über mehr als 60 Muster.
+- **[Schulter-Kopf-Schulter](https://fotiadisapps.de/InQuestly/blog/schulter-kopf-schulter.html):** die bekannteste Umkehrformation, mit Nackenlinie und Kursziel.
+- **[Doppeltop und Doppelboden](https://fotiadisapps.de/InQuestly/blog/doppeltop-doppelboden.html):** zweimal am selben Hoch gescheitert, zweimal am selben Tief gehalten.
+- **[Kurslücken (Gaps)](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html):** Manchmal springt ein Kurs über Nacht. Die vier Gap-Typen verraten viel über die Stimmung.
+
+### Stufe 4: Indikatoren
+
+- **[Gleitender Durchschnitt](https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html):** glättet den Kursverlauf und macht Trends sichtbar, mit SMA, EMA und 200-Tage-Linie.
+- **[RSI](https://fotiadisapps.de/InQuestly/blog/rsi-einfach-erklaert.html):** zeigt, wie stark die Anstiege und Rückgänge zuletzt waren, und warum „überkauft“ kein Verkaufssignal ist.
+- **[MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html):** zeigt, ob der Schwung eines Kurses zu- oder abnimmt, mit Signallinie und Histogramm.
+- **[Bollinger-Bänder](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html):** ein Schlauch um den Kurs, der sich bei Unruhe weitet. Was ein Squeeze bedeutet.
+
+Fang mit einem oder zwei Indikatoren an. Viele Indikatoren gleichzeitig zeigen oft dasselbe und machen das Bild nur unübersichtlicher.
+
+### Stufe 5: Methoden für Fortgeschrittene
+
+- **[Fibonacci-Retracement](https://fotiadisapps.de/InQuestly/blog/fibonacci-retracement.html):** wie weit ein Rücksetzer im Trend typischerweise laufen kann und wie du die Level einzeichnest.
+- **[Elliott-Wellen](https://fotiadisapps.de/InQuestly/blog/elliott-wellen.html):** Trends in fünf Wellen, Korrekturen in drei. Mit den drei Regeln, die keine Zählung brechen darf.
+- **[Wyckoff-Methode](https://fotiadisapps.de/InQuestly/blog/wyckoff-methode.html):** wie große Investoren in Seitwärtsphasen kaufen und verkaufen, mit Begriffen wie Spring und UTAD.
+- **[Smart Money Concepts](https://fotiadisapps.de/InQuestly/blog/smart-money-concepts.html):** Order Block, Fair Value Gap und Liquidität, und welche alten Ideen der Charttechnik dahinterstecken.
+
+### Stufe 6: Risiko und Üben
+
+- **[Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html):** Was kannst du verlieren, was gewinnen? Diese Rechnung gehört vor jeden Trade.
+- **[Positionsgröße berechnen](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html):** Wie viel du bei einem Fehltrade verlierst, entscheidet die Positionsgröße. Die 1-Prozent-Regel mit Formel und Rechenbeispiel.
+- **[Trading üben ohne Geld](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html):** zehn Übungen mit Lösungen, von der Kerze bis zum Stop-Loss.
+- **[Kann man Aktienkurse vorhersagen?](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html):** was Prognosen leisten und wo ihre Grenzen liegen.
+- **[Daytrading: Wie viele verlieren Geld?](https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html):** die wichtigsten Zahlen von Aufsichtsbehörden und Forschern, mit Quelle.
+
+### Was Chartanalyse kann und was nicht
+
+Charts zeigen, wie sich Käufer und Verkäufer in der Vergangenheit verhalten haben. Daraus lassen sich Zonen und Muster ableiten, an denen der Kurs schon öfter reagiert hat. Eine sichere Vorhersage ist das nie: Jedes Muster kann scheitern, und Nachrichten können ein Chartbild in Minuten umwerfen. Deshalb gehören Stop, Positionsgröße und ein klarer Plan immer dazu.
+
+### Buch, PDF, YouTube oder App?
+
+- **Buch:** Tiefe und ein roter Faden. Für Kerzencharts gilt Steve Nisons „Japanese Candlestick Charting Techniques“ von 1991 als Standardwerk.
+- **PDF zum Nachschlagen:** Der [Spickzettel mit Kerzen- und Chartmustern](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html) passt neben jeden Chart.
+- **YouTube:** viele Beispiele in kurzer Zeit. Frag dich bei jedem Video, ob jemand an einer Empfehlung mitverdient.
+- **App:** Aufgaben mit sofortiger Rückmeldung. Achte darauf, dass auch falsche Antworten erklärt werden.
+
+Am besten ergänzen sich zwei Wege: einer zum Verstehen, einer zum Üben.
+
+### Chartanalyse üben in InQuestly
+
+In InQuestly erklärt der Gratis-Kurs „Charttechnik & Muster“ Kerzen und die wichtigsten Formationen in Lektionen von rund fünf Minuten. Im Gratis-Spiel „Bulle oder Bär?“ und im Muster-Detektiv übst du, Muster zu erkennen, mit Erklärung nach jeder Runde. Die Kurse zu Kerzenmustern und Indikatoren gehören zu InQuestly Pro.
+
+Ganz ohne App und ohne Anmeldung geht es im Browser: Beim Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) tippst du oder deine Gruppe, ob ein Chart steigt oder fällt, danach zeigt die Seite, wie es weiterging. Dein Grundwissen prüfst du im [Börsen-Wissenstest](https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html).
+
+### Häufige Fragen
+
+**Kann man Chartanalyse selbst lernen?** Ja. Mit Artikeln, Büchern oder einer App kannst du dir die Grundlagen selbst erarbeiten. Wichtig ist die Reihenfolge: erst Kerzen und Zonen, dann Muster und Indikatoren, zuletzt Risiko und eigene Regeln.
+
+**Wie lange dauert es, Chartanalyse zu lernen?** Die Grundlagen schaffst du in wenigen Wochen, wenn du regelmäßig übst. Bis du Muster sicher erkennst und richtig einordnest, braucht es deutlich länger und viele Beispiele.
+
+**Gibt es Chartanalyse als PDF?** Ja. Der kostenlose [Spickzettel](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html) fasst die wichtigsten Kerzen- und Chartmuster auf zwei Seiten A4 zusammen, ohne Anmeldung.
+
+**Welches Buch eignet sich zum Einstieg in die Chartanalyse?** Für Kerzencharts gilt Steve Nisons „Japanese Candlestick Charting Techniques“ (1991) als Standardwerk. Wichtiger als das eine richtige Buch ist, das Gelesene an echten Charts zu üben.
+
+**Funktioniert Chartanalyse wirklich?** Sie hilft, Zonen, Trends und Wahrscheinlichkeiten einzuschätzen. Sichere Vorhersagen liefert sie nicht. Ohne Regeln für Stop und Positionsgröße nützt auch die beste Analyse wenig.
+
+**Wie funktionieren die Kerzen beim Trading?** Jede Kerze zeigt vier Kurse eines Zeitraums: Eröffnung, Hoch, Tief und Schluss. Ein grüner Körper heißt, der Kurs schloss höher, als er eröffnete, ein roter, dass er tiefer schloss. Mehr im Artikel [Kerzenchart lesen](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html).
+
+**Kann man Trading wirklich lernen?** Das Handwerk ja: Charts lesen, Orders setzen, Risiko begrenzen. Dauerhafte Gewinne garantiert das nicht, die meisten privaten Trader verlieren Geld. Die Zahlen stehen im Artikel [Daytrading: Wie viele verlieren Geld?](https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html).
+
+Quellen: Steve Nison, Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991
+
+## Kerzenmuster als PDF: Der Spickzettel mit Kerzen- und Chartmustern
+
+Adresse: https://fotiadisapps.de/InQuestly/blog/kerzenmuster-pdf.html
+Rubrik: Charttechnik. Veröffentlicht am 29. Dezember 2026.
+
+Der Spickzettel fasst die 8 wichtigsten Kerzenmuster und die 7 wichtigsten Chartmuster auf zwei Seiten A4 zusammen, als kostenloses PDF ohne E-Mail-Adresse. Hier kannst du ihn öffnen und findest jedes Muster kurz erklärt.
+
+**[Spickzettel als PDF öffnen](https://fotiadisapps.de/InQuestly/blog/kerzenmuster-spickzettel.pdf)**: zwei Seiten A4, unter 1 MB, ohne E-Mail-Adresse und ohne Konto. Du kannst ihn ausdrucken oder auf dem Handy speichern.
+
+Seite 1 zeigt Kerzenmuster, also Signale aus einer bis drei Kerzen. Seite 2 zeigt Chartmuster, die sich über Wochen bilden. Zu jedem Muster gibt es ein Bild, das Signal, den Ort im Trend und einen Satz dazu, worauf du achten musst.
+
+### Seite 1: die 8 wichtigsten Kerzenmuster
+
+- **Hammer:** kleiner Körper oben, langer unterer Docht. Nach einem Abwärtstrend ein mögliches Wendesignal, bestätigt durch eine steigende Kerze danach.
+- **Sternschnuppe:** das Gegenstück mit langem oberem Docht. Nach einem Aufwärtstrend ein Warnsignal.
+- **Doji, Libelle und Grabstein:** Eröffnung und Schluss fast gleich. Das zeigt Unentschlossenheit, an Wendepunkten oft ein frühes Zeichen.
+- **Engulfing:** Die zweite Kerze verschluckt den Körper der ersten. Eine Seite übernimmt die Kontrolle.
+- **Harami:** Die kleine zweite Kerze liegt im Körper der ersten. Schwächer als ein Engulfing.
+- **Morgenstern:** drei Kerzen am Ende eines Abwärtstrends, die Käufer übernehmen.
+- **Abendstern:** das Spiegelbild am Ende eines Aufwärtstrends.
+- **Drei weiße Soldaten und drei schwarze Krähen:** drei lange Kerzen in eine Richtung, Zeichen für anhaltenden Druck.
+
+Wie du jede Kerze abliest, zeigt der Artikel [Kerzenchart lesen](https://fotiadisapps.de/InQuestly/blog/kerzenchart-lesen.html). Alle acht Muster mit großen Bildern und eine Übersicht über 34 Muster stehen im Artikel [Kerzenmuster für Anfänger](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html).
+
+### Seite 2: die 7 wichtigsten Chartmuster
+
+- **Schulter-Kopf-Schulter:** drei Hochs, das mittlere am höchsten. Die Umkehr gilt erst mit dem Bruch der Nackenlinie.
+- **Doppeltop und Doppelboden:** das M und das W im Chart, zwei Anläufe an derselben Zone.
+- **Dreifach-Top und -Boden:** dasselbe Prinzip mit drei Anläufen, seltener und langsamer.
+- **Flagge:** steiler Fahnenmast, danach ein schmaler, leicht gegenläufiger Kanal. Ein Fortsetzungsmuster.
+- **Wimpel:** wie die Flagge, nur läuft die Pause spitz zusammen.
+- **Dreiecke und Keile:** Die Schwankungen werden enger, bis der Kurs ausbricht.
+- **Rechteck:** Seitwärtsphase mit klarer Ober- und Unterkante.
+
+Dazu kommt eine Prüfung in vier Schritten: Trend bestimmen, Zonen einzeichnen, Bestätigung abwarten, Ziel und Stop festlegen. Ausführlich mit Kursziel und einer Übersicht über mehr als 60 Muster: [Chartmuster erkennen](https://fotiadisapps.de/InQuestly/blog/chartmuster.html).
+
+### So nutzt du den Spickzettel
+
+Leg ihn neben den Chart und stell dir bei jedem Muster drei Fragen:
+
+1. **Wo steht das Muster im Trend?** Ein Hammer mitten in einer Seitwärtsphase sagt wenig.
+2. **Liegt eine wichtige Zone in der Nähe?** Muster an [Unterstützung und Widerstand](https://fotiadisapps.de/InQuestly/blog/unterstuetzung-widerstand.html) zählen mehr.
+3. **Gibt es eine Bestätigung?** Viele Muster gelten erst, wenn die nächste Kerze mitspielt oder die entscheidende Linie bricht.
+
+> Ein Muster ist ein Hinweis, kein Beweis. Auch ein sauberes Muster kann scheitern. Lege deshalb vorher fest, wo du aussteigst und wie viel du riskierst, siehe [Positionsgröße berechnen](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html).
+
+In welcher Reihenfolge du die Charttechnik am besten lernst, zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
+
+### Muster üben in InQuestly
+
+Ein Spickzettel hilft beim Nachschlagen, sicher wirst du durch Wiederholung. In InQuestly übst du Formationen und Kerzen im Gratis-Spiel „Bulle oder Bär?“ per Wischen, mit Erklärung nach jeder Runde. Im Gratis-Trainer „Muster-Detektiv“ suchst du Formationen in Charts. Die acht Kerzenmuster vom Spickzettel behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro.
+
+Ganz ohne App und ohne Anmeldung geht es im Browser: Beim Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) tippst du oder deine Gruppe, ob ein Chart steigt oder fällt, danach zeigt die Seite, wie es weiterging.
+
+### Häufige Fragen
+
+**Gibt es Kerzenmuster als PDF kostenlos?** Ja. Der Spickzettel auf dieser Seite zeigt die 8 wichtigsten Kerzenmuster und die 7 wichtigsten Chartmuster auf zwei Seiten A4. Du öffnest ihn direkt, ohne Anmeldung und ohne E-Mail-Adresse.
+
+**Gibt es auch eine Chartmuster-Übersicht als PDF?** Ja, auf Seite 2 desselben Spickzettels: Schulter-Kopf-Schulter, Doppeltop und Doppelboden, Dreifach-Top, Flagge, Wimpel, Dreiecke und Keile sowie Rechteck.
+
+**Welche Kerzenmuster sind die wichtigsten?** Für Anfänger vor allem Hammer, Sternschnuppe, Doji, Engulfing, Harami, Morgenstern, Abendstern sowie drei weiße Soldaten und drei schwarze Krähen. Genau diese acht stehen auf dem Spickzettel.
+
+**Wie viele Kerzenmuster gibt es?** Je nach Buch unterschiedlich viele. Die Übersicht im Artikel [Kerzenmuster für Anfänger](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html) zeigt 34 Muster, für den Anfang reichen die acht vom Spickzettel.
+
+**Funktionieren Kerzenmuster wirklich?** Sie zeigen die kurzfristige Stimmung, aber keine sichere Zukunft. Aussagekraft bekommen sie erst mit Trend, Zone, Volumen und Bestätigung. Auch dann können sie scheitern.
+
+**Kann ich den Spickzettel ausdrucken?** Ja. Er ist für zwei Seiten A4 angelegt und hat einen hellen Hintergrund. Auf dem Handy kannst du die PDF-Datei einfach speichern.
+
+Quellen: Steve Nison, Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991; StockCharts ChartSchool, Candlestick-Muster und Chart Patterns, abgerufen im Dezember 2026
+
 ## KGV einfach erklärt: Wann ist eine Aktie günstig?
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/kgv-einfach-erklaert.html
-Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 27. November 2026.
+Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 27. November 2026, aktualisiert am 29. Dezember 2026.
 
-Das KGV ist die bekannteste Kennzahl, um Aktien zu bewerten. Es zeigt, wie viele Jahresgewinne du für eine Aktie bezahlst. Hier lernst du, wie du es berechnest, richtig vergleichst und wo es dich in die Irre führen kann.
+Das KGV (Kurs-Gewinn-Verhältnis) zeigt, wie viele Jahresgewinne du für eine Aktie bezahlst. Es ist die bekannteste Kennzahl, um Aktien zu bewerten. Hier lernst du, wie du es berechnest, richtig vergleichst und wo es dich in die Irre führen kann.
 
 Das **KGV** (Kurs-Gewinn-Verhältnis) setzt den Aktienkurs ins Verhältnis zum Gewinn, den ein Unternehmen pro Aktie erwirtschaftet. Es beantwortet eine einfache Frage: **Wie viele Jahresgewinne bezahlst du, wenn du die Aktie heute kaufst?** Deshalb ist das KGV die bekannteste Kennzahl der Aktienbewertung, auf Englisch P/E Ratio (Price-to-Earnings).
 
@@ -2993,7 +3349,7 @@ Dasselbe Ergebnis kommt heraus, wenn du den Börsenwert des Unternehmens durch d
 
 Teilst du den Gewinn durch den Kurs, erhältst du die **Gewinnrendite**: 1 ÷ KGV. Ein KGV von 20 entspricht einer Gewinnrendite von 5 %. So lässt sich eine Aktie grob mit anderen Anlagen vergleichen. Aber Vorsicht: Der Gewinn wird nicht komplett an dich ausgezahlt, und er kann steigen oder fallen.
 
-### Was ist ein gutes KGV?
+### Ab wann ist ein KGV gut?
 
 Eine feste Grenze gibt es nicht. Ein niedriges KGV kann ein Schnäppchen sein oder ein Warnsignal. Ein hohes KGV kann übertrieben sein oder starkes Wachstum widerspiegeln. Sinnvoll ist das KGV vor allem im **Vergleich**:
 
@@ -3039,7 +3395,9 @@ In InQuestly erklärt die Lektion „Bewertung: KGV & Co.“ im Gratis-Kurs Fund
 
 **Wie berechne ich das KGV?** Aktienkurs geteilt durch den Gewinn je Aktie. Bei 100 € Kurs und 5 € Gewinn je Aktie beträgt das KGV 20.
 
-**Was ist ein gutes KGV?** Das hängt von Branche, Wachstum und Zinsniveau ab. Sinnvoll ist der Vergleich mit ähnlichen Unternehmen und mit dem eigenen Durchschnitt der Aktie.
+**Ab wann ist ein KGV gut?** Eine feste Grenze gibt es nicht. Das hängt von Branche, Wachstum und Zinsniveau ab. Sinnvoll ist der Vergleich mit ähnlichen Unternehmen und mit dem eigenen Durchschnitt der Aktie.
+
+**Ab wann ist ein KGV zu hoch?** Auch dafür gibt es keine feste Zahl. Auffällig hoch ist ein KGV, wenn es deutlich über dem der Branche und über dem eigenen Durchschnitt der letzten Jahre liegt, ohne dass stärkeres Gewinnwachstum das erklärt. Beim Vergleich hilft das PEG.
 
 **Ist ein niedriges KGV immer gut?** Nein. Ein niedriges KGV kann auch zeigen, dass Anleger mit sinkenden Gewinnen rechnen oder dass ein Sondereffekt den Gewinn aufbläht.
 
@@ -3052,9 +3410,9 @@ In InQuestly erklärt die Lektion „Bewertung: KGV & Co.“ im Gratis-Kurs Fund
 ## RSI einfach erklärt: Überkauft, überverkauft und Divergenz
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/rsi-einfach-erklaert.html
-Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 27. November 2026, aktualisiert am 14. Dezember 2026.
+Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 27. November 2026, aktualisiert am 29. Dezember 2026.
 
-Der RSI gehört zu den beliebtesten Indikatoren. Er zeigt, wie stark die Aufwärts- und Abwärtsbewegungen der letzten Tage waren. Hier lernst du, wie er berechnet wird, was 70 und 30 bedeuten und warum „überkauft“ kein Verkaufssignal ist.
+Der RSI (Relative-Stärke-Index) ist ein Indikator, der auf einer Skala von 0 bis 100 zeigt, wie stark die Anstiege und Rückgänge der letzten Tage waren. Hier lernst du, wie er berechnet wird, was 70 und 30 bedeuten und warum „überkauft“ kein Verkaufssignal ist.
 
 Der **RSI** (Relative-Stärke-Index) misst, wie stark ein Kurs in den letzten Tagen gestiegen oder gefallen ist. Er wurde 1978 von J. Welles Wilder Jr. vorgestellt und schwankt immer zwischen 0 und 100. Hohe Werte bedeuten, dass zuletzt die Anstiege überwogen haben, niedrige Werte, dass die Verluste überwogen haben.
 
@@ -3114,7 +3472,7 @@ Eine Divergenz ist ein Hinweis, keine Bestätigung. Erst wenn der Kurs zum Beisp
 
 ### Indikatoren üben ohne echtes Geld
 
-In InQuestly erklärt die Lektion „Indikatoren: erster Überblick“ im Gratis-Kurs Charttechnik & Muster, was Indikatoren wie der RSI zeigen. Vertiefen kannst du den RSI zusammen mit MACD, Bollinger-Bändern und Stochastik im Kurs „Indikatoren lesen“, der zu InQuestly Pro gehört. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Ein Indikator ersetzt keinen Plan: Welche Schritte davor kommen, zeigt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
+In InQuestly erklärt die Lektion „Indikatoren: erster Überblick“ im Gratis-Kurs Charttechnik & Muster, was Indikatoren wie der RSI zeigen. Vertiefen kannst du den RSI zusammen mit MACD, Bollinger-Bändern und Stochastik im Kurs „Indikatoren lesen“, der zu InQuestly Pro gehört. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Ein Indikator ersetzt keinen Plan: Welche Schritte davor kommen, zeigt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html). Wo Indikatoren im Lernweg stehen, zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
 
 ### Häufige Fragen
 
@@ -3123,6 +3481,10 @@ In InQuestly erklärt die Lektion „Indikatoren: erster Überblick“ im Gratis
 **Was bedeutet ein RSI über 70?** Der Kurs gilt als überkauft, weil er zuletzt stark gestiegen ist. Das ist kein sicheres Verkaufssignal, in starken Trends bleibt der RSI oft lange über 70.
 
 **Was bedeutet ein RSI unter 30?** Der Kurs gilt als überverkauft, weil er zuletzt stark gefallen ist. Eine Gegenbewegung ist möglich, aber nicht sicher.
+
+**Wann kaufen laut RSI?** Eine feste Kaufregel gibt es nicht. Manche Trader warten, bis der RSI aus dem Bereich unter 30 wieder darüber steigt, im Aufwärtstrend achten viele auf Rücksetzer in die Nähe von 40. Ein sicheres Signal ist beides nicht: Der Kurs kann weiter fallen, deshalb gehören Trend, Bestätigung und ein Stop dazu. Keine Anlageberatung.
+
+**Wie wird der RSI berechnet?** Aus dem durchschnittlichen Gewinn und dem durchschnittlichen Verlust der letzten Tage, meist 14, entsteht die relative Stärke: RS = Durchschnittsgewinn ÷ Durchschnittsverlust. Daraus folgt RSI = 100 − 100 ÷ (1 + RS). Bei 1,20 € Gewinn und 0,60 € Verlust ist RS = 2 und der RSI 66,7.
 
 **Welche RSI-Einstellung ist die beste?** Am verbreitetsten ist der Standard von 14 Perioden. Kürzere Einstellungen reagieren schneller und liefern mehr Fehlsignale, längere sind träger.
 
@@ -3294,9 +3656,9 @@ Quellen: John Bollinger: Bollinger on Bollinger Bands, 2001
 ## MACD einfach erklärt: Signallinie, Histogramm und Nulllinie
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html
-Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 14. Dezember 2026.
+Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 14. Dezember 2026, aktualisiert am 29. Dezember 2026.
 
-Der MACD gehört neben dem RSI zu den bekanntesten Indikatoren. Er zeigt, ob der kurzfristige Schwung eines Kurses zu- oder abnimmt. Hier lernst du, wie er aufgebaut ist, welche Signale Trader nutzen und wo seine Grenzen liegen.
+Der MACD (Moving Average Convergence Divergence) ist ein Indikator, der zeigt, ob der kurzfristige Schwung eines Kurses zu- oder abnimmt. Er gehört neben dem RSI zu den bekanntesten Indikatoren. Hier lernst du, wie er aufgebaut ist, welche Signale Trader nutzen und wo seine Grenzen liegen.
 
 Der **MACD** (Moving Average Convergence Divergence) misst den Abstand zwischen zwei gleitenden Durchschnitten. Laufen sie auseinander, nimmt der Schwung zu, nähern sie sich an, lässt er nach. Entwickelt wurde der Indikator Ende der 1970er-Jahre von Gerald Appel.
 
@@ -3369,6 +3731,8 @@ Die Gratis-Lektion „Indikatoren: erster Überblick“ im Kurs Charttechnik & M
 **Was ist der MACD einfach erklärt?** Der MACD ist die Differenz zweier exponentieller gleitender Durchschnitte, meist EMA 12 und EMA 26. Dazu kommen eine Signallinie und ein Histogramm, die zeigen, ob der Schwung zu- oder abnimmt.
 
 **Wofür steht MACD?** Für Moving Average Convergence Divergence, also das Zusammen- und Auseinanderlaufen gleitender Durchschnitte.
+
+**Wie wird der MACD berechnet?** Die MACD-Linie ist der EMA 12 minus der EMA 26. Die Signallinie ist ein EMA 9 der MACD-Linie, das Histogramm zeigt den Abstand zwischen beiden. Beispiel: 105,40 − 103,90 = 1,50 für die MACD-Linie. Liegt die Signallinie bei 1,10, ist der Balken 0,40 hoch.
 
 **Was bedeutet es, wenn der MACD die Signallinie kreuzt?** Kreuzt die MACD-Linie die Signallinie von unten nach oben, gilt das als bullisches Signal, von oben nach unten als bärisches. Sicher ist keines von beiden, in Seitwärtsphasen gibt es viele Fehlsignale.
 
@@ -3628,7 +3992,7 @@ Für langfristige Anleger mit Sparplan oder ETF gilt die Regel so nicht, weil do
 ## Trading lernen für Anfänger: kostenlos und ohne Risiko üben
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/trading-lernen.html
-Rubrik: Trading & Risiko. Veröffentlicht am 24. November 2026, aktualisiert am 27. Dezember 2026.
+Rubrik: Trading & Risiko. Veröffentlicht am 24. November 2026, aktualisiert am 29. Dezember 2026.
 
 Trading sieht in Videos leicht aus. In Wirklichkeit entscheidet nicht der eine geniale Trade, sondern ein Plan, der Verluste klein hält. So lernst du es Schritt für Schritt.
 
@@ -3654,7 +4018,7 @@ Bevor es um Strategien geht, müssen die Werkzeuge sitzen: Orderarten wie Market
 
 ### 2. Charts lesen
 
-Trader entscheiden vor allem anhand des Kursverlaufs. Dazu gehören Trends, Unterstützungen und Widerstände, Kerzenmuster und Formationen. Die wichtigsten Formationen erklärt der Artikel [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html). Auch [Kurslücken](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html) verraten viel über die Stimmung.
+Trader entscheiden vor allem anhand des Kursverlaufs. Dazu gehören Trends, Unterstützungen und Widerstände, Kerzenmuster und Formationen. Die wichtigsten Formationen erklärt der Artikel [Chartmuster](https://fotiadisapps.de/InQuestly/blog/chartmuster.html). Auch [Kurslücken](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html) verraten viel über die Stimmung. In welcher Reihenfolge du die Charttechnik lernst, zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
 
 ### 3. Risiko vor Gewinn planen
 
@@ -3739,7 +4103,7 @@ Am sinnvollsten ist diese Reihenfolge: erst verstehen, dann üben, dann mit klei
 
 **Kann man mit wenig Geld traden?** Technisch ja, aber Gebühren wiegen bei kleinen Beträgen schwer. Vor dem ersten echten Trade solltest du ohne Geld üben und das Risiko pro Trade klein halten.
 
-**Ist Daytrading für Anfänger geeignet?** Eher nicht. Daytrading verlangt schnelle Entscheidungen und viel Disziplin und verursacht hohe Kosten. Die meisten Privatleute verlieren damit Geld.
+**Ist Daytrading für Anfänger geeignet?** Eher nicht. Daytrading verlangt schnelle Entscheidungen und viel Disziplin und verursacht hohe Kosten. Die meisten Privatleute verlieren damit Geld. Die Zahlen dazu stehen im Artikel [Daytrading: Wie viele verlieren Geld?](https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html).
 
 **Was ist der Unterschied zwischen Trading und Investieren?** Investoren halten breit gestreute Anlagen oft über Jahre, Trader handeln kurzfristig nach festen Regeln. Mehr zum langfristigen Ansatz im Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
 
@@ -3804,13 +4168,13 @@ In InQuestly gibst du Prognosen ab, ohne Geld einzusetzen. Gewertet wird mit ech
 ## Trading üben ohne echtes Geld: 10 Trading-Übungen mit Lösungen
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/trading-ueben.html
-Rubrik: Trading & Risiko. Veröffentlicht am 14. Dezember 2026, aktualisiert am 27. Dezember 2026.
+Rubrik: Trading & Risiko. Veröffentlicht am 14. Dezember 2026, aktualisiert am 29. Dezember 2026.
 
 Wer Trading lernen will, sollte zuerst ohne echtes Geld üben. Hier findest du drei Wege dazu und zehn Übungen mit Lösungen, von der Kerze über den Stop-Loss bis zur Positionsgröße. Rechne erst selbst, dann schau in die Lösung.
 
 In Videos sieht Trading leicht aus: Chart öffnen, Linie ziehen, kaufen. In Wirklichkeit entscheiden Kleinigkeiten wie Spread, Orderart und Positionsgröße darüber, ob ein Fehler 20 € kostet oder 2.000 €. Das Gute daran: Genau diese Kleinigkeiten kannst du komplett ohne Geld üben.
 
-> Die meisten privaten Trader verlieren Geld. 74,2 % der Privatanleger, die mit Turbo-Zertifikaten handelten, machten Verlust, im Schnitt lag das Ergebnis je Anleger bei minus 6.358 € (BaFin, Auswertung 2019–2023, veröffentlicht 2025). Üben ist keine Erfolgsgarantie, aber es macht Anfängerfehler billig.
+> Die meisten privaten Trader verlieren Geld. 74,2 % der Privatanleger, die mit Turbo-Zertifikaten handelten, machten Verlust, im Schnitt lag das Ergebnis je Anleger bei minus 6.358 € (BaFin, Auswertung 2019–2023, veröffentlicht 2025). Üben ist keine Erfolgsgarantie, aber es macht Anfängerfehler billig. Weitere Zahlen von Aufsichtsbehörden und Forschern stehen im Artikel [Daytrading: Wie viele verlieren Geld?](https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html).
 
 ### Drei Wege, Trading ohne Geld zu üben
 
@@ -3930,6 +4294,110 @@ Die Kursverläufe in den Trainern sind nachgebildet. Gespielt wird um Punkte, ni
 **Ist InQuestly ein Trading-Simulator?** Nein. InQuestly ist eine Lern-App mit Lektionen, Quiz und Chart-Spielen an nachgebildeten Kursverläufen. Freies Kaufen und Verkaufen mit Spielgeld gibt es nicht.
 
 Quellen: BaFin, Auswertung zu Turbo-Zertifikaten für die Jahre 2019 bis 2023, veröffentlicht 2025
+
+## Daytrading: Wie viele verlieren Geld?
+
+Adresse: https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html
+Rubrik: Trading & Risiko. Veröffentlicht am 29. Dezember 2026.
+
+Die meisten: Je nach Markt, Produkt und Zeitraum machen zwischen etwa 70 und 97 von 100 privaten Tradern Verlust. Hier stehen die wichtigsten Zahlen mit Quelle und Jahr, und was sie bedeuten.
+
+**Daytrading** heißt, Wertpapiere oder Hebelprodukte am selben Tag zu kaufen und wieder zu verkaufen. Ziel sind Gewinne aus kleinen Kursbewegungen, oft mit vielen Trades und mit Hebel. Wie das ausgeht, ist erstaunlich gut untersucht: von Aufsichtsbehörden, von Forschern und durch Pflichtangaben der Anbieter selbst. Das Ergebnis ist eindeutig, aber kein Grund zur Panik. Es zeigt vor allem, wie wichtig Üben, Regeln und kleine Beträge sind.
+
+### Die Zahlen im Überblick
+
+| Quelle | Mit Verlust | Was untersucht wurde |
+|---|---|---|
+| CFD-Anbieter | 70–⁠79 % | Pflichtangabe von IG, CMC Markets, XTB, Capital.com und Admirals zu Konten von Kleinanlegern, je letzte 12 Monate, Stand 29.12.2026 |
+| ESMA, 2018 | 74–⁠89 % | CFDs in der EU, Auswertungen nationaler Aufsichten |
+| BaFin, 2025 | 74,2 % | Turbo-Zertifikate in Deutschland, 2019 bis 2023 |
+| SEBI, 2024 | 71 % | Intraday-Handel mit Aktien in Indien, Geschäftsjahr 2022/23 |
+| SEBI, 2026 | 87,7 % | Futures und Optionen auf Aktien in Indien, Geschäftsjahr 2025/26 |
+| Chague und andere, 2019 | 97 % | Daytrading mit Aktien-Futures in Brasilien, mehr als 300 Tage |
+
+Die Zahlen messen nicht alle dasselbe. Manche zählen Konten in einem Jahr, andere Menschen über mehrere Jahre. Gemeinsam ist allen: Die Mehrheit verliert.
+
+### Warum CFD-Anbieter ihre Verlustquote nennen müssen
+
+Im März 2018 hat die europäische Wertpapieraufsicht ESMA beschlossen, den Handel mit CFDs für Kleinanleger zu beschränken. Die Auswertungen der nationalen Aufsichten hatten gezeigt, dass meist 74 bis 89 % der Kleinanlegerkonten Geld verlieren, im Schnitt 1.600 bis 29.000 € je Kunde (ESMA, 27. März 2018). In Deutschland gilt seit dem 1. August 2019 eine Allgemeinverfügung der BaFin mit vergleichbaren Regeln.
+
+Seitdem steht auf Werbung und Websites von CFD-Anbietern ein Satz wie dieser: „74 % der Kleinanlegerkonten verlieren Geld beim CFD-Handel mit diesem Anbieter.“ Die Zahl ist nicht frei gewählt:
+
+- Der Anbieter berechnet sie **alle drei Monate** für die **vorangegangenen 12 Monate**.
+- Ein Konto zählt als Verlust, wenn alle realisierten und offenen Gewinne und Verluste aus CFDs im Zeitraum zusammen negativ sind. **Kosten und Gebühren** werden mitgerechnet.
+- Kann ein Anbieter noch keine eigene Zahl berechnen, steht dort der Standardsatz: „Zwischen 74 % und 89 % der Kleinanlegerkonten verlieren beim Handel mit CFD Geld.“
+
+Am 29. Dezember 2026 nannten fünf große Anbieter auf ihren deutschen Seiten Werte zwischen 70 % und 79 %. Die Quote sagt dir, wie viele Konten verlieren. Wie hoch die Verluste sind, sagt sie nicht.
+
+### Turbo-Zertifikate in Deutschland: drei von vier mit Verlust
+
+Turbo-Zertifikate (auch Knock-outs genannt) sind in Deutschland ein beliebtes Hebelprodukt für kurzfristiges Trading. Die BaFin hat dafür rund 113 Millionen Transaktionen von etwa 543.000 Kleinanlegern aus den Jahren 2019 bis 2023 ausgewertet (veröffentlicht am 21. Mai 2025):
+
+- **74,2 %** der Kleinanleger machten Verlust.
+- Im Schnitt ergab sich ein Verlust von **6.358 €** je Kleinanleger.
+- Zusammen waren es **über 3,4 Milliarden €**.
+
+Seit dem 16. Juni 2026 gelten deshalb neue Regeln: eine einheitliche Risikowarnung, zum Beispiel in der Ordermaske, keine Boni für den Handel mehr und ein Wissenstest „Turbo-Basiswissen“ vor dem Kauf, der alle sechs Monate wiederholt werden muss.
+
+### Die Studie aus Brasilien: 97 % nach mehr als 300 Tagen
+
+Die bekannteste Studie zum Daytrading stammt von Fernando Chague, Rodrigo De-Losso und Bruno Giovannetti (Universität São Paulo, 2019). Sie haben alle Privatpersonen untersucht, die zwischen 2013 und 2015 mit dem Daytrading an Brasiliens Markt für Aktien-Futures begonnen haben. Das Ergebnis für alle, die an mehr als 300 Tagen gehandelt haben:
+
+- **97 %** haben Geld verloren.
+- **Weniger als 1 %** verdiente mehr als das Einstiegsgehalt eines Bankangestellten.
+- Die Forscher fanden **keine Hinweise darauf, dass die Trader mit der Zeit besser wurden.**
+
+Ihr Fazit: Vom Daytrading zu leben, ist für Privatleute praktisch unmöglich. Wichtig dabei: Die Studie zählt die Menschen, die lange dabeigeblieben sind. Wer früh aufgehört hat, steckt nicht in den 97 %.
+
+### Indien: Je mehr Trades, desto mehr Verlierer
+
+Die indische Wertpapieraufsicht SEBI wertet regelmäßig die Konten von Millionen Privatleuten aus. Zwei Ergebnisse:
+
+- **Intraday-Handel mit Aktien, Geschäftsjahr 2022/23:** 71 % machten unterm Strich Verlust. Bei mehr als 500 Trades im Jahr waren es 80 %. Zu den Handelsverlusten kamen für die Verlierer noch Handelskosten in Höhe von 57 % dieser Verluste hinzu (SEBI, 24. Juli 2024).
+- **Futures und Optionen auf Aktien, Geschäftsjahr 2025/26:** 87,7 % der privaten Trader machten Verlust (SEBI, August 2026).
+
+### Warum so viele verlieren
+
+- **Kosten bei jedem Trade:** Spread, Gebühren und Finanzierungskosten fallen auch bei Verlusttrades an. Wer oft handelt, zahlt oft.
+- **Hebel:** Ein Hebel vergrößert Gewinne und Verluste gleichermaßen. Schon kleine Bewegungen gegen dich kosten viel Geld.
+- **Starke Konkurrenz:** Auf der anderen Seite stehen oft Profis und Computerprogramme, die schneller und billiger handeln.
+- **Zufall auf kurze Sicht:** Innerhalb eines Tages schwanken Kurse stark, ohne dass dahinter eine Nachricht steckt. Ein Muster im Minutenchart ist deshalb besonders unzuverlässig.
+- **Gefühle:** Verluste laufen lassen, Gewinne zu früh mitnehmen, nach einem Verlust sofort den nächsten Trade machen.
+
+### Was das für dich heißt
+
+Die Zahlen sagen nicht, dass Börse grundsätzlich ein Verlustgeschäft ist. Sie gelten für kurzfristiges Handeln, oft mit Hebel. Wer langfristig und breit gestreut anlegt, verfolgt ein ganz anderes Ziel, das zeigt der Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
+
+Wenn dich Trading trotzdem reizt, hilft eine nüchterne Reihenfolge:
+
+1. **Erst ohne Geld üben:** Charts lesen, Stop und Ziel setzen, Chance und Risiko rechnen. Wie das geht, steht in den Artikeln [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html) und [Trading üben ohne Geld](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html).
+2. **Risiko pro Trade begrenzen:** Lege vorher fest, wie viel du höchstens verlierst. Die Formel steht im Artikel [Positionsgröße berechnen](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html).
+3. **Kosten mitrechnen:** Schreib Spread und Gebühren in dein Trading-Journal. Viele kleine Trades sehen ohne Kosten besser aus, als sie sind.
+4. **Nur Geld einsetzen, das du nicht brauchst:** Für Miete, Notgroschen oder Schulden ist Trading der falsche Ort.
+
+### Trading üben in InQuestly
+
+In InQuestly übst du ohne echtes Geld: Die Gratis-Kurse erklären Charttechnik und Muster, Spiele wie „Bulle oder Bär?“ und der Muster-Detektiv trainieren den Blick für Charts. Den Trade-Planer, in dem du Stop, Ziel und Positionsgröße übst, gibt es mit InQuestly Pro. Gespielt wird um Punkte, nie um Geld.
+
+### Häufige Fragen
+
+**Wie viele Daytrader verlieren Geld?** Die meisten. Bei CFD-Anbietern verlieren laut deren Pflichtangaben 70 bis 79 % der Kleinanlegerkonten (Stand 29. Dezember 2026). In der Brasilien-Studie von 2019 verloren 97 % derer, die an mehr als 300 Tagen gehandelt hatten.
+
+**Kann man mit Daytrading reich werden?** Einzelne schaffen es, die große Mehrheit nicht. In der Brasilien-Studie verdiente weniger als 1 % der ausdauernden Daytrader mehr als das Einstiegsgehalt eines Bankangestellten.
+
+**Kann man von Daytrading leben?** Für die allermeisten Privatleute nicht. Die Autoren der Brasilien-Studie halten es für praktisch unmöglich, und auch die Verlustquoten der Aufsichtsbehörden sprechen dagegen.
+
+**Lohnt sich Daytrading?** Für die meisten Privatleute nicht, wie die Verlustquoten zeigen. Vor allem Kosten und Hebel arbeiten gegen dich. Das hier ist keine Anlageberatung.
+
+**Warum ist Daytrading so schwer?** Bei jedem Trade fallen Kosten an, ein Hebel vergrößert Verluste, und auf der anderen Seite stehen oft Profis und schnelle Computerprogramme. Dazu kommen starke Zufallsschwankungen innerhalb eines Tages.
+
+**Was bedeutet die Prozentzahl im CFD-Risikohinweis?** Sie zeigt, wie viele Kleinanlegerkonten des Anbieters in den letzten 12 Monaten unterm Strich Geld verloren haben, Kosten eingerechnet. Die Anbieter müssen sie alle drei Monate neu berechnen.
+
+**Kann man Daytrading lernen?** Die Grundlagen wie Charts, Orders und Risiko kann jeder lernen. Dauerhafte Gewinne folgen daraus nicht: In der Brasilien-Studie gab es keine Hinweise, dass Daytrader mit der Zeit besser wurden.
+
+**Wie fange ich mit Trading an, ohne Geld zu verlieren?** Indem du zuerst ohne echtes Geld übst, etwa mit Übungsaufgaben oder Spielgeld. Sobald echtes Geld im Spiel ist, sind Verluste möglich. Zehn Übungen stehen im Artikel [Trading üben ohne Geld](https://fotiadisapps.de/InQuestly/blog/trading-ueben.html).
+
+Quellen: Risikohinweise auf den deutschen Seiten von IG (74 %), CMC Markets (70 %), XTB (79 %), Capital.com (73 %, Capital Com SV Investments Limited) und Admirals (76 %), abgerufen am 29. Dezember 2026; ESMA, Pressemitteilung vom 27. März 2018: Verbot binärer Optionen und Beschränkung von CFDs (74 bis 89 % der Kleinanlegerkonten mit Verlust, durchschnittlich 1.600 bis 29.000 € Verlust je Kunde); BaFin, Allgemeinverfügung zu CFDs vom 23. Juli 2019, wirksam seit 1. August 2019: Risikowarnung mit anbieterspezifischer Verlustquote, alle drei Monate für die vorangegangenen 12 Monate berechnet; BaFin, Studie zum Vertrieb von Turbo-Zertifikaten an Kleinanleger, 21. Mai 2025 (Zeitraum 2019 bis 2023); BaFin, Turbo-Zertifikate: Mehr Transparenz, 16. Juni 2026; SEBI, Pressemitteilung vom 24. Juli 2024: Intraday-Handel von Privatpersonen mit Aktien, Geschäftsjahr 2022/23; SEBI, Trading Behaviour of Individual Traders in the Equity Derivatives Segment (FY25–FY26), August 2026; Chague, De-Losso und Giovannetti, Day Trading for a Living?, Arbeitspapier der Universität São Paulo 2019, überarbeitet 2020
 
 ## Börsenlexikon
 
