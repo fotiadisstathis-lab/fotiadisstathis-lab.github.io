@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Steigt oder fällt? Das Börsen-Quiz – InQuestly</title>
-<meta name="description" content="5 echte Börsenmomente: Tippe, ob der Kurs stieg oder fiel. Das kostenlose Börsen-Quiz von InQuestly – teile dein Ergebnis und fordere Freunde heraus.">
+<title>Börsen-Quiz kostenlos: Steigt oder fällt der Kurs? – InQuestly</title>
+<meta name="description" content="Kostenloses Börsen-Quiz ohne Anmeldung: 5 echte Börsenmomente von Nvidia bis zum Ölpreis. Tippe, ob der Kurs stieg oder fiel, und teile dein Ergebnis.">
 <link rel="canonical" href="https://fotiadisapps.de/InQuestly/quiz.html">
 <link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/quiz.html">
 <link rel="alternate" hreflang="en" href="https://fotiadisapps.de/InQuestly/en/quiz.html">
 <link rel="alternate" hreflang="x-default" href="https://fotiadisapps.de/InQuestly/en/quiz.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="InQuestly">
-<meta property="og:title" content="Steigt oder fällt? Das Börsen-Quiz">
-<meta property="og:description" content="5 echte Börsenmomente. Wie viele tippst du richtig?">
+<meta property="og:title" content="Börsen-Quiz: Steigt oder fällt?">
+<meta property="og:description" content="5 echte Börsenmomente, kostenlos und ohne Anmeldung. Wie viele tippst du richtig?">
 <meta property="og:url" content="https://fotiadisapps.de/InQuestly/quiz.html">
 <meta property="og:image" content="https://fotiadisapps.de/InQuestly/quiz-og.png">
 <meta property="og:image:width" content="1200">
@@ -109,8 +109,8 @@ h1 .up { color:var(--upTxt); } h1 .dn { color:var(--dnTxt); }
   </header>
 
   <section id="intro">
-    <p class="kick">Börsen-Quiz in 5 Runden</p>
-    <h1>Steigt oder fällt?</h1>
+    <p class="kick">5 Runden, ohne Anmeldung</p>
+    <h1>Börsen-Quiz: Steigt oder fällt?</h1>
     <p class="sub">Fünf echte Börsenmomente, vom KI-Hype bis zum Ölpreis unter null. Du siehst den Chart bis zum Stichtag und tippst, wie es weiterging.</p>
     <div class="card"><svg class="chart" id="preview" viewBox="0 0 600 340" role="img" aria-label="Beispiel-Chart mit verdecktem Ausgang"></svg></div>
     <p class="banner" id="challenge" hidden></p>
@@ -150,10 +150,11 @@ h1 .up { color:var(--upTxt); } h1 .dn { color:var(--dnTxt); }
     </div>
     <ul class="list card" id="review" style="padding:4px 16px"></ul>
     <p style="margin:14px 0 0"><button class="ghost" id="again" type="button">Nochmal spielen</button></p>
+    <p class="foot">Mehr üben ohne Anmeldung: das Chart-Spiel <a href="live/">Bulle oder Bär live</a> und der <a href="blog/boersen-wissenstest.html">Börsen-Wissenstest</a> mit 30 Fragen.</p>
     <p class="note">Echte Börsenmomente, Verlauf nachgebildet: Die Schlusskurse am Stichtag und am Ende stimmen, die Tage dazwischen sind simuliert. Vergangene Kursverläufe sagen nichts über die Zukunft. Keine Anlageberatung. In der App gibt es 14 solche Fallstudien (eine zum Ausprobieren, alle mit InQuestly Pro); Markt-Charts und Prognose-Duell sind gratis.</p>
   </section>
 
-  <p class="foot"><a href="index.html">InQuestly</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="en/quiz.html" hreflang="en" lang="en">English</a></p>
+  <p class="foot"><a href="index.html">InQuestly</a> · <a href="live/">Bulle oder Bär live</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="en/quiz.html" hreflang="en" lang="en">English</a></p>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -315,7 +316,7 @@ function finish() {
   const text = `Ich habe ${score} von ${N} Börsenmomenten richtig getippt. Schaffst du mehr? 📈📉`;
   $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(`${text} ${url}`);
   $('share').onclick = async () => {
-    if (navigator.share) { try { await navigator.share({ title: 'Steigt oder fällt? Das Börsen-Quiz', text, url }); } catch (e) {} return; }
+    if (navigator.share) { try { await navigator.share({ title: 'Börsen-Quiz: Steigt oder fällt?', text, url }); } catch (e) {} return; }
     try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Link kopiert'); } catch (e) { toast(url); }
   };
   const list = $('review'); list.textContent = '';
