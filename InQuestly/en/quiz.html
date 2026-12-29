@@ -62,8 +62,8 @@ button { font:inherit; color:inherit; }
 .dots i { width:22px; height:6px; border-radius:3px; background:var(--line); transition:background .3s; }
 .dots i.ok { background:var(--up); } .dots i.no { background:var(--dn); } .dots i.now { background:var(--ink); }
 .kick { font-weight:650; font-size:.95rem; color:var(--muted); margin:18px 0 4px; letter-spacing:-.005em; }
-h1 { font:800 2.25rem/1.08 var(--display); letter-spacing:-.03em; margin:0 0 10px; }
-h1 .up { color:var(--upTxt); } h1 .dn { color:var(--dnTxt); }
+h1, .h1 { font:800 2.25rem/1.08 var(--display); letter-spacing:-.03em; margin:0 0 10px; }
+h1 .up, .h1 .up { color:var(--upTxt); } h1 .dn, .h1 .dn { color:var(--dnTxt); }
 .sub { color:var(--muted); margin:0 0 18px; min-height:3em; }
 .card { background:var(--surface); border-radius:22px; box-shadow:0 0 0 1px var(--line), 0 18px 40px -22px rgba(19,26,39,.35); overflow:hidden; }
 .chart { display:block; width:100%; height:auto; }
@@ -114,7 +114,7 @@ h1 .up { color:var(--upTxt); } h1 .dn { color:var(--dnTxt); }
 .toast { position:fixed; left:50%; bottom:max(24px, env(safe-area-inset-bottom)); transform:translateX(-50%); background:var(--ink); color:var(--paper);
   padding:10px 16px; border-radius:12px; font-weight:600; font-size:.95rem; opacity:0; transition:opacity .25s; pointer-events:none; }
 .toast.on { opacity:1; }
-@media (max-width:380px) { h1 { font-size:1.95rem; } .hero { font-size:3.9rem; } .btn { font-size:1.1rem; } }
+@media (max-width:380px) { h1, .h1 { font-size:1.95rem; } .hero { font-size:3.9rem; } .btn { font-size:1.1rem; } }
 @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
 </style>
 </head>
@@ -151,7 +151,7 @@ h1 .up { color:var(--upTxt); } h1 .dn { color:var(--dnTxt); }
 
   <section id="round" hidden>
     <p class="kick" id="rkick"></p>
-    <h1 id="rh1"></h1>
+    <h2 id="rh1" class="h1"></h2>
     <p class="sub" id="rsub"></p>
     <div class="card"><svg class="chart" id="chart" viewBox="0 0 600 340" role="img" aria-label="Price chart up to the key date, the outcome is hidden"></svg></div>
     <div class="btns" id="btns">
@@ -165,7 +165,7 @@ h1 .up { color:var(--upTxt); } h1 .dn { color:var(--dnTxt); }
   <section id="end" hidden>
     <p class="kick">Your score</p>
     <p class="hero" id="score"></p>
-    <h1 id="eh1" style="font-size:1.7rem"></h1>
+    <h2 id="eh1" class="h1" style="font-size:1.7rem"></h2>
     <p class="banner" id="vs" hidden></p>
     <div class="share">
       <button class="cta" id="share" type="button">Share score</button>
