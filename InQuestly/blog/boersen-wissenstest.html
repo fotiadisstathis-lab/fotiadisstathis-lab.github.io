@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Börsenwissen testen: Aktien-Quiz mit 30 Fragen | InQuestly</title>
+<meta name="description" content="Börsenwissen testen: 30 Fragen in drei Stufen zu Aktien, ETFs, Charts und Risiko, mit Erklärung und Ergebniskarte. Kostenlos und ohne Anmeldung.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html">
+<meta property="og:title" content="Börsenwissen testen: Aktien-Quiz mit 30 Fragen | InQuestly">
+<meta property="og:description" content="Börsenwissen testen: 30 Fragen in drei Stufen zu Aktien, ETFs, Charts und Risiko, mit Erklärung und Ergebniskarte. Kostenlos und ohne Anmeldung.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/blog/og-boersen-wissenstest.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../inapp.js" defer></script>
+<style>/* InQuestly Blog im Look der Website (Store-Look v67): Weiß und Violett, runde Überschriften, App-Bilder im Handyrahmen. Keine fremden Dateien. */
+@font-face { font-family: "IQ Nunito"; src: url("../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+/* Kopfzeile wie auf der Startseite */
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+
+/* Artikel */
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+
+/* Häufige Fragen */
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+
+/* Quiz-Kasten nach dem Artikeltext */
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+
+/* Quellen und Autor */
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+
+/* Aufruf zur App */
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+/* Ruhige Variante: helle Fläche, violetter Knopf */
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+
+/* Weiterlesen */
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+
+/* Übersicht */
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+
+/* Börsenlexikon: Buchstabenleiste bleibt unter der Kopfzeile stehen */
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+
+/* Fuß wie auf der Startseite */
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<style data-einbau>
+/* Börsen-Wissenstest (Baustein für build.py): 30 Fragen in drei Stufen, Ergebniskarte als Bild. Nur Farben und Schriften aus blog.css, keine fremden Dateien, nichts wird gespeichert. */
+.wt { margin: 30px 0; padding: 22px; border: 1px solid var(--linie); border-radius: 24px; background: var(--karte); }
+.wt p { margin: 0; padding: 0; }
+.wt-titel { font: 900 1.25rem/1.2 var(--rund); letter-spacing: -0.01em; margin: 0 0 6px !important; }
+.wt-unter { color: var(--text-2); font-size: 1rem; margin-bottom: 16px !important; }
+.wt-stufen { display: grid; gap: 10px; }
+.wt-knopf { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 56px; padding: 12px 18px; border: 2px solid var(--linie); border-radius: 16px; background: var(--grund); color: var(--text); font: 800 1.0625rem/1.25 var(--rund); text-align: left; cursor: pointer; }
+.wt-knopf small { font: 600 .875rem/1.2 var(--schrift); color: var(--text-2); }
+.wt-knopf:hover { border-color: var(--violett); }
+.wt-knopf.voll { background: var(--violett); border-color: var(--violett); color: #fff; justify-content: center; }
+.wt-knopf.voll small { color: #E4E0FF; }
+.wt-kopf { display: flex; justify-content: space-between; gap: 12px; font: 800 .9375rem/1.2 var(--rund); color: var(--text-2); }
+.wt-balken { height: 8px; margin: 10px 0 18px; border-radius: 99px; background: var(--nebel); overflow: hidden; }
+.wt-balken i { display: block; height: 100%; width: 0; background: var(--violett); border-radius: 99px; transition: width .3s var(--raus); }
+.wt-frage { font: 900 1.25rem/1.3 var(--rund); letter-spacing: -0.01em; margin-bottom: 14px !important; }
+.wt-antworten { display: grid; gap: 10px; }
+.wt-antwort { width: 100%; min-height: 52px; padding: 12px 16px; border: 2px solid var(--linie); border-radius: 14px; background: var(--grund); color: var(--text); font: 600 1rem/1.4 var(--schrift); text-align: left; cursor: pointer; }
+.wt-antwort:hover:not(:disabled) { border-color: var(--violett); }
+.wt-antwort:disabled { cursor: default; }
+.wt-antwort.richtig { border-color: var(--gruen); background: color-mix(in srgb, var(--gruen) 12%, var(--grund)); }
+.wt-antwort.falsch { border-color: var(--faellt); background: color-mix(in srgb, var(--faellt) 10%, var(--grund)); }
+.wt-antwort b { margin-right: 6px; }
+.wt-erklaerung { margin-top: 14px !important; padding: 14px 16px; border-radius: 14px; background: var(--nebel); font-size: 1rem; line-height: 1.55; }
+.wt-erklaerung strong { display: block; margin-bottom: 4px; font-family: var(--rund); }
+.wt-weiter { margin-top: 14px; }
+.wt-ergebnis { text-align: center; }
+.wt-punkte { font: 900 3.5rem/1 var(--rund); color: var(--violett); margin: 6px 0 8px !important; letter-spacing: -0.03em; }
+.wt-urteil { font: 800 1.125rem/1.35 var(--rund); margin-bottom: 6px !important; }
+.wt-ergebnis .wt-unter { margin-bottom: 18px !important; }
+.wt-karte { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto 16px; border-radius: 18px; }
+.wt-aktionen { display: grid; gap: 10px; }
+.wt-hinweis { margin-top: 14px !important; font-size: .875rem; color: var(--text-2); text-align: left; }
+.wt [hidden] { display: none !important; }
+.wt [tabindex="-1"]:focus { outline: none; }
+.wt-aktionen .wt-knopf { justify-content: center; }
+@media (max-width: 600px) { .wt { padding: 18px 16px; border-radius: 20px; } .wt-punkte { font-size: 3rem; } }
+</style><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Börsen-Wissenstest: 30 Fragen in drei Stufen", "description": "Börsenwissen testen: 30 Fragen in drei Stufen zu Aktien, ETFs, Charts und Risiko, mit Erklärung und Ergebniskarte. Kostenlos und ohne Anmeldung.", "datePublished": "2026-12-29T12:00:00+01:00", "dateModified": "2026-12-29T12:00:00+01:00", "inLanguage": "de-DE", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/blog/og-boersen-wissenstest.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html", "keywords": "Börsen-Wissenstest, Börsenwissen testen, Börsen Test online, Aktien Quiz, Börsen Quiz, Börsen Quiz Fragen, Aktienwissen Test, Börse Prüfungsfragen, Börsenwissen Fragen", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "Börsen-Wissenstest: 30 Fragen in drei Stufen", "item": "https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie viele Fragen hat der Börsen-Wissenstest?", "acceptedAnswer": {"@type": "Answer", "text": "30 Fragen in drei Stufen mit je 10 Fragen: Einstieg, Fortgeschritten und Profi. Du kannst eine Stufe einzeln spielen oder alle 30 am Stück."}}, {"@type": "Question", "name": "Ist der Test kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Er läuft im Browser, ohne Anmeldung und ohne E-Mail-Adresse. Deine Antworten werden nicht gespeichert oder gesendet."}}, {"@type": "Question", "name": "Bekomme ich ein Zertifikat?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der Test ist ein Selbsttest zum Lernen. Am Ende bekommst du eine Ergebniskarte als Bild, die du teilen kannst."}}, {"@type": "Question", "name": "Wie schwer sind die Fragen?", "acceptedAnswer": {"@type": "Answer", "text": "Stufe 1 fragt Grundbegriffe ab, Stufe 2 Charts, Orders und Kosten, Stufe 3 Risiko, Indikatoren und kleine Rechnungen. Für alle Stufen reicht Grundwissen aus den verlinkten Artikeln."}}, {"@type": "Question", "name": "Was ist ein guter Wert im Wissenstest?", "acceptedAnswer": {"@type": "Answer", "text": "Ab 7 von 10 richtigen Antworten sitzen die Grundlagen einer Stufe gut. Wichtiger als die Punkte sind die Erklärungen zu den falschen Antworten."}}, {"@type": "Question", "name": "Kann ich den Test mehrmals machen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, so oft du willst. Die Antworten werden bei jedem Durchgang neu gemischt."}}, {"@type": "Question", "name": "Ersetzt der Test eine Anlageberatung?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Er prüft Wissen über Begriffe und Zusammenhänge und gibt keine Empfehlungen für Käufe oder Verkäufe."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="../">Die App</a><a href="./">Blog</a><a href="../quiz.html">Börsen-Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Gratis laden</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Brotkrumen"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Einstieg</p>
+  <h1>Börsen-Wissenstest: 30 Fragen in drei Stufen</h1>
+  <p class="meta">Von Stathis Fotiadis am 29. Dezember 2026. Lesezeit 3 Minuten.</p>
+  <p class="lead">Der Börsen-Wissenstest prüft mit 30 Fragen in drei Stufen, wie gut du die Grundlagen von Aktien, ETFs, Charts und Risiko kennst. Nach jeder Antwort siehst du die Erklärung, am Ende eine Ergebniskarte zum Teilen.</p>
+  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#so-funktioniert-der-test">So funktioniert der Test</a></li><li><a href="#was-der-test-abfragt">Was der Test abfragt</a></li><li><a href="#weiter-ueben">Weiter üben</a></li></ol></nav>
+  
+  <div class="text">
+<p>Der Test läuft direkt hier im Browser, ohne Anmeldung und ohne dass etwas gespeichert wird. Wähle eine Stufe oder spiel alle 30 Fragen am Stück. Jede Erklärung verlinkt auf einen passenden Artikel oder einen Eintrag im <a href="lexikon.html">Börsenlexikon</a>, damit du Lücken gleich schließen kannst.</p>
+<section class="wt" id="wt" aria-labelledby="wt-titel">
+  <noscript><p class="wt-unter">Der Test braucht JavaScript. Die Themen und Erklärungen findest du in den verlinkten Artikeln und im Lexikon.</p></noscript>
+  <div id="wt-start">
+    <p class="wt-titel" id="wt-titel">Börsen-Wissenstest</p>
+    <p class="wt-unter">Wähle eine Stufe. Jede hat 10 Fragen, nach jeder Antwort folgt die Erklärung.</p>
+    <div class="wt-stufen">
+      <button class="wt-knopf" type="button" data-stufe="0">Stufe 1: Einstieg <small>Aktie, ETF, Depot</small></button>
+      <button class="wt-knopf" type="button" data-stufe="1">Stufe 2: Fortgeschritten <small>Charts, Orders, Kosten</small></button>
+      <button class="wt-knopf" type="button" data-stufe="2">Stufe 3: Profi <small>Risiko, Indikatoren</small></button>
+      <button class="wt-knopf voll" type="button" data-stufe="alle">Alle 30 Fragen</button>
+    </div>
+  </div>
+  <div id="wt-runde" hidden>
+    <div class="wt-kopf"><span id="wt-stufe"></span><span id="wt-zaehler"></span></div>
+    <div class="wt-balken" aria-hidden="true"><i id="wt-balken"></i></div>
+    <p class="wt-frage" id="wt-frage" tabindex="-1"></p>
+    <div class="wt-antworten" id="wt-antworten"></div>
+    <div class="wt-erklaerung" id="wt-erklaerung" aria-live="polite" hidden></div>
+    <div class="wt-weiter" id="wt-weiter-box" hidden><button class="wt-knopf voll" id="wt-weiter" type="button">Weiter</button></div>
+  </div>
+  <div id="wt-ende" class="wt-ergebnis" hidden>
+    <p class="wt-unter" id="wt-ende-stufe"></p>
+    <p class="wt-punkte" id="wt-punkte" tabindex="-1"></p>
+    <p class="wt-urteil" id="wt-urteil"></p>
+    <p class="wt-unter" id="wt-tipp"></p>
+    <img class="wt-karte" id="wt-karte" alt="" width="1080" height="1080">
+    <div class="wt-aktionen">
+      <button class="wt-knopf voll" id="wt-teilen" type="button">Ergebnis als Bild teilen</button>
+      <button class="wt-knopf" id="wt-naechste" type="button" hidden></button>
+      <button class="wt-knopf" id="wt-nochmal" type="button">Andere Stufe wählen</button>
+    </div>
+    <p class="wt-hinweis">Das Bild entsteht in deinem Browser. Es wird nichts gespeichert oder gesendet. Zur Bildung, keine Anlageberatung.</p>
+  </div>
+</section>
+<script>
+(function () {
+  'use strict';
+  var wurzel = document.getElementById('wt');
+  if (!wurzel) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var L = 'lexikon.html#';
+  // [Frage, [Antworten], Index der richtigen Antwort, Erklärung, Link, Linktext]
+  var STUFEN = [
+    { name: 'Stufe 1: Einstieg', fragen: [
+      ['Was kaufst du mit einer Aktie?', ['Einen Anteil an einem Unternehmen', 'Einen Kredit an ein Unternehmen', 'Ein Recht auf feste Zinsen', 'Einen Gutschein für Produkte'], 0,
+        'Mit einer Aktie wirst du Miteigentümer einer Aktiengesellschaft. Steigt der Wert des Unternehmens, steigt meist auch der Kurs, und umgekehrt.', L + 'aktie', 'Lexikon: Aktie'],
+      ['Was ist ein ETF?', ['Ein Fonds, der an der Börse gehandelt wird und meist einen Index nachbildet', 'Eine Aktie mit Kapitalgarantie', 'Ein Sparbuch bei der Börse', 'Eine Steuer auf Kursgewinne'], 0,
+        'ETF steht für Exchange Traded Fund. Mit einem Anteil steckst du dein Geld in viele Wertpapiere auf einmal, bei einem Aktien-ETF also in viele Unternehmen. Vor Kursverlusten schützt das nicht.', 'etf-einfach-erklaert.html', 'Was ist ein ETF?'],
+      ['Was bedeutet „bärisch“ an der Börse?', ['Jemand rechnet mit fallenden Kursen', 'Jemand rechnet mit steigenden Kursen', 'Die Börse ist geschlossen', 'Eine Aktie zahlt eine Dividende'], 0,
+        'Der Bär steht für fallende Kurse, der Bulle für steigende. Bärisch und bullisch beschreiben eine Erwartung, keine Gewissheit.', 'bulle-und-baer.html', 'Bulle und Bär'],
+      ['Was ist eine Dividende?', ['Ein Teil des Gewinns, den ein Unternehmen an seine Aktionäre auszahlt', 'Die Gebühr, die der Broker verlangt', 'Der Gewinn beim Verkauf einer Aktie', 'Zinsen auf das Guthaben im Depot'], 0,
+        'Ob und wie viel ausgezahlt wird, beschließt in Deutschland die Hauptversammlung der Aktionäre. Eine Pflicht zur Dividende gibt es nicht.', L + 'dividende', 'Lexikon: Dividende'],
+      ['Was macht ein Broker?', ['Er führt deine Kauf- und Verkaufsaufträge an der Börse aus', 'Er garantiert dir Gewinne', 'Er legt die Aktienkurse fest', 'Er berechnet den DAX'], 0,
+        'Über den Broker kaufst und verkaufst du Wertpapiere, meist per App. Die Kurse entstehen an der Börse aus Angebot und Nachfrage.', L + 'broker', 'Lexikon: Broker'],
+      ['Was heißt Diversifikation?', ['Geld auf viele verschiedene Anlagen verteilen', 'Alles in eine einzige Aktie stecken', 'Möglichst oft kaufen und verkaufen', 'Nur in deutsche Aktien investieren'], 0,
+        'Wer streut, ist weniger abhängig vom Schicksal eines einzelnen Unternehmens. Verluste des ganzen Marktes verhindert das nicht.', L + 'diversifikation', 'Lexikon: Diversifikation'],
+      ['Wofür steht die Abkürzung DAX?', ['Deutscher Aktienindex', 'Deutsche Anlagebörse', 'Depot-Aktien-Index', 'Dividenden-Aktien-Index'], 0,
+        'Der DAX bündelt die Entwicklung der 40 größten deutschen Börsenunternehmen in einer Zahl.', 'dax-einfach-erklaert.html', 'Was ist der DAX?'],
+      ['Was ist ein Depot?', ['Ein Konto, in dem deine Wertpapiere verwahrt werden', 'Ein anderer Name für die Börse in Frankfurt', 'Ein anderes Wort für Dividende', 'Eine Versicherung gegen Kursverluste'], 0,
+        'Ohne Depot kannst du keine Aktien oder ETFs kaufen. Du eröffnest es bei einer Bank oder einem Broker.', L + 'depot', 'Lexikon: Depot'],
+      ['Was ist ein Sparplan?', ['Du legst regelmäßig einen festen Betrag an, zum Beispiel jeden Monat', 'Ein Kredit für den Kauf von Aktien', 'Eine einmalige große Anlage', 'Ein Vertrag, der das Verkaufen verbietet'], 0,
+        'Mit einem Sparplan musst du nicht den richtigen Zeitpunkt abpassen. Bei niedrigen Kursen kaufst du automatisch mehr Anteile.', L + 'sparplan', 'Lexikon: Sparplan'],
+      ['Was bedeutet Zinseszins?', ['Erträge bringen selbst wieder Erträge, weil sie angelegt bleiben', 'Zinsen werden doppelt besteuert', 'Zinsen gibt es nur im ersten Jahr', 'Die Bank verlangt Strafzinsen'], 0,
+        'Am Anfang wirkt der Effekt klein, über Jahrzehnte wird er groß.', 'zinseszins-einfach-erklaert.html', 'Zinseszins einfach erklärt']
+    ] },
+    { name: 'Stufe 2: Fortgeschritten', fragen: [
+      ['Was zeigt eine grüne Kerze im Kerzenchart?', ['Der Kurs schloss höher, als er eröffnet hat', 'Der Kurs schloss tiefer, als er eröffnet hat', 'Der Handel wurde unterbrochen', 'Das Unternehmen hat eine Dividende gezahlt'], 0,
+        'Der Körper reicht von der Eröffnung bis zum Schluss. Grün heißt gestiegen, rot heißt gefallen. Die Dochte zeigen Hoch und Tief.', 'kerzenchart-lesen.html', 'Kerzenchart lesen'],
+      ['Was ist eine Unterstützung im Chart?', ['Eine Zone, an der fallende Kurse schon öfter gestoppt haben', 'Das Kursziel eines Analysten', 'Der höchste Kurs des Jahres', 'Eine staatliche Hilfe für Unternehmen'], 0,
+        'An Unterstützungen kaufen oft viele, deshalb dreht der Kurs dort häufiger. Bricht sie, kann sie später zum Widerstand werden.', 'unterstuetzung-widerstand.html', 'Unterstützung und Widerstand'],
+      ['Was ist der Spread?', ['Der Unterschied zwischen Kaufkurs und Verkaufskurs', 'Die jährliche Gebühr für das Depot', 'Der Kursanstieg an einem Tag', 'Der Anteil einer Aktie am DAX'], 0,
+        'Du kaufst zum höheren Briefkurs und verkaufst zum niedrigeren Geldkurs. Die Differenz ist ein Kostenpunkt, der bei vielen Trades zählt.', L + 'spread', 'Lexikon: Spread'],
+      ['Was macht eine Limit-Order?', ['Sie wird nur zu deinem festgelegten Preis oder besser ausgeführt', 'Sie wird sofort zum nächsten verfügbaren Preis ausgeführt', 'Sie begrenzt, wie viele Aktien du besitzen darfst', 'Sie schützt sicher vor Verlusten'], 0,
+        'Mit einem Limit bestimmst du den Preis. Dafür kann es passieren, dass die Order gar nicht ausgeführt wird.', L + 'limit-order', 'Lexikon: Limit-Order'],
+      ['Wofür ist ein Stop-Loss gedacht?', ['Um Verluste zu begrenzen: Erreicht der Kurs eine Marke, wird verkauft', 'Um Gewinne zu garantieren', 'Um den Handel an der Börse anzuhalten', 'Um Steuern zu sparen'], 0,
+        'Ein Stop-Loss legt vorher fest, wann du aussteigst. Bei Kurslücken kann der Verkauf allerdings deutlich unter der Marke passieren.', L + 'stop-loss', 'Lexikon: Stop-Loss'],
+      ['Was gibt die TER eines ETF an?', ['Die laufenden Kosten pro Jahr in Prozent', 'Die erwartete Rendite', 'Die Zahl der Aktien im Fonds', 'Die Steuer auf Ausschüttungen'], 0,
+        'Die Gesamtkostenquote wird laufend aus dem Fondsvermögen entnommen. Über viele Jahre machen schon kleine Unterschiede viel aus.', L + 'ter', 'Lexikon: TER'],
+      ['Was unterscheidet einen thesaurierenden von einem ausschüttenden Fonds?', ['Der thesaurierende legt Erträge wieder an, der ausschüttende zahlt sie aus', 'Der thesaurierende zahlt Erträge aus, der ausschüttende legt sie wieder an', 'Der thesaurierende ist steuerfrei', 'Es gibt keinen Unterschied'], 0,
+        'Thesaurierend heißt: Dividenden bleiben im Fonds und wachsen mit. Ausschüttend heißt: Sie landen auf deinem Konto.', L + 'thesaurierend', 'Lexikon: Thesaurierend'],
+      ['Ein KGV von 20 bedeutet …', ['Du zahlst für die Aktie das 20-Fache des Jahresgewinns je Aktie', 'Die Aktie steigt jedes Jahr um 20 %', 'Die Aktie zahlt 20 % Dividende', 'Das Unternehmen hat 20 Millionen Euro Gewinn'], 0,
+        'Das Kurs-Gewinn-Verhältnis ist der Kurs geteilt durch den Gewinn je Aktie. Ob 20 viel oder wenig ist, zeigt erst der Vergleich.', 'kgv-einfach-erklaert.html', 'KGV einfach erklärt'],
+      ['Was zeigt das Volumen?', ['Wie viele Aktien in einem Zeitraum gehandelt wurden', 'Den Börsenwert des Unternehmens', 'Die Höhe der Dividende', 'Die Zahl der Aktionäre'], 0,
+        'Bewegungen mit hohem Volumen gelten als aussagekräftiger, weil viele Marktteilnehmer mitmachen.', L + 'volumen', 'Lexikon: Volumen'],
+      ['Woran erkennst du eine Hammer-Kerze?', ['Kleiner Körper oben, langer unterer Docht', 'Sehr langer grüner Körper ohne Dochte', 'Eine Lücke zwischen zwei Kerzen', 'Drei rote Kerzen hintereinander'], 0,
+        'Der untere Docht ist mindestens doppelt so lang wie der Körper. Nach einem Abwärtstrend kann das eine Wende ankündigen, braucht aber eine Bestätigung.', 'hammer-kerze.html', 'Hammer-Kerze']
+    ] },
+    { name: 'Stufe 3: Profi', fragen: [
+      ['Eine Aktie fällt um 50 %. Wie stark muss sie danach steigen, um wieder beim alten Kurs zu sein?', ['Um 100 %', 'Um 50 %', 'Um 75 %', 'Um 25 %'], 0,
+        'Aus 100 € werden 50 €. Von 50 € zurück auf 100 € sind plus 100 %. Deshalb wiegen große Verluste so schwer.', 'trading-ueben.html', 'Trading üben: Übung 8'],
+      ['Was misst der RSI?', ['Wie stark die Anstiege im Verhältnis zu den Rückgängen zuletzt waren, auf einer Skala von 0 bis 100', 'Wie schnell der Gewinn eines Unternehmens wächst', 'Wie hoch die Zinsen sind', 'Wie viele Aktien gehandelt wurden'], 0,
+        'Der Relative-Stärke-Index wird meist über 14 Tage berechnet. Er zeigt den Schwung, keine sichere Richtung.', 'rsi-einfach-erklaert.html', 'RSI einfach erklärt'],
+      ['Ein RSI über 70 heißt …', ['Der Kurs gilt als überkauft, kann aber weiter steigen', 'Der Kurs muss bald fallen', 'Die Aktie ist besonders günstig', 'Der Handel wird gestoppt'], 0,
+        'In starken Aufwärtstrends bleibt der RSI oft lange über 70. Überkauft ist deshalb kein Verkaufssignal.', L + 'ueberkauft-und-ueberverkauft', 'Lexikon: Überkauft und überverkauft'],
+      ['Wie entsteht die MACD-Linie in der Standardeinstellung?', ['EMA 12 minus EMA 26', 'SMA 200 minus SMA 50', 'RSI mal zwei', 'Tageshoch minus Tagestief'], 0,
+        'Die Signallinie ist ein EMA 9 der MACD-Linie, das Histogramm zeigt den Abstand zwischen beiden. Daher die Einstellung 12, 26, 9.', 'macd-einfach-erklaert.html', 'MACD einfach erklärt'],
+      ['Dein Kursziel liegt 6 € über dem Einstieg, dein Stop 2 € darunter. Wie hoch ist das Chance-Risiko-Verhältnis?', ['3 : 1', '1 : 3', '2 : 1', '6 : 1'], 0,
+        'Möglicher Gewinn geteilt durch möglichen Verlust: 6 € ÷ 2 € = 3. Ob das Ziel erreichbar ist, sagt das Verhältnis allein nicht.', 'chance-risiko-verhaeltnis.html', 'Chance-Risiko-Verhältnis'],
+      ['Du hast 10.000 € und riskierst 1 % pro Trade. Dein Stop liegt 2 € unter dem Einstieg. Wie viele Aktien kaufst du höchstens?', ['50', '100', '500', '20'], 0,
+        '1 % von 10.000 € sind 100 € Risiko. 100 € ÷ 2 € Abstand zum Stop = 50 Aktien.', 'positionsgroesse-berechnen.html', 'Positionsgröße berechnen'],
+      ['Was ist ein Leerverkauf?', ['Du verkaufst geliehene Aktien und hoffst, sie später billiger zurückzukaufen', 'Ein Verkauf ohne Gebühren', 'Der Verkauf aller Aktien im Depot', 'Ein Verkauf außerhalb der Handelszeiten'], 0,
+        'Leerverkäufer gewinnen, wenn der Kurs fällt. Steigt er, ist der mögliche Verlust theoretisch unbegrenzt.', L + 'leerverkauf', 'Lexikon: Leerverkauf'],
+      ['Ein Produkt hat den Hebel 10. Was passiert, wenn der Basiswert um 5 % fällt?', ['Die Position verliert etwa 50 %', 'Die Position verliert etwa 5 %', 'Die Position verliert etwa 0,5 %', 'Die Position gewinnt etwa 50 %'], 0,
+        'Ein Hebel vervielfacht Gewinne und Verluste. Vereinfacht gerechnet, ohne Kosten: 10 × 5 % = 50 %.', L + 'hebel', 'Lexikon: Hebel'],
+      ['Wann gilt eine Schulter-Kopf-Schulter-Formation als bestätigt?', ['Wenn der Kurs die Nackenlinie nach unten durchbricht', 'Sobald der Kopf zu sehen ist', 'Wenn die rechte Schulter höher als der Kopf steigt', 'Wenn das Volumen steigt, egal wo der Kurs steht'], 0,
+        'Vorher ist die Formation nur eine Möglichkeit. Viele warten zusätzlich auf einen Schlusskurs unter der Nackenlinie.', 'schulter-kopf-schulter.html', 'Schulter-Kopf-Schulter'],
+      ['Was beschreibt der Erwartungswert eines Trading-Systems?', ['Den durchschnittlichen Gewinn oder Verlust pro Trade über viele Trades', 'Den höchsten möglichen Gewinn eines Trades', 'Den Anteil der Gewinntrades', 'Den erwarteten Kurs in einem Jahr'], 0,
+        'Eine hohe Trefferquote reicht nicht: Entscheidend ist, wie groß Gewinne und Verluste im Schnitt sind.', L + 'erwartungswert', 'Lexikon: Erwartungswert']
+    ] }
+  ];
+
+  var stand = null;   // { stufen: [0], liste: [[stufe, nr]], pos, richtig: [je Stufe], reihenfolge }
+  function mischen(n) { var a = []; for (var i = 0; i < n; i++) a.push(i); for (var j = n - 1; j > 0; j--) { var k = Math.floor(Math.random() * (j + 1)); var t = a[j]; a[j] = a[k]; a[k] = t; } return a; }
+  function zeige(teil) { ['wt-start', 'wt-runde', 'wt-ende'].forEach(function (id) { $(id).hidden = id !== teil; }); }
+
+  function starte(auswahl) {
+    var stufen = auswahl === 'alle' ? [0, 1, 2] : [Number(auswahl)];
+    var liste = [];
+    stufen.forEach(function (s) { STUFEN[s].fragen.forEach(function (f, nr) { liste.push([s, nr]); }); });
+    stand = { stufen: stufen, liste: liste, pos: 0, richtig: [0, 0, 0] };
+    zeige('wt-runde');
+    frage();
+  }
+
+  function frage() {
+    var s = stand.liste[stand.pos][0], f = STUFEN[s].fragen[stand.liste[stand.pos][1]];
+    $('wt-stufe').textContent = STUFEN[s].name;
+    $('wt-zaehler').textContent = 'Frage ' + (stand.pos + 1) + ' von ' + stand.liste.length;
+    $('wt-balken').style.width = (stand.pos / stand.liste.length * 100) + '%';
+    $('wt-frage').textContent = f[0];
+    var box = $('wt-antworten'); box.textContent = '';
+    var folge = mischen(f[1].length), buchstaben = 'ABCD';
+    folge.forEach(function (i, platz) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'wt-antwort'; b.dataset.richtig = i === f[2] ? '1' : '0';
+      var m = document.createElement('b'); m.textContent = buchstaben[platz]; b.appendChild(m);
+      b.appendChild(document.createTextNode(f[1][i]));
+      b.addEventListener('click', function () { antworte(b, f, s); });
+      box.appendChild(b);
+    });
+    $('wt-erklaerung').hidden = true; $('wt-weiter-box').hidden = true;
+    if (stand.pos > 0) $('wt-frage').focus({ preventScroll: true });
+  }
+
+  function antworte(knopf, f, s) {
+    var ok = knopf.dataset.richtig === '1';
+    if (ok) stand.richtig[s]++;
+    [].forEach.call($('wt-antworten').children, function (b) {
+      b.disabled = true;
+      if (b.dataset.richtig === '1') b.classList.add('richtig');
+      else if (b === knopf) b.classList.add('falsch');
+    });
+    var e = $('wt-erklaerung'); e.textContent = '';
+    var kopf = document.createElement('strong'); kopf.textContent = ok ? 'Richtig.' : 'Leider falsch. Richtig ist: ' + f[1][f[2]] + '.';
+    var text = document.createElement('span'); text.textContent = f[3] + ' Mehr dazu: ';
+    var a = document.createElement('a'); a.href = f[4]; a.textContent = f[5];
+    e.appendChild(kopf); e.appendChild(text); e.appendChild(a); e.appendChild(document.createTextNode('.'));
+    e.hidden = false;
+    $('wt-weiter').textContent = stand.pos + 1 < stand.liste.length ? 'Weiter' : 'Zum Ergebnis';
+    $('wt-weiter-box').hidden = false;
+    $('wt-weiter').focus({ preventScroll: true });
+  }
+
+  function urteil(anteil) {
+    if (anteil >= 0.9) return ['Sehr stark!', 'Du kennst dich richtig gut aus.'];
+    if (anteil >= 0.7) return ['Gut gemacht!', 'Die Grundlagen sitzen. Ein paar Lücken kannst du schnell schließen.'];
+    if (anteil >= 0.5) return ['Solide Basis', 'Lies die Erklärungen zu den falschen Antworten noch einmal nach.'];
+    return ['Guter Anfang', 'Mit den verlinkten Artikeln und dem Lexikon holst du schnell auf.'];
+  }
+
+  var bildDatei = null;
+  function ende() {
+    var gesamt = stand.liste.length, richtig = stand.stufen.reduce(function (n, s) { return n + stand.richtig[s]; }, 0);
+    var u = urteil(richtig / gesamt), titel = stand.stufen.length === 3 ? 'Alle drei Stufen' : STUFEN[stand.stufen[0]].name;
+    $('wt-ende-stufe').textContent = titel;
+    $('wt-punkte').textContent = richtig + ' von ' + gesamt;
+    $('wt-urteil').textContent = u[0];
+    $('wt-tipp').textContent = stand.stufen.length === 3
+      ? 'Stufe 1: ' + stand.richtig[0] + ' von 10 · Stufe 2: ' + stand.richtig[1] + ' von 10 · Stufe 3: ' + stand.richtig[2] + ' von 10. ' + u[1]
+      : u[1];
+    var naechste = stand.stufen.length === 1 && stand.stufen[0] < 2 ? stand.stufen[0] + 1 : null;
+    $('wt-naechste').hidden = naechste === null;
+    if (naechste !== null) { $('wt-naechste').textContent = 'Weiter mit ' + STUFEN[naechste].name; $('wt-naechste').dataset.stufe = naechste; }
+    zeige('wt-ende');
+    $('wt-punkte').focus({ preventScroll: true });
+    karte(titel, richtig, gesamt, u[0]);
+  }
+
+  // Ergebniskarte 1080 × 1080 im Look der Vorschaubilder (Violett, weiße runde Schrift)
+  function karte(titel, richtig, gesamt, spruch) {   // erst die runde Schrift laden, sonst zeichnet die Karte mit Ersatzschrift
+    var los = function () { zeichne(titel, richtig, gesamt, spruch); };
+    if (document.fonts && document.fonts.load) document.fonts.load('900 72px "IQ Nunito"').then(los, los); else los();
+  }
+  function zeichne(titel, richtig, gesamt, spruch) {
+    var c = document.createElement('canvas'); c.width = 1080; c.height = 1080;
+    var g = c.getContext('2d'), rund = '"IQ Nunito", ui-rounded, system-ui, sans-serif';
+    g.fillStyle = '#5A46E6'; g.fillRect(0, 0, 1080, 1080);
+    g.fillStyle = 'rgba(255,255,255,0.10)'; g.beginPath(); g.arc(930, 170, 260, 0, Math.PI * 2); g.fill();
+    g.fillStyle = '#FFFFFF'; g.textBaseline = 'alphabetic';
+    g.font = '800 44px ' + rund; g.fillText('InQuestly · Börsen-Wissenstest', 90, 150);
+    g.fillStyle = '#E4E0FF'; g.font = '700 40px ' + rund; g.fillText(titel, 90, 330);
+    g.fillStyle = '#FFFFFF'; g.font = '900 230px ' + rund; g.fillText(String(richtig), 80, 560);
+    var breite = g.measureText(String(richtig)).width;
+    g.font = '900 84px ' + rund; g.fillText('von ' + gesamt, 80 + breite + 30, 560);
+    g.font = '900 72px ' + rund; g.fillText(spruch, 90, 700);
+    g.fillStyle = '#FFC83A'; g.fillRect(90, 760, 160, 12);
+    g.fillStyle = '#E4E0FF'; g.font = '700 38px ' + rund;
+    g.fillText('Wie viel schaffst du? 30 Fragen in drei Stufen,', 90, 860);
+    g.fillText('kostenlos und ohne Anmeldung:', 90, 912);
+    g.fillStyle = '#FFFFFF'; g.font = '800 38px ' + rund; g.fillText('fotiadisapps.de/InQuestly/blog', 90, 990);
+    $('wt-karte').alt = 'Ergebniskarte: ' + richtig + ' von ' + gesamt + ' richtig, ' + titel + '.';
+    $('wt-karte').src = c.toDataURL('image/png');
+    bildDatei = null;
+    if (c.toBlob) c.toBlob(function (blob) { if (blob) bildDatei = blob; }, 'image/png');
+  }
+
+  function teilen() {
+    var name = 'boersen-wissenstest-ergebnis.png', text = 'Mein Ergebnis im Börsen-Wissenstest: ' + $('wt-punkte').textContent + ' richtig.';
+    var url = 'https://fotiadisapps.de/InQuestly/blog/boersen-wissenstest.html';
+    if (bildDatei && window.File && navigator.canShare) {
+      var datei = new File([bildDatei], name, { type: 'image/png' });
+      if (navigator.canShare({ files: [datei] })) {
+        navigator.share({ files: [datei], title: 'Börsen-Wissenstest', text: text + ' ' + url }).catch(function () {});
+        return;
+      }
+    }
+    var a = document.createElement('a'); a.href = $('wt-karte').src; a.download = name;   // ohne Teilen-Funktion: Bild herunterladen
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  [].forEach.call(wurzel.querySelectorAll('#wt-start [data-stufe]'), function (b) { b.addEventListener('click', function () { starte(b.dataset.stufe); }); });
+  $('wt-weiter').addEventListener('click', function () { stand.pos++; if (stand.pos < stand.liste.length) frage(); else ende(); });
+  $('wt-naechste').addEventListener('click', function () { starte($('wt-naechste').dataset.stufe); });
+  $('wt-nochmal').addEventListener('click', function () { zeige('wt-start'); });
+  $('wt-teilen').addEventListener('click', teilen);
+})();
+</script>
+<h2 id="so-funktioniert-der-test">So funktioniert der Test</h2>
+<ul><li><strong>Stufe 1: Einstieg.</strong> Grundbegriffe wie Aktie, ETF, Dividende, Depot und Sparplan.</li><li><strong>Stufe 2: Fortgeschritten.</strong> Kerzenchart, Unterstützung, Spread, Orderarten, Kosten und Kennzahlen.</li><li><strong>Stufe 3: Profi.</strong> Verlust-Mathematik, Indikatoren, Chance und Risiko, Positionsgröße und Hebel.</li></ul>
+<p>Die Antworten werden bei jedem Durchgang neu gemischt. Am Ende siehst du deine Punkte und bekommst eine Ergebniskarte als Bild. Unterstützt dein Browser das Teilen, öffnet sich das Teilen-Menü, sonst wird das Bild als Datei gespeichert.</p>
+<h2 id="was-der-test-abfragt">Was der Test abfragt</h2>
+<p>Alle Fragen betreffen Grundlagen, die lange gültig bleiben: keine aktuellen Kurse, keine Steuersätze und keine Tipps zu einzelnen Aktien. Wer eine Stufe nicht schafft, findet die Themen in diesen Artikeln:</p>
+<ul><li>Stufe 1: <a href="boerse-lernen-einstieg.html">Börse lernen für Anfänger</a>, <a href="etf-einfach-erklaert.html">Was ist ein ETF?</a> und <a href="zinseszins-einfach-erklaert.html">Zinseszins einfach erklärt</a></li><li>Stufe 2: <a href="kerzenchart-lesen.html">Kerzenchart lesen</a>, <a href="unterstuetzung-widerstand.html">Unterstützung und Widerstand</a> und <a href="kgv-einfach-erklaert.html">KGV einfach erklärt</a></li><li>Stufe 3: <a href="chance-risiko-verhaeltnis.html">Chance-Risiko-Verhältnis</a>, <a href="positionsgroesse-berechnen.html">Positionsgröße berechnen</a>, <a href="rsi-einfach-erklaert.html">RSI</a> und <a href="macd-einfach-erklaert.html">MACD</a></li></ul>
+<p>Manche Anbieter nennen ihre Kurse und Tests „Börsenführerschein“. Dieser Test ist ein kostenloser Selbsttest ohne Zertifikat: Er zeigt dir, wo du stehst, und führt dich zu den Erklärungen.</p>
+<h2 id="weiter-ueben">Weiter üben</h2>
+<p>Wenn du wissen willst, ob du Kursbewegungen richtig einschätzt, spiel das <a href="../quiz.html">Börsen-Quiz</a> mit fünf echten Börsenmomenten oder das Chart-Spiel <a href="../live/">Bulle oder Bär live</a>. Beide laufen ohne Anmeldung im Browser. Den Lernweg für Charts zeigt der Fahrplan <a href="chartanalyse-lernen.html">Chartanalyse lernen</a>.</p>
+<p>In InQuestly lernst du die Grundlagen in Lektionen von rund fünf Minuten mit Lernkarten und Quiz. Vier Kurse sind gratis, darunter „Investieren 101“ und „Charttechnik &amp; Muster“.</p>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Wie viele Fragen hat der Börsen-Wissenstest?</summary><p>30 Fragen in drei Stufen mit je 10 Fragen: Einstieg, Fortgeschritten und Profi. Du kannst eine Stufe einzeln spielen oder alle 30 am Stück.</p></details>
+<details><summary>Ist der Test kostenlos?</summary><p>Ja. Er läuft im Browser, ohne Anmeldung und ohne E-Mail-Adresse. Deine Antworten werden nicht gespeichert oder gesendet.</p></details>
+<details><summary>Bekomme ich ein Zertifikat?</summary><p>Nein. Der Test ist ein Selbsttest zum Lernen. Am Ende bekommst du eine Ergebniskarte als Bild, die du teilen kannst.</p></details>
+<details><summary>Wie schwer sind die Fragen?</summary><p>Stufe 1 fragt Grundbegriffe ab, Stufe 2 Charts, Orders und Kosten, Stufe 3 Risiko, Indikatoren und kleine Rechnungen. Für alle Stufen reicht Grundwissen aus den verlinkten Artikeln.</p></details>
+<details><summary>Was ist ein guter Wert im Wissenstest?</summary><p>Ab 7 von 10 richtigen Antworten sitzen die Grundlagen einer Stufe gut. Wichtiger als die Punkte sind die Erklärungen zu den falschen Antworten.</p></details>
+<details><summary>Kann ich den Test mehrmals machen?</summary><p>Ja, so oft du willst. Die Antworten werden bei jedem Durchgang neu gemischt.</p></details>
+<details><summary>Ersetzt der Test eine Anlageberatung?</summary><p>Nein. Er prüft Wissen über Begriffe und Zusammenhänge und gibt keine Empfehlungen für Käufe oder Verkäufe.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Börsen-Quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Teste dich:</b> Börsen-Quiz im Browser, 2 Minuten</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  
+  <aside class="autor">
+  <img src="../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> entwickelt InQuestly, eine App zum Börse lernen ohne echtes Geld. Der Blog erklärt die Grundlagen dazu verständlich und mit Beispielen. <a href="ueber-uns.html">Wie die Artikel entstehen</a></p>
+</aside>
+  <p class="hinweis-klein">Dieser Artikel dient der Bildung und ist keine Anlageberatung. Beispiele sind vereinfacht und ohne Steuern dargestellt.</p>
+  <aside class="cta">
+  <img src="../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Üben statt nur lesen</h2>
+  <p>In <strong>InQuestly</strong> lernst du solche Dinge in 5 Minuten am Tag: kurze Lektionen mit Quiz, Chart-Training und Prognosen gegen Freunde, ohne echtes Geld.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Im App Store laden</a> <span class="klein">Gratis für iPhone, mit In-App-Käufen</span></div>
+</aside>
+  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="was-ist-eine-aktie.html">Was ist eine Aktie? Einfach erklärt für Anfänger</a></li><li><a href="wie-funktioniert-die-boerse.html">Wie funktioniert die Börse? Einfach erklärt mit Beispiel</a></li><li><a href="finanzbildung.html">Finanzbildung: Warum sie fehlt und wie du sie nachholst</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../haftungsausschluss.html">Haftungsausschluss</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="lexikon.html">Börsenlexikon</a><a href="ueber-uns.html">Über uns</a><a href="feed.xml">RSS</a><a href="../quiz.html">Börsen-Quiz</a><a href="../presse.html">Presse</a><a href="../schule.html">Für Lehrkräfte</a>
+</div></footer>
+</body>
+</html>

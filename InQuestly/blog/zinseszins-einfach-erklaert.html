@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zinseszins einfach erklärt: Formel und Beispiel | InQuestly</title>
-<meta name="description" content="Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.">
+<title>Zinseszins berechnen: Formel, Rechner, Beispiel | InQuestly</title>
+<meta name="description" content="Zinseszins berechnen: Formel, Rechner, Rechenbeispiel, Tabelle und 72er-Regel. So wächst Geld über die Jahre und darum bringt früh anfangen so viel.">
 <link rel="canonical" href="https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html">
-<meta property="og:title" content="Zinseszins einfach erklärt: Formel und Beispiel | InQuestly">
-<meta property="og:description" content="Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.">
+<meta property="og:title" content="Zinseszins berechnen: Formel, Rechner, Beispiel | InQuestly">
+<meta property="og:description" content="Zinseszins berechnen: Formel, Rechner, Rechenbeispiel, Tabelle und 72er-Regel. So wächst Geld über die Jahre und darum bringt früh anfangen so viel.">
 <meta property="og:image" content="https://fotiadisapps.de/InQuestly/blog/og-zinseszins-einfach-erklaert.jpg">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
@@ -193,10 +193,65 @@ html:has(.abc) { scroll-padding-top: 140px; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
 </style>
-<link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html">
+<style data-einbau>
+/* Zinseszins- und Sparplanrechner (Baustein für build.py). Nur Farben und Schriften aus blog.css, keine fremden Dateien. */
+.zr { margin: 30px 0; padding: 22px; border: 1px solid var(--linie); border-radius: 24px; background: var(--karte); }
+.zr p, .zr details p { margin: 0; padding: 0; }
+.zr-titel { font: 900 1.25rem/1.2 var(--rund); letter-spacing: -0.01em; margin: 0 0 18px !important; }
+.zr-felder { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.zr-feld label, .zr-wahl legend { display: block; font: 800 .9375rem/1.3 var(--rund); margin: 0 0 6px; padding: 0; }
+.zr-eingabe { display: flex; align-items: center; min-height: 52px; padding: 0 14px; border: 2px solid var(--linie); border-radius: 14px; background: var(--grund); }
+.zr-eingabe:focus-within { border-color: var(--violett); outline: 3px solid var(--gelb); outline-offset: 2px; }
+.zr-eingabe.falsch { border-color: var(--faellt); }
+.zr-eingabe input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--text); font: 700 1.125rem/1.2 var(--schrift); padding: 12px 0; }
+.zr-eingabe input:focus { outline: none; }
+.zr-einheit { flex: none; margin-left: 8px; color: var(--text-2); font-weight: 700; }
+.zr-hilfe { margin-top: 6px !important; font-size: .875rem; line-height: 1.4; color: var(--text-2); }
+.zr-fehler { margin-top: 6px !important; font-size: .875rem; color: var(--faellt); font-weight: 700; }
+.zr details.zr-mehr { margin: 18px 0 0; border-top: 1px solid var(--linie); }
+.zr-mehr summary { font-size: 1rem; padding: 16px 44px 16px 0; }
+.zr-mehr .zr-felder { padding: 4px 0 18px; }
+.zr-wahl { grid-column: 1 / -1; border: 0; margin: 0; padding: 0; min-width: 0; }
+.zr-wahl div { display: flex; flex-wrap: wrap; gap: 10px; }
+.zr-wahl label { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 18px; border: 2px solid var(--linie); border-radius: 999px; cursor: pointer; font: 700 1rem/1.2 var(--schrift); }
+.zr-wahl input { width: 20px; height: 20px; margin: 0; accent-color: var(--violett); }
+.zr-wahl label:has(input:checked) { border-color: var(--violett); background: var(--nebel); }
+.zr-wahl label:focus-within { outline: 3px solid var(--gelb); outline-offset: 2px; }
+.zr-ergebnis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 22px 0 0; }
+.zr-kachel { padding: 14px 16px; border-radius: 18px; background: var(--nebel); }
+.zr-kachel span { display: block; font-size: .875rem; line-height: 1.35; color: var(--text-2); }
+.zr-kachel b { display: block; margin-top: 4px; font: 900 1.5rem/1.15 var(--rund); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.zr-kachel.haupt { background: var(--violett); color: #fff; }
+.zr-kachel.haupt span { color: #E4E0FF; }
+.zr-zusatz { margin-top: 12px !important; font-size: 1rem; color: var(--text-2); }
+.zr-zusatz b { color: var(--text); }
+.zr-kurve { margin: 20px 0 0; }
+.zr-kurve svg { display: block; width: 100%; height: auto; overflow: visible; }
+.zr-kurve .achse { fill: var(--text-2); font: 600 12px/1 var(--schrift); }
+.zr-kurve .gitter { stroke: var(--linie); stroke-width: 1; }
+.zr-legende { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px !important; font-size: .875rem; color: var(--text-2); }
+.zr-legende i { display: inline-block; width: 16px; height: 4px; margin-right: 7px; border-radius: 2px; vertical-align: middle; }
+.zr details.zr-tab { margin: 18px 0 0; border-top: 1px solid var(--linie); }
+.zr-tab summary { font-size: 1rem; padding: 16px 44px 16px 0; }
+.zr-tab .tabelle { margin: 4px 0 18px; max-height: 440px; overflow: auto; }
+.zr-tab table { font-size: .9375rem; }
+.zr-tab th, .zr-tab td { white-space: nowrap; font-variant-numeric: tabular-nums; padding: 10px 12px; }
+.zr-tab th:not(:first-child), .zr-tab td:not(:first-child) { text-align: right; }
+.zr-annahmen { margin-top: 18px !important; font-size: .9375rem; line-height: 1.55; color: var(--text-2); }
+.zr-annahmen b { color: var(--text); }
+.zr-weiter { margin-top: 12px !important; font-size: 1rem; }
+@media (max-width: 600px) {
+  .zr { padding: 18px 16px; border-radius: 20px; }
+  .zr-felder, .zr-ergebnis { grid-template-columns: 1fr; }
+  .zr-kachel b { font-size: 1.375rem; }
+  .zr-tab table { font-size: .875rem; }
+  .zr-tab th { white-space: normal; }
+  .zr-tab th, .zr-tab td { padding: 9px 8px; }
+}
+</style><link rel="alternate" hreflang="de" href="https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html">
 <link rel="alternate" hreflang="en" href="https://fotiadisapps.de/InQuestly/en/blog/compound-interest.html">
 <link rel="alternate" hreflang="x-default" href="https://fotiadisapps.de/InQuestly/en/blog/compound-interest.html">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel", "description": "Was ist der Zinseszins? Formel, Rechenbeispiel, Tabelle und 72er-Regel: So wächst Geld über die Jahre und darum bringt früh anfangen so viel.", "datePublished": "2026-12-01T12:00:00+01:00", "dateModified": "2026-12-12T12:00:00+01:00", "inLanguage": "de-DE", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/blog/og-zinseszins-einfach-erklaert.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html", "keywords": "Zinseszins, Zinseszins einfach erklärt, Zinseszins berechnen, Zinseszins Formel, Zinseszinseffekt, 72er-Regel, Sparplan, früh anfangen", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel", "item": "https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist der Zinseszins einfach erklärt?", "acceptedAnswer": {"@type": "Answer", "text": "Zinsen, die auf bereits erhaltene Zinsen anfallen, weil diese angelegt bleiben. Dadurch wächst Geld mit der Zeit immer schneller."}}, {"@type": "Question", "name": "Wie berechnet man den Zinseszins?", "acceptedAnswer": {"@type": "Answer", "text": "Endkapital = Startkapital × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €."}}, {"@type": "Question", "name": "Was ist die 72er-Regel?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Faustregel für die Verdopplungszeit: 72 geteilt durch den Zinssatz in Prozent. Bei 6 % verdoppelt sich Geld also in etwa 12 Jahren."}}, {"@type": "Question", "name": "Gibt es den Zinseszins auch bei Aktien und ETFs?", "acceptedAnswer": {"@type": "Answer", "text": "Streng genommen gibt es dort keine Zinsen. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden im Depot bleiben. Eine bestimmte Rendite ist dabei nicht garantiert."}}, {"@type": "Question", "name": "Wann lohnt sich der Zinseszins am meisten?", "acceptedAnswer": {"@type": "Answer", "text": "Je früher du anfängst, desto stärker wirkt er. Kleine Beträge über lange Zeit bringen oft mehr als große Beträge über kurze Zeit."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel", "description": "Zinseszins berechnen: Formel, Rechner, Rechenbeispiel, Tabelle und 72er-Regel. So wächst Geld über die Jahre und darum bringt früh anfangen so viel.", "datePublished": "2026-12-01T12:00:00+01:00", "dateModified": "2026-12-29T12:00:00+01:00", "inLanguage": "de-DE", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/blog/og-zinseszins-einfach-erklaert.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html", "keywords": "Zinseszins, Zinseszins einfach erklärt, Zinseszins berechnen, Zinseszinsrechner, Zinseszinseffekt spürbar, Zinseszins Formel, Zinseszinseffekt, 72er-Regel, Sparplan, früh anfangen", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel", "item": "https://fotiadisapps.de/InQuestly/blog/zinseszins-einfach-erklaert.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist der Zinseszins einfach erklärt?", "acceptedAnswer": {"@type": "Answer", "text": "Zinsen, die auf bereits erhaltene Zinsen anfallen, weil diese angelegt bleiben. Dadurch wächst Geld mit der Zeit immer schneller."}}, {"@type": "Question", "name": "Wie berechnet man den Zinseszins?", "acceptedAnswer": {"@type": "Answer", "text": "Endkapital = Startkapital × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €."}}, {"@type": "Question", "name": "Ab wann ist der Zinseszinseffekt spürbar?", "acceptedAnswer": {"@type": "Answer", "text": "Von Anfang an, aber zuerst kaum. Bei 10.000 € und 7 % pro Jahr bringt der Zinseszins nach zwei Jahren 49 € mehr als der einfache Zins, nach 10 Jahren 2.672 € und nach 30 Jahren über 45.000 €. Je länger das Geld liegt, desto stärker wirkt er."}}, {"@type": "Question", "name": "Gibt es einen Zinseszinsrechner?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, oben auf dieser Seite und ausführlicher als Zinseszinsrechner und Sparplanrechner mit Sparrate, Kosten, Inflation und Tabelle. Beide rechnen direkt in deinem Browser und speichern nichts."}}, {"@type": "Question", "name": "Was ist die 72er-Regel?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Faustregel für die Verdopplungszeit: 72 geteilt durch den Zinssatz in Prozent. Bei 6 % verdoppelt sich Geld also in etwa 12 Jahren."}}, {"@type": "Question", "name": "Gibt es den Zinseszins auch bei Aktien und ETFs?", "acceptedAnswer": {"@type": "Answer", "text": "Streng genommen gibt es dort keine Zinsen. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden im Depot bleiben. Eine bestimmte Rendite ist dabei nicht garantiert."}}, {"@type": "Question", "name": "Wann lohnt sich der Zinseszins am meisten?", "acceptedAnswer": {"@type": "Answer", "text": "Je früher du anfängst, desto stärker wirkt er. Kleine Beträge über lange Zeit bringen oft mehr als große Beträge über kurze Zeit."}}]}]</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -208,10 +263,10 @@ html:has(.abc) { scroll-padding-top: 140px; }
   <nav class="krumen" aria-label="Brotkrumen"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
   <p class="kicker">Geldanlage</p>
   <h1>Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel</h1>
-  <p class="meta">Von Stathis Fotiadis am 1. Dezember 2026. Lesezeit 4 Minuten.</p>
+  <p class="meta">Von Stathis Fotiadis am 1. Dezember 2026. Lesezeit 5 Minuten.</p>
   <p class="meta">Auch verfügbar in: <a href="../en/blog/compound-interest.html" hreflang="en" lang="en">English</a></p>
-  <p class="lead">Beim Zinseszins bringen Erträge selbst wieder Erträge. Am Anfang merkt man davon wenig, über Jahrzehnte macht er den größten Unterschied. Mit Formel, Tabellen und Rechenbeispielen.</p>
-  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#ein-einfaches-beispiel">Ein einfaches Beispiel</a></li><li><a href="#zins-und-zinseszins-im-vergleich">Zins und Zinseszins im Vergleich</a></li><li><a href="#die-formel">Die Formel</a></li><li><a href="#die-72er-regel">Die 72er-Regel</a></li><li><a href="#zinseszins-mit-sparplan-frueh-anfangen-zaehlt">Zinseszins mit Sparplan: Früh anfangen zählt</a></li><li><a href="#was-den-zinseszins-bremst">Was den Zinseszins bremst</a></li><li><a href="#zinseszins-in-inquestly-lernen">Zinseszins in InQuestly lernen</a></li></ol></nav>
+  <p class="lead">Zinseszins heißt, dass Erträge selbst wieder Erträge bringen, weil sie angelegt bleiben. Am Anfang merkt man davon wenig, über Jahrzehnte macht er den größten Unterschied. Mit Formel, Rechner, Tabellen und Rechenbeispielen.</p>
+  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#ein-einfaches-beispiel">Ein einfaches Beispiel</a></li><li><a href="#zins-und-zinseszins-im-vergleich">Zins und Zinseszins im Vergleich</a></li><li><a href="#die-formel">Die Formel</a></li><li><a href="#zinseszins-berechnen-der-rechner">Zinseszins berechnen: der Rechner</a></li><li><a href="#die-72er-regel">Die 72er-Regel</a></li><li><a href="#zinseszins-mit-sparplan-frueh-anfangen-zaehlt">Zinseszins mit Sparplan: Früh anfangen zählt</a></li><li><a href="#was-den-zinseszins-bremst">Was den Zinseszins bremst</a></li><li><a href="#zinseszins-in-inquestly-lernen">Zinseszins in InQuestly lernen</a></li></ol></nav>
   <figure class="appbild"><img src="bild-zinseszins-einfach-erklaert.jpg" alt="Die Lernkarte „Der Zinseszins“ aus der Lektion „Zinseszins &amp; Sparplan“ im Gratis-Kurs „Investieren 101“ von InQuestly." width="540" height="1174" loading="lazy"><figcaption>Die Lernkarte „Der Zinseszins“ aus der Lektion „Zinseszins &amp; Sparplan“ im Gratis-Kurs „Investieren 101“ von InQuestly.</figcaption></figure>
   <div class="text">
 <p>Den <strong>Zinseszins</strong> gibt es, wenn du Zinsen nicht abhebst, sondern angelegt lässt. Im nächsten Jahr bekommst du dann Zinsen auf dein Startkapital und zusätzlich auf die Zinsen aus dem Vorjahr. Dein Geld wächst dadurch nicht gleichmäßig, sondern jedes Jahr ein bisschen schneller.</p>
@@ -227,6 +282,220 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <p><strong>Endkapital = Startkapital × (1 + Zinssatz)^Jahre</strong></p>
 <p>Den Zinssatz setzt du als Dezimalzahl ein, 7 % also als 0,07. Für das Beispiel oben gilt 10.000 € × 1,07^10 = 19.671,51 €. „Hoch 10“ heißt: zehnmal mit 1,07 malnehmen. Jede Tabellenkalkulation rechnet das mit der Formel =10000*1,07^10.</p>
 <p>Wie oft die Zinsen gutgeschrieben werden, spielt eine kleinere Rolle. Werden die 7 % monatlich anteilig verzinst, werden aus 10.000 € in zehn Jahren 20.097 € statt 19.672 €.</p>
+<h2 id="zinseszins-berechnen-der-rechner">Zinseszins berechnen: der Rechner</h2>
+<p>Trag deine eigenen Zahlen ein. Voreingestellt ist das Beispiel von oben: 10.000 €, 7 % pro Jahr, 10 Jahre, jährliche Verzinsung. Mit monatlicher Sparrate, Kosten, Inflation und Tabelle für jedes Jahr rechnet der <a href="zinseszinsrechner.html">Zinseszinsrechner und Sparplanrechner</a>.</p>
+<section class="zr" data-variante="kompakt" aria-labelledby="zr-titel">
+  <p class="zr-titel" id="zr-titel">Zinseszinsrechner und Sparplanrechner</p>
+  <noscript><p class="zr-hilfe">Der Rechner braucht JavaScript. Die Formeln stehen im Text dieser Seite.</p></noscript>
+  <form class="zr-form" novalidate>
+    <div class="zr-felder">
+      <div class="zr-feld">
+        <label for="zr-start">Startbetrag</label>
+        <div class="zr-eingabe"><input id="zr-start" name="start" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-start-f"><span class="zr-einheit">€</span></div>
+        <p class="zr-fehler" id="zr-start-f" hidden></p>
+      </div>
+      <div class="zr-feld">
+        <label for="zr-rate">Monatliche Rate</label>
+        <div class="zr-eingabe"><input id="zr-rate" name="rate" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-rate-f"><span class="zr-einheit">€</span></div>
+        <p class="zr-fehler" id="zr-rate-f" hidden></p>
+      </div>
+      <div class="zr-feld">
+        <label for="zr-rendite">Rendite pro Jahr</label>
+        <div class="zr-eingabe"><input id="zr-rendite" name="rendite" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-rendite-h zr-rendite-f"><span class="zr-einheit">%</span></div>
+        <p class="zr-hilfe" id="zr-rendite-h">Annahme, keine Garantie. Minus-Werte sind möglich.</p>
+        <p class="zr-fehler" id="zr-rendite-f" hidden></p>
+      </div>
+      <div class="zr-feld">
+        <label for="zr-jahre">Laufzeit</label>
+        <div class="zr-eingabe"><input id="zr-jahre" name="jahre" type="text" inputmode="numeric" autocomplete="off" aria-describedby="zr-jahre-f"><span class="zr-einheit">Jahre</span></div>
+        <p class="zr-fehler" id="zr-jahre-f" hidden></p>
+      </div>
+    </div>
+    <details class="zr-mehr">
+      <summary>Kosten, Inflation und Verzinsung</summary>
+      <div class="zr-felder">
+        <div class="zr-feld">
+          <label for="zr-kosten">Kosten pro Jahr</label>
+          <div class="zr-eingabe"><input id="zr-kosten" name="kosten" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-kosten-h zr-kosten-f"><span class="zr-einheit">%</span></div>
+          <p class="zr-hilfe" id="zr-kosten-h">Zum Beispiel die laufenden Kosten (TER) eines ETF.</p>
+          <p class="zr-fehler" id="zr-kosten-f" hidden></p>
+        </div>
+        <div class="zr-feld">
+          <label for="zr-inflation">Inflation pro Jahr</label>
+          <div class="zr-eingabe"><input id="zr-inflation" name="inflation" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-inflation-h zr-inflation-f"><span class="zr-einheit">%</span></div>
+          <p class="zr-hilfe" id="zr-inflation-h">Zeigt zusätzlich, was der Endwert in heutigem Geld wert ist.</p>
+          <p class="zr-fehler" id="zr-inflation-f" hidden></p>
+        </div>
+        <fieldset class="zr-wahl">
+          <legend>Zinsen gutschreiben</legend>
+          <div>
+            <label><input type="radio" name="modus" value="monatlich">monatlich</label>
+            <label><input type="radio" name="modus" value="jaehrlich">jährlich</label>
+          </div>
+        </fieldset>
+      </div>
+    </details>
+  </form>
+  <div class="zr-ergebnis" aria-live="polite">
+    <div class="zr-kachel haupt"><span id="zr-l-wert">Endwert</span><b id="zr-wert">–</b></div>
+    <div class="zr-kachel"><span>Eingezahlt</span><b id="zr-ein">–</b></div>
+    <div class="zr-kachel"><span id="zr-l-zins">Zinsen und Erträge</span><b id="zr-zins">–</b></div>
+  </div>
+  <p class="zr-zusatz" id="zr-zusatz" hidden></p>
+  <div class="zr-kurve">
+    <svg id="zr-svg" role="img" aria-label="Verlauf von Endwert und Einzahlungen über die Jahre"></svg>
+    <p class="zr-legende" aria-hidden="true"><span><i style="background:var(--violett)"></i>Wert</span><span><i style="background:var(--text-2)"></i>Eingezahlt</span><span id="zr-leg-real" hidden><i style="background:var(--gruen)"></i>Wert in heutigem Geld</span></p>
+  </div>
+  <details class="zr-tab">
+    <summary>Tabelle pro Jahr</summary>
+    <div class="tabelle"><table><thead><tr id="zr-kopf"></tr></thead><tbody id="zr-zeilen"></tbody></table></div>
+  </details>
+  <p class="zr-annahmen"><b>So rechnet der Rechner:</b> Die Raten gehen am Ende jedes Monats ein. <b>Monatlich:</b> Jeden Monat gibt es ein Zwölftel der Jahresrendite, und die Erträge werden sofort wieder angelegt. <b>Jährlich:</b> Erträge werden einmal am Jahresende gutgeschrieben, Raten aus dem laufenden Jahr bekommen bis dahin anteilige Erträge. Kosten werden von der Rendite abgezogen. Die Rendite bleibt jedes Jahr gleich, echte Anlagen schwanken und können Verluste machen. Ergebnisse auf ganze Euro gerundet. <b>Vor Steuern, Beispielrechnung, keine Anlageberatung.</b></p>
+  <p class="zr-weiter" id="zr-weiter" hidden>Mit Tabelle, Kosten und Inflation: <a href="zinseszinsrechner.html">zum großen Zinseszinsrechner</a></p>
+</section>
+<script>
+(function () {
+  var wurzel = document.querySelector('.zr');
+  if (!wurzel) return;
+  var kompakt = wurzel.getAttribute('data-variante') === 'kompakt';
+  var form = wurzel.querySelector('.zr-form');
+  var $ = function (id) { return document.getElementById(id); };
+
+  /*RECHNUNG-START*/
+  // Reine Rechnung, ohne Seite. Raten am Monatsende. Kosten werden von der Rendite abgezogen.
+  function rechne(e) {
+    var r = (e.rendite - e.kosten) / 100, q = r / 12, wert = e.start, ein = e.start, jahre = [];
+    for (var j = 1; j <= e.jahre; j++) {
+      if (e.modus === 'monatlich') {
+        for (var m = 0; m < 12; m++) wert = wert * (1 + q) + e.rate;
+      } else {
+        // Raten am Ende der Monate 1 bis 12 bekommen 11/12, 10/12 ... 0/12 der Jahresrendite: zusammen 5,5 Raten mal r.
+        wert = wert * (1 + r) + 12 * e.rate + e.rate * r * 5.5;
+      }
+      ein += 12 * e.rate;
+      jahre.push({ jahr: j, ein: ein, wert: wert, real: wert / Math.pow(1 + e.inflation / 100, j) });
+    }
+    return jahre;
+  }
+  /*RECHNUNG-ENDE*/
+
+  var GRENZEN = {
+    start: [0, 100000000, 'zwischen 0 und 100.000.000 €'], rate: [0, 1000000, 'zwischen 0 und 1.000.000 €'],
+    rendite: [-20, 30, 'zwischen −20 und 30 %'], jahre: [1, 80, 'zwischen 1 und 80 Jahren, ganze Jahre'],
+    kosten: [0, 5, 'zwischen 0 und 5 %'], inflation: [0, 20, 'zwischen 0 und 20 %']
+  };
+  var VORGABE = kompakt
+    ? { start: 10000, rate: 0, rendite: 7, jahre: 10, kosten: 0, inflation: 0, modus: 'jaehrlich' }
+    : { start: 0, rate: 100, rendite: 7, jahre: 30, kosten: 0, inflation: 0, modus: 'monatlich' };
+
+  var ganz = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 });
+  var komma = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
+  function euro(x) { return ganz.format(Math.round(x)).replace('-', '−') + ' €'; }
+  function kurz(x) {
+    if (Math.abs(x) >= 1e6) return komma.format(Math.round(x / 1e4) / 100) + ' Mio. €';
+    if (Math.abs(x) >= 1e4) return ganz.format(Math.round(x / 1e3)) + ' Tsd. €';
+    return ganz.format(Math.round(x)) + ' €';
+  }
+  function zahl(s) {
+    s = String(s).replace(/[\s€%]/g, '').replace('−', '-');
+    if (s === '') return NaN;
+    if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, '').replace(',', '.');   // 10.000 oder 1.000,50
+    else s = s.replace(',', '.');
+    return /^-?\d*\.?\d+$/.test(s) ? Number(s) : NaN;
+  }
+
+  function lesen() {
+    var e = {}, gut = true;
+    Object.keys(GRENZEN).forEach(function (k) {
+      var feld = $('zr-' + k), fehler = $('zr-' + k + '-f'), g = GRENZEN[k], v = zahl(feld.value);
+      if (k !== 'start' && k !== 'rate' && k !== 'rendite' && k !== 'jahre' && feld.value.trim() === '') v = 0;   // Kosten und Inflation dürfen leer sein
+      var ok = !isNaN(v) && v >= g[0] && v <= g[1] && (k !== 'jahre' || Math.round(v) === v);
+      feld.parentNode.classList.toggle('falsch', !ok);
+      feld.setAttribute('aria-invalid', ok ? 'false' : 'true');
+      fehler.hidden = ok; fehler.textContent = ok ? '' : 'Bitte eine Zahl ' + g[2] + ' eingeben.';
+      if (!ok) gut = false;
+      e[k] = v;
+    });
+    var gewaehlt = form.querySelector('input[name="modus"]:checked');
+    e.modus = gewaehlt ? gewaehlt.value : 'monatlich';
+    return gut ? e : null;
+  }
+
+  function kurve(jahre, e) {
+    var svg = $('zr-svg'), b = Math.max(280, Math.round(svg.parentNode.clientWidth || 600)), h = 230;
+    var links = 76, rechts = 10, oben = 12, unten = 28, pb = b - links - rechts, ph = h - oben - unten;
+    var punkte = [{ jahr: 0, ein: e.start, wert: e.start, real: e.start }].concat(jahre);
+    var max = 0;
+    punkte.forEach(function (p) { max = Math.max(max, p.wert, p.ein); });
+    if (max <= 0) max = 1;
+    var x = function (j) { return links + pb * j / e.jahre; }, y = function (v) { return oben + ph * (1 - v / max); };
+    var linie = function (feld) { return punkte.map(function (p, i) { return (i ? 'L' : 'M') + x(p.jahr).toFixed(1) + ' ' + y(p[feld]).toFixed(1); }).join(' '); };
+    var s = '';
+    [0, 0.5, 1].forEach(function (t) {
+      var yy = y(max * t).toFixed(1);
+      s += '<line class="gitter" x1="' + links + '" x2="' + (b - rechts) + '" y1="' + yy + '" y2="' + yy + '"/>';
+      s += '<text class="achse" x="' + (links - 8) + '" y="' + yy + '" text-anchor="end" dominant-baseline="middle">' + kurz(max * t) + '</text>';
+    });
+    var mitte = Math.round(e.jahre / 2);
+    [0, mitte, e.jahre].filter(function (v, i, a) { return a.indexOf(v) === i; }).forEach(function (j) {
+      var anker = j === 0 ? 'start' : (j === e.jahre ? 'end' : 'middle');
+      s += '<text class="achse" x="' + x(j).toFixed(1) + '" y="' + (h - 6) + '" text-anchor="' + anker + '">' + (j === 0 ? 'Start' : j + ' J.') + '</text>';
+    });
+    s += '<path d="' + linie('wert') + ' L' + x(e.jahre).toFixed(1) + ' ' + y(0).toFixed(1) + ' L' + x(0).toFixed(1) + ' ' + y(0).toFixed(1) + ' Z" fill="var(--violett)" fill-opacity=".12"/>';
+    s += '<path d="' + linie('ein') + '" fill="none" stroke="var(--text-2)" stroke-width="2.5" stroke-dasharray="6 5" stroke-linejoin="round"/>';
+    if (e.inflation > 0) s += '<path d="' + linie('real') + '" fill="none" stroke="var(--gruen)" stroke-width="2.5" stroke-linejoin="round"/>';
+    s += '<path d="' + linie('wert') + '" fill="none" stroke="var(--violett)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>';
+    svg.setAttribute('viewBox', '0 0 ' + b + ' ' + h);
+    svg.setAttribute('width', b); svg.setAttribute('height', h);
+    svg.innerHTML = s;
+  }
+
+  var letzte = null;
+  function zeigen() {
+    var e = lesen();
+    if (!e) return;
+    letzte = e;
+    var jahre = rechne(e), ende = jahre[jahre.length - 1];
+    $('zr-l-wert').textContent = 'Endwert nach ' + e.jahre + (e.jahre === 1 ? ' Jahr' : ' Jahren');
+    $('zr-wert').textContent = euro(ende.wert);
+    $('zr-ein').textContent = euro(ende.ein);
+    var zins = ende.wert - ende.ein;
+    $('zr-l-zins').textContent = zins < 0 ? 'Verlust' : 'Zinsen und Erträge';
+    $('zr-zins').textContent = euro(zins);
+    var zusatz = [];
+    if (e.kosten > 0) {
+      var ohne = rechne({ start: e.start, rate: e.rate, rendite: e.rendite, jahre: e.jahre, kosten: 0, inflation: e.inflation, modus: e.modus });
+      zusatz.push('Ohne Kosten wären es <b>' + euro(ohne[ohne.length - 1].wert) + '</b>. Die Kosten mindern den Endwert um <b>' + euro(ohne[ohne.length - 1].wert - ende.wert) + '</b>.');
+    }
+    if (e.inflation > 0) zusatz.push('In heutigem Geld, bei ' + komma.format(e.inflation) + ' % Inflation pro Jahr: <b>' + euro(ende.real) + '</b>.');
+    $('zr-zusatz').innerHTML = zusatz.join(' ');
+    $('zr-zusatz').hidden = !zusatz.length;
+    $('zr-leg-real').hidden = !(e.inflation > 0);
+    var kopf = '<th scope="col">Jahr</th><th scope="col">Wert am Jahresende</th><th scope="col">Eingezahlt</th><th scope="col">Zinsen gesamt</th>' +
+      (e.inflation > 0 ? '<th scope="col">In heutigem Geld</th>' : '');
+    $('zr-kopf').innerHTML = kopf;
+    $('zr-zeilen').innerHTML = jahre.map(function (p) {
+      return '<tr><td>' + p.jahr + '</td><td>' + euro(p.wert) + '</td><td>' + euro(p.ein) + '</td><td>' + euro(p.wert - p.ein) + '</td>' +
+        (e.inflation > 0 ? '<td>' + euro(p.real) + '</td>' : '') + '</tr>';
+    }).join('');
+    kurve(jahre, e);
+  }
+
+  Object.keys(GRENZEN).forEach(function (k) { $('zr-' + k).value = komma.format(VORGABE[k]); });
+  form.querySelector('input[name="modus"][value="' + VORGABE.modus + '"]').checked = true;
+  if (!kompakt) { wurzel.querySelector('.zr-mehr').open = true; wurzel.querySelector('.zr-tab').open = true; }
+  else { $('zr-weiter').hidden = false; if (VORGABE.modus !== 'monatlich') wurzel.querySelector('.zr-mehr').open = true; }
+  form.addEventListener('input', zeigen);
+  form.addEventListener('change', zeigen);
+  form.addEventListener('submit', function (ev) { ev.preventDefault(); zeigen(); });
+  var breite = 0;
+  window.addEventListener('resize', function () {
+    var b = $('zr-svg').parentNode.clientWidth;
+    if (letzte && Math.abs(b - breite) > 8) { breite = b; kurve(rechne(letzte), letzte); }
+  });
+  zeigen();
+})();
+</script>
 <h2 id="die-72er-regel">Die 72er-Regel</h2>
 <p>Wie lange dauert es, bis sich Geld verdoppelt? Eine Faustregel: <strong>72 geteilt durch den Zinssatz in Prozent</strong>.</p>
 <div class="tabelle"><table><thead><tr><th>Zinssatz</th><th>Nach der 72er-Regel</th><th>Genau gerechnet</th></tr></thead><tbody><tr><td>3 %</td><td>24 Jahre</td><td>23,4 Jahre</td></tr><tr><td>6 %</td><td>12 Jahre</td><td>11,9 Jahre</td></tr><tr><td>8 %</td><td>9 Jahre</td><td>9,0 Jahre</td></tr></tbody></table></div>
@@ -244,6 +513,8 @@ html:has(.abc) { scroll-padding-top: 140px; }
 <h2 id="haeufige-fragen">Häufige Fragen</h2>
 <details><summary>Was ist der Zinseszins einfach erklärt?</summary><p>Zinsen, die auf bereits erhaltene Zinsen anfallen, weil diese angelegt bleiben. Dadurch wächst Geld mit der Zeit immer schneller.</p></details>
 <details><summary>Wie berechnet man den Zinseszins?</summary><p>Endkapital = Startkapital × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €.</p></details>
+<details><summary>Ab wann ist der Zinseszinseffekt spürbar?</summary><p>Von Anfang an, aber zuerst kaum. Bei 10.000 € und 7 % pro Jahr bringt der Zinseszins nach zwei Jahren 49 € mehr als der einfache Zins, nach 10 Jahren 2.672 € und nach 30 Jahren über 45.000 €. Je länger das Geld liegt, desto stärker wirkt er.</p></details>
+<details><summary>Gibt es einen Zinseszinsrechner?</summary><p>Ja, oben auf dieser Seite und ausführlicher als <a href="zinseszinsrechner.html">Zinseszinsrechner und Sparplanrechner</a> mit Sparrate, Kosten, Inflation und Tabelle. Beide rechnen direkt in deinem Browser und speichern nichts.</p></details>
 <details><summary>Was ist die 72er-Regel?</summary><p>Eine Faustregel für die Verdopplungszeit: 72 geteilt durch den Zinssatz in Prozent. Bei 6 % verdoppelt sich Geld also in etwa 12 Jahren.</p></details>
 <details><summary>Gibt es den Zinseszins auch bei Aktien und ETFs?</summary><p>Streng genommen gibt es dort keine Zinsen. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden im Depot bleiben. Eine bestimmte Rendite ist dabei nicht garantiert.</p></details>
 <details><summary>Wann lohnt sich der Zinseszins am meisten?</summary><p>Je früher du anfängst, desto stärker wirkt er. Kleine Beträge über lange Zeit bringen oft mehr als große Beträge über kurze Zeit.</p></details>
@@ -263,7 +534,7 @@ html:has(.abc) { scroll-padding-top: 140px; }
   <p>In <strong>InQuestly</strong> lernst du solche Dinge in 5 Minuten am Tag: kurze Lektionen mit Quiz, Chart-Training und Prognosen gegen Freunde, ohne echtes Geld.</p>
   <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Im App Store laden</a> <span class="klein">Gratis für iPhone, mit In-App-Käufen</span></div>
 </aside>
-  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="investieren-lernen.html">Investieren lernen: Der Fahrplan für Einsteiger</a></li><li><a href="dividende-einfach-erklaert.html">Dividende einfach erklärt: Rendite, Ex-Tag und Steuern</a></li><li><a href="geld-anlegen-lernen.html">Geld anlegen lernen: So startest du ohne Vorwissen</a></li></ul></section>
+  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="zinseszinsrechner.html">Zinseszinsrechner und Sparplanrechner: Endwert, Zinsen und Tabelle</a></li><li><a href="investieren-lernen.html">Investieren lernen: Der Fahrplan für Einsteiger</a></li><li><a href="dividende-einfach-erklaert.html">Dividende einfach erklärt: Rendite, Ex-Tag und Steuern</a></li></ul></section>
 </article>
 </main>
 <footer class="foot"><div class="wrap">

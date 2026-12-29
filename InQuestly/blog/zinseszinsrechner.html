@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zinseszinsrechner und Sparplanrechner mit Tabelle | InQuestly</title>
+<meta name="description" content="Zinseszinsrechner und Sparplanrechner: Startbetrag, Rate, Rendite und Jahre eingeben, optional Kosten und Inflation. Mit Kurve, Jahrestabelle und Formeln.">
+<link rel="canonical" href="https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html">
+<meta property="og:title" content="Zinseszinsrechner und Sparplanrechner mit Tabelle | InQuestly">
+<meta property="og:description" content="Zinseszinsrechner und Sparplanrechner: Startbetrag, Rate, Rendite und Jahre eingeben, optional Kosten und Inflation. Mit Kurve, Jahrestabelle und Formeln.">
+<meta property="og:image" content="https://fotiadisapps.de/InQuestly/blog/og-zinseszinsrechner.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg"><link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="InQuestly Blog" href="https://fotiadisapps.de/InQuestly/blog/feed.xml">
+<meta name="apple-itunes-app" content="app-id=6834527194">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="../inapp.js" defer></script>
+<style>/* InQuestly Blog im Look der Website (Store-Look v67): Weiß und Violett, runde Überschriften, App-Bilder im Handyrahmen. Keine fremden Dateien. */
+@font-face { font-family: "IQ Nunito"; src: url("../fonts/Nunito-var.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
+@view-transition { navigation: auto; }
+:root {
+  --violett: #5A46E6; --nacht: #20184A; --gruen: #15A055; --gelb: #FFC83A; --steigt: #22B35A; --faellt: #F0443A;
+  --grund: #FFFFFF; --nebel: #F3F1FF; --text: #20184A; --text-2: #5C5780; --linie: #E4E0F7; --karte: #FFFFFF; --link: #5A46E6;
+  --rund: ui-rounded, "SF Pro Rounded", "IQ Nunito", system-ui, sans-serif;
+  --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raus: cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #0F0C26; --nebel: #17133A; --text: #F3F1FF; --text-2: #B9B3DD; --linie: #2B2656; --karte: #1B1744; --link: #B3A9FF; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 400 1.125rem/1.7 var(--schrift); -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--rund); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.028em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; font-weight: 800; }
+p { margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+/* Kopfzeile wie auf der Startseite */
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--grund) 90%, transparent); box-shadow: 0 1px 0 var(--linie);
+  backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); view-transition-name: kopf; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 900 1.25rem/1 var(--rund); letter-spacing: -0.02em; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0, 0, 0, .14); }
+.nav { display: flex; align-items: center; gap: 8px 22px; font-size: .9375rem; font-weight: 600; }
+.nav a { color: var(--text); text-decoration: none; opacity: .85; }
+.nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.nav a.laden { opacity: 1; color: #fff; background: var(--violett); padding: 10px 16px; border-radius: 999px; font: 800 .9375rem/1 var(--rund); text-decoration: none; transition: transform .15s var(--raus); }
+.nav a.laden:active { transform: scale(.97); }
+@media (max-width: 640px) { .nav a:not(.laden) { display: none; } }
+
+/* Artikel */
+.artikel { max-width: 760px; padding-block: 44px 72px; }
+.krumen { font-size: .875rem; color: var(--text-2); margin-bottom: 26px; }
+.krumen a { color: var(--text-2); }
+.kicker { display: inline-block; font: 800 .875rem/1 var(--rund); color: var(--violett); background: var(--nebel); padding: 8px 12px; border-radius: 999px; margin: 0 0 18px; }
+@media (prefers-color-scheme: dark) { .kicker { color: #C9C2FF; } }
+.lead { font-size: 1.25rem; line-height: 1.55; color: var(--text-2); margin-top: 20px; }
+.meta { color: var(--text-2); font-size: .9375rem; margin-top: 16px; }
+.inhalt { margin: 34px 0; padding: 20px 24px; background: var(--nebel); border-radius: 22px; font-size: 1rem; }
+.inhalt b { font: 900 1.0625rem/1 var(--rund); }
+.inhalt ol { margin: 10px 0 0; padding-left: 22px; }
+.inhalt li + li { margin-top: 4px; }
+.appbild { margin: 44px auto; max-width: 290px; text-align: center; }
+.appbild img { width: 100%; height: auto; border-radius: 42px; border: 10px solid #0E0D16; box-shadow: 0 30px 60px rgba(32, 24, 74, .22), 0 8px 18px rgba(32, 24, 74, .12); display: block; background: #F2F2F7; }
+.appbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 16px; }
+.text h2 { margin: 56px 0 14px; }
+.text h3 { margin: 32px 0 10px; }
+.text p + p, .text ul + p, .text ol + p, .text p + ul, .text p + ol, .text .tabelle + p { margin-top: 16px; }
+.text ul, .text ol { padding-left: 24px; margin: 16px 0; }
+.text li + li { margin-top: 8px; }
+.text li::marker { color: var(--violett); font-weight: 800; }
+.text strong, .text b { font-weight: 700; }
+.hinweis { margin: 28px 0; padding: 18px 22px; background: var(--nebel); border-left: 5px solid var(--violett); border-radius: 6px 18px 18px 6px; }
+.tabelle { overflow-x: auto; margin: 22px 0; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 1rem; border: 1px solid var(--linie); border-radius: 18px; overflow: hidden; background: var(--karte); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--nebel); font: 800 .9375rem/1.3 var(--rund); }
+.textbild { margin: 34px 0; }
+.textbild img { width: 100%; height: auto; border-radius: 24px; display: block; background: #fff; box-shadow: 0 18px 40px rgba(32, 24, 74, .12); }
+.textbild figcaption { font-size: .875rem; color: var(--text-2); margin-top: 12px; }
+
+/* Häufige Fragen */
+details { border-bottom: 1px solid var(--linie); }
+.text h2 + details, details:first-of-type { border-top: 1px solid var(--linie); }
+summary { list-style: none; cursor: pointer; padding: 18px 44px 18px 0; position: relative; font: 800 1.125rem/1.35 var(--rund); letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 12px; height: 12px; margin-top: -9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(45deg); opacity: .55; transition: transform .3s var(--raus); }
+details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+details p { color: var(--text-2); padding: 0 0 20px; }
+.hinweis-klein { color: var(--text-2); font-size: .875rem; margin-top: 44px; }
+
+/* Quiz-Kasten nach dem Artikeltext */
+.quizbox { margin: 44px 0 0; }
+.quizbox a { display: flex; align-items: center; gap: 16px; padding: 14px 20px 14px 14px; border: 1px solid var(--linie); border-radius: 22px; background: var(--karte); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s var(--raus); }
+.quizbox a:hover { border-color: var(--violett); transform: translateY(-2px); }
+.quizbox-symbol { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--nebel); color: var(--violett); }
+.quizbox-symbol svg { width: 24px; height: 24px; }
+.quizbox-text { flex: 1; font: 700 1.0625rem/1.35 var(--rund); letter-spacing: -0.005em; }
+.quizbox-text b { font-weight: 900; }
+.quizbox-pfeil { flex: none; width: 22px; height: 22px; color: var(--violett); transition: transform .2s var(--raus); }
+.quizbox a:hover .quizbox-pfeil { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .quizbox-symbol { color: #C9C2FF; } .quizbox-pfeil { color: #B3A9FF; } }
+
+/* Quellen und Autor */
+.quellen { margin: 44px 0 0; padding: 20px 22px; border: 1px solid var(--linie); border-radius: 22px; font-size: .9375rem; }
+.quellen h2 { font-size: 1.125rem; margin: 0 0 10px; }
+.quellen ul { margin: 0; padding-left: 20px; color: var(--text-2); }
+.quellen li + li { margin-top: 6px; }
+.quellen p { margin-top: 12px; color: var(--text-2); font-size: .875rem; }
+.autor { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 20px; background: var(--nebel); border-radius: 22px; font-size: .9375rem; }
+.autor img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.autor p { color: var(--text-2); }
+.autor b { color: var(--text); font-weight: 700; }
+
+/* Aufruf zur App */
+.cta { display: flex; gap: 24px; align-items: center; margin: 48px 0; padding: 30px 32px; background: var(--violett); color: #fff; border-radius: 30px; }
+.cta h2 { color: #fff; font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: #E4E0FF; margin-bottom: 18px; }
+.cta img { flex: none; width: 104px; height: auto; }
+.knopf { display: inline-flex; align-items: center; background: #fff; color: var(--nacht); text-decoration: none; padding: 14px 22px; border-radius: 999px; font: 800 1rem/1 var(--rund); box-shadow: 0 8px 22px rgba(20, 10, 80, .25); transition: transform .15s var(--raus); }
+.knopf:hover { transform: translateY(-2px); }
+.cta .klein { color: #E4E0FF; font-size: .875rem; margin-left: 12px; }
+@media (max-width: 600px) { .cta { flex-direction: column; align-items: flex-start; padding: 26px; } .cta .klein { display: block; margin: 12px 0 0; } .lead { font-size: 1.125rem; } }
+/* Ruhige Variante: helle Fläche, violetter Knopf */
+.cta.ruhig { background: var(--nebel); color: var(--text); }
+.cta.ruhig h2 { color: var(--text); }
+.cta.ruhig p, .cta.ruhig .klein { color: var(--text-2); }
+.cta.ruhig .knopf { background: var(--violett); color: #fff; box-shadow: none; }
+
+/* Weiterlesen */
+.mehr { margin-top: 8px; }
+.mehr h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.mehr ul { list-style: none; padding: 0; margin: 0; }
+.mehr li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--linie); text-decoration: none; color: var(--text); font-weight: 600; transition: color .2s, padding-left .25s var(--raus); }
+.mehr li a:hover { color: var(--link); padding-left: 6px; }
+
+/* Übersicht */
+.blogkopf { padding-block: 64px 28px; max-width: 820px; }
+.blogkopf h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.nachschlagen { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 26px; padding: 13px 18px; border-radius: 22px; background: var(--nebel); color: var(--text-2); text-decoration: none; font-size: 1rem; line-height: 1.35; transition: transform .2s var(--raus); }
+.nachschlagen b { font: 900 1.0625rem/1.2 var(--rund); color: var(--text); }
+.nachschlagen svg { flex: none; width: 20px; height: 20px; color: var(--violett); transition: transform .2s var(--raus); }
+.nachschlagen:hover { transform: translateY(-2px); }
+.nachschlagen:hover svg { transform: translateX(3px); }
+@media (prefers-color-scheme: dark) { .nachschlagen svg { color: #B3A9FF; } }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; padding-bottom: 24px; }
+.karte { display: grid; gap: 10px; align-content: start; color: var(--text); text-decoration: none; }
+.karte img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 30px rgba(32, 24, 74, .12); transition: transform .35s var(--raus), box-shadow .35s var(--raus); }
+.karte .kicker { justify-self: start; margin: 8px 0 0; }
+.karte h2 { font-size: 1.375rem; line-height: 1.15; }
+.karte p { color: var(--text-2); font-size: 1rem; line-height: 1.55; }
+.karte .meta { margin: 0; font-size: .875rem; }
+.karte:hover img { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(32, 24, 74, .18); }
+.karte:hover h2 { color: var(--link); }
+
+/* Börsenlexikon: Buchstabenleiste bleibt unter der Kopfzeile stehen */
+html:has(.abc) { scroll-padding-top: 140px; }
+.abc { position: sticky; top: 64px; z-index: 5; display: flex; justify-content: space-between; gap: 4px; margin: 32px 0 0; padding: 10px 0;
+  background: color-mix(in srgb, var(--grund) 94%, transparent); box-shadow: 0 1px 0 var(--linie); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
+.abc a, .abc span { flex: 1 0 auto; display: grid; place-items: center; min-width: 24px; height: 34px; border-radius: 10px; font: 800 .9375rem/1 var(--rund); text-decoration: none; }
+.abc a { color: var(--violett); transition: background-color .15s, color .15s; }
+.abc a:hover { background: var(--nebel); }
+.abc span { color: var(--text-2); opacity: .35; }
+@media (prefers-color-scheme: dark) { .abc a { color: #C9C2FF; } }
+@media (max-width: 720px) {
+  .abc { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: 14px; }
+  .abc::-webkit-scrollbar { display: none; }
+  .abc a, .abc span { flex: none; min-width: 34px; }
+  .abc a { background: var(--nebel); }
+}
+.lexikon .buchstabe h2 { margin: 44px 0 4px; font-size: 2.25rem; color: var(--violett); }
+@media (prefers-color-scheme: dark) { .lexikon .buchstabe h2 { color: #B3A9FF; } }
+.begriffe { margin: 0; }
+.begriff { padding: 18px 0 20px; border-bottom: 1px solid var(--linie); }
+.begriff dt { font: 800 1.25rem/1.25 var(--rund); letter-spacing: -0.01em; }
+.begriff dd { margin: 8px 0 0; }
+.begriff .weiter { margin-top: 8px; font-size: .9375rem; }
+
+/* Fuß wie auf der Startseite */
+.foot { background: var(--nacht); color: #CFC9F2; margin-top: 56px; padding: 44px 0 calc(44px + env(safe-area-inset-bottom)); font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.foot a { color: #CFC9F2; text-decoration: none; }
+.foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+</style>
+<style data-einbau>
+/* Zinseszins- und Sparplanrechner (Baustein für build.py). Nur Farben und Schriften aus blog.css, keine fremden Dateien. */
+.zr { margin: 30px 0; padding: 22px; border: 1px solid var(--linie); border-radius: 24px; background: var(--karte); }
+.zr p, .zr details p { margin: 0; padding: 0; }
+.zr-titel { font: 900 1.25rem/1.2 var(--rund); letter-spacing: -0.01em; margin: 0 0 18px !important; }
+.zr-felder { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.zr-feld label, .zr-wahl legend { display: block; font: 800 .9375rem/1.3 var(--rund); margin: 0 0 6px; padding: 0; }
+.zr-eingabe { display: flex; align-items: center; min-height: 52px; padding: 0 14px; border: 2px solid var(--linie); border-radius: 14px; background: var(--grund); }
+.zr-eingabe:focus-within { border-color: var(--violett); outline: 3px solid var(--gelb); outline-offset: 2px; }
+.zr-eingabe.falsch { border-color: var(--faellt); }
+.zr-eingabe input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--text); font: 700 1.125rem/1.2 var(--schrift); padding: 12px 0; }
+.zr-eingabe input:focus { outline: none; }
+.zr-einheit { flex: none; margin-left: 8px; color: var(--text-2); font-weight: 700; }
+.zr-hilfe { margin-top: 6px !important; font-size: .875rem; line-height: 1.4; color: var(--text-2); }
+.zr-fehler { margin-top: 6px !important; font-size: .875rem; color: var(--faellt); font-weight: 700; }
+.zr details.zr-mehr { margin: 18px 0 0; border-top: 1px solid var(--linie); }
+.zr-mehr summary { font-size: 1rem; padding: 16px 44px 16px 0; }
+.zr-mehr .zr-felder { padding: 4px 0 18px; }
+.zr-wahl { grid-column: 1 / -1; border: 0; margin: 0; padding: 0; min-width: 0; }
+.zr-wahl div { display: flex; flex-wrap: wrap; gap: 10px; }
+.zr-wahl label { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 18px; border: 2px solid var(--linie); border-radius: 999px; cursor: pointer; font: 700 1rem/1.2 var(--schrift); }
+.zr-wahl input { width: 20px; height: 20px; margin: 0; accent-color: var(--violett); }
+.zr-wahl label:has(input:checked) { border-color: var(--violett); background: var(--nebel); }
+.zr-wahl label:focus-within { outline: 3px solid var(--gelb); outline-offset: 2px; }
+.zr-ergebnis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 22px 0 0; }
+.zr-kachel { padding: 14px 16px; border-radius: 18px; background: var(--nebel); }
+.zr-kachel span { display: block; font-size: .875rem; line-height: 1.35; color: var(--text-2); }
+.zr-kachel b { display: block; margin-top: 4px; font: 900 1.5rem/1.15 var(--rund); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.zr-kachel.haupt { background: var(--violett); color: #fff; }
+.zr-kachel.haupt span { color: #E4E0FF; }
+.zr-zusatz { margin-top: 12px !important; font-size: 1rem; color: var(--text-2); }
+.zr-zusatz b { color: var(--text); }
+.zr-kurve { margin: 20px 0 0; }
+.zr-kurve svg { display: block; width: 100%; height: auto; overflow: visible; }
+.zr-kurve .achse { fill: var(--text-2); font: 600 12px/1 var(--schrift); }
+.zr-kurve .gitter { stroke: var(--linie); stroke-width: 1; }
+.zr-legende { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px !important; font-size: .875rem; color: var(--text-2); }
+.zr-legende i { display: inline-block; width: 16px; height: 4px; margin-right: 7px; border-radius: 2px; vertical-align: middle; }
+.zr details.zr-tab { margin: 18px 0 0; border-top: 1px solid var(--linie); }
+.zr-tab summary { font-size: 1rem; padding: 16px 44px 16px 0; }
+.zr-tab .tabelle { margin: 4px 0 18px; max-height: 440px; overflow: auto; }
+.zr-tab table { font-size: .9375rem; }
+.zr-tab th, .zr-tab td { white-space: nowrap; font-variant-numeric: tabular-nums; padding: 10px 12px; }
+.zr-tab th:not(:first-child), .zr-tab td:not(:first-child) { text-align: right; }
+.zr-annahmen { margin-top: 18px !important; font-size: .9375rem; line-height: 1.55; color: var(--text-2); }
+.zr-annahmen b { color: var(--text); }
+.zr-weiter { margin-top: 12px !important; font-size: 1rem; }
+@media (max-width: 600px) {
+  .zr { padding: 18px 16px; border-radius: 20px; }
+  .zr-felder, .zr-ergebnis { grid-template-columns: 1fr; }
+  .zr-kachel b { font-size: 1.375rem; }
+  .zr-tab table { font-size: .875rem; }
+  .zr-tab th { white-space: normal; }
+  .zr-tab th, .zr-tab td { padding: 9px 8px; }
+}
+</style><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Zinseszinsrechner und Sparplanrechner: Endwert, Zinsen und Tabelle", "description": "Zinseszinsrechner und Sparplanrechner: Startbetrag, Rate, Rendite und Jahre eingeben, optional Kosten und Inflation. Mit Kurve, Jahrestabelle und Formeln.", "datePublished": "2026-12-29T12:00:00+01:00", "dateModified": "2026-12-29T12:00:00+01:00", "inLanguage": "de-DE", "image": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/blog/og-zinseszinsrechner.jpg", "width": 1200, "height": 630}, "mainEntityOfPage": "https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html", "keywords": "Zinseszinsrechner, Sparplanrechner, Zinseszins berechnen, Sparplan berechnen, Zinseszinsrechner monatlich, Zinseszinsrechner Tabelle, Zinseszinsrechner Sparplan, Zinseszinsrechner ETF, Endwert, Inflation, Kosten", "author": {"@type": "Person", "name": "Stathis Fotiadis", "url": "https://fotiadisapps.de/InQuestly/blog/ueber-uns.html"}, "publisher": {"@type": "Organization", "@id": "https://fotiadisapps.de/#organization", "name": "Fotiadis Apps", "url": "https://fotiadisapps.de/", "logo": {"@type": "ImageObject", "url": "https://fotiadisapps.de/InQuestly/icon-512.png"}}, "isPartOf": {"@type": "Blog", "@id": "https://fotiadisapps.de/InQuestly/blog/#blog", "name": "InQuestly Blog", "url": "https://fotiadisapps.de/InQuestly/blog/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InQuestly", "item": "https://fotiadisapps.de/InQuestly/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fotiadisapps.de/InQuestly/blog/"}, {"@type": "ListItem", "position": 3, "name": "Zinseszinsrechner und Sparplanrechner: Endwert, Zinsen und Tabelle", "item": "https://fotiadisapps.de/InQuestly/blog/zinseszinsrechner.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie berechne ich den Zinseszins?", "acceptedAnswer": {"@type": "Answer", "text": "Endwert = Startbetrag × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % pro Jahr in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €."}}, {"@type": "Question", "name": "Wie viel bringt ein Sparplan mit 100 € im Monat?", "acceptedAnswer": {"@type": "Answer", "text": "Das hängt von der Rendite ab. Bei angenommenen 7 % pro Jahr werden aus 36.000 € Einzahlungen in 30 Jahren rund 122.000 €, vor Kosten und Steuern. Garantiert ist diese Rendite nicht."}}, {"@type": "Question", "name": "Was ist besser, Sparplan oder Einmalanlage?", "acceptedAnswer": {"@type": "Answer", "text": "Rechnerisch arbeitet ein Betrag, der früher angelegt ist, länger mit. Ein Sparplan verteilt den Einstieg dafür auf viele Zeitpunkte und passt zu Geld, das du jeden Monat übrig hast. Was für dich passt, ist keine Rechenfrage allein. Das hier ist keine Anlageberatung."}}, {"@type": "Question", "name": "Ab wann ist der Zinseszinseffekt spürbar?", "acceptedAnswer": {"@type": "Answer", "text": "Er wirkt ab dem zweiten Jahr, fällt aber erst nach vielen Jahren deutlich ins Gewicht. Beim Sparplan mit 100 € im Monat und 7 % sind nach 10 Jahren 12.000 € eingezahlt und rund 17.300 € angespart, nach 30 Jahren 36.000 € eingezahlt und rund 122.000 € angespart."}}, {"@type": "Question", "name": "Gibt es den Zinseszins auch bei ETFs?", "acceptedAnswer": {"@type": "Answer", "text": "Zinsen im engeren Sinn gibt es bei ETFs nicht. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden angelegt bleiben, zum Beispiel bei einem thesaurierenden ETF. Eine feste Rendite gibt es dabei nicht."}}, {"@type": "Question", "name": "Rechnet der Rechner mit Steuern?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Alle Werte sind vor Steuern. Wie viel Steuer anfällt, hängt unter anderem vom Sparerpauschbetrag und vom Produkt ab."}}, {"@type": "Question", "name": "Werden meine Eingaben gespeichert?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der Rechner läuft vollständig in deinem Browser, ohne Konto und ohne Tracking."}}]}]</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon-180.png" alt="" width="34" height="34">InQuestly</a>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="../">Die App</a><a href="./">Blog</a><a href="../quiz.html">Börsen-Quiz</a><a class="laden" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Gratis laden</a></nav>
+</div></header>
+<main>
+<article class="wrap artikel">
+  <nav class="krumen" aria-label="Brotkrumen"><a href="../">InQuestly</a> › <a href="./">Blog</a></nav>
+  <p class="kicker">Geldanlage</p>
+  <h1>Zinseszinsrechner und Sparplanrechner: Endwert, Zinsen und Tabelle</h1>
+  <p class="meta">Von Stathis Fotiadis am 29. Dezember 2026. Lesezeit 5 Minuten.</p>
+  <p class="lead">Ein Zinseszinsrechner zeigt, wie viel aus einem Startbetrag und einer monatlichen Rate über die Jahre werden kann, wenn die Erträge angelegt bleiben. Trag deine Zahlen ein und sieh Endwert, Einzahlungen und Zinsen auf einen Blick.</p>
+  <nav class="inhalt" aria-label="Inhalt"><b>Inhalt</b><ol><li><a href="#so-benutzt-du-den-rechner">So benutzt du den Rechner</a></li><li><a href="#drei-beispiele-zum-nachrechnen">Drei Beispiele zum Nachrechnen</a></li><li><a href="#was-kosten-ueber-30-jahre-ausmachen">Was Kosten über 30 Jahre ausmachen</a></li><li><a href="#die-formeln-hinter-dem-rechner">Die Formeln hinter dem Rechner</a></li><li><a href="#monatlich-oder-jaehrlich-verzinst">Monatlich oder jährlich verzinst?</a></li><li><a href="#was-der-rechner-nicht-weiss">Was der Rechner nicht weiß</a></li><li><a href="#sparplan-und-zinseszins-in-inquestly-lernen">Sparplan und Zinseszins in InQuestly lernen</a></li></ol></nav>
+  
+  <div class="text">
+<p>Der Rechner rechnet mit einer festen Rendite pro Jahr. Das ist eine Annahme, keine Vorhersage: Echte Anlagen schwanken, und einzelne Jahre können deutlich im Minus liegen. Nutze ihn deshalb, um Szenarien zu vergleichen, etwa 3 %, 5 % und 7 %.</p>
+<section class="zr" data-variante="voll" aria-labelledby="zr-titel">
+  <p class="zr-titel" id="zr-titel">Zinseszinsrechner und Sparplanrechner</p>
+  <noscript><p class="zr-hilfe">Der Rechner braucht JavaScript. Die Formeln stehen im Text dieser Seite.</p></noscript>
+  <form class="zr-form" novalidate>
+    <div class="zr-felder">
+      <div class="zr-feld">
+        <label for="zr-start">Startbetrag</label>
+        <div class="zr-eingabe"><input id="zr-start" name="start" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-start-f"><span class="zr-einheit">€</span></div>
+        <p class="zr-fehler" id="zr-start-f" hidden></p>
+      </div>
+      <div class="zr-feld">
+        <label for="zr-rate">Monatliche Rate</label>
+        <div class="zr-eingabe"><input id="zr-rate" name="rate" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-rate-f"><span class="zr-einheit">€</span></div>
+        <p class="zr-fehler" id="zr-rate-f" hidden></p>
+      </div>
+      <div class="zr-feld">
+        <label for="zr-rendite">Rendite pro Jahr</label>
+        <div class="zr-eingabe"><input id="zr-rendite" name="rendite" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-rendite-h zr-rendite-f"><span class="zr-einheit">%</span></div>
+        <p class="zr-hilfe" id="zr-rendite-h">Annahme, keine Garantie. Minus-Werte sind möglich.</p>
+        <p class="zr-fehler" id="zr-rendite-f" hidden></p>
+      </div>
+      <div class="zr-feld">
+        <label for="zr-jahre">Laufzeit</label>
+        <div class="zr-eingabe"><input id="zr-jahre" name="jahre" type="text" inputmode="numeric" autocomplete="off" aria-describedby="zr-jahre-f"><span class="zr-einheit">Jahre</span></div>
+        <p class="zr-fehler" id="zr-jahre-f" hidden></p>
+      </div>
+    </div>
+    <details class="zr-mehr">
+      <summary>Kosten, Inflation und Verzinsung</summary>
+      <div class="zr-felder">
+        <div class="zr-feld">
+          <label for="zr-kosten">Kosten pro Jahr</label>
+          <div class="zr-eingabe"><input id="zr-kosten" name="kosten" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-kosten-h zr-kosten-f"><span class="zr-einheit">%</span></div>
+          <p class="zr-hilfe" id="zr-kosten-h">Zum Beispiel die laufenden Kosten (TER) eines ETF.</p>
+          <p class="zr-fehler" id="zr-kosten-f" hidden></p>
+        </div>
+        <div class="zr-feld">
+          <label for="zr-inflation">Inflation pro Jahr</label>
+          <div class="zr-eingabe"><input id="zr-inflation" name="inflation" type="text" inputmode="decimal" autocomplete="off" aria-describedby="zr-inflation-h zr-inflation-f"><span class="zr-einheit">%</span></div>
+          <p class="zr-hilfe" id="zr-inflation-h">Zeigt zusätzlich, was der Endwert in heutigem Geld wert ist.</p>
+          <p class="zr-fehler" id="zr-inflation-f" hidden></p>
+        </div>
+        <fieldset class="zr-wahl">
+          <legend>Zinsen gutschreiben</legend>
+          <div>
+            <label><input type="radio" name="modus" value="monatlich">monatlich</label>
+            <label><input type="radio" name="modus" value="jaehrlich">jährlich</label>
+          </div>
+        </fieldset>
+      </div>
+    </details>
+  </form>
+  <div class="zr-ergebnis" aria-live="polite">
+    <div class="zr-kachel haupt"><span id="zr-l-wert">Endwert</span><b id="zr-wert">–</b></div>
+    <div class="zr-kachel"><span>Eingezahlt</span><b id="zr-ein">–</b></div>
+    <div class="zr-kachel"><span id="zr-l-zins">Zinsen und Erträge</span><b id="zr-zins">–</b></div>
+  </div>
+  <p class="zr-zusatz" id="zr-zusatz" hidden></p>
+  <div class="zr-kurve">
+    <svg id="zr-svg" role="img" aria-label="Verlauf von Endwert und Einzahlungen über die Jahre"></svg>
+    <p class="zr-legende" aria-hidden="true"><span><i style="background:var(--violett)"></i>Wert</span><span><i style="background:var(--text-2)"></i>Eingezahlt</span><span id="zr-leg-real" hidden><i style="background:var(--gruen)"></i>Wert in heutigem Geld</span></p>
+  </div>
+  <details class="zr-tab">
+    <summary>Tabelle pro Jahr</summary>
+    <div class="tabelle"><table><thead><tr id="zr-kopf"></tr></thead><tbody id="zr-zeilen"></tbody></table></div>
+  </details>
+  <p class="zr-annahmen"><b>So rechnet der Rechner:</b> Die Raten gehen am Ende jedes Monats ein. <b>Monatlich:</b> Jeden Monat gibt es ein Zwölftel der Jahresrendite, und die Erträge werden sofort wieder angelegt. <b>Jährlich:</b> Erträge werden einmal am Jahresende gutgeschrieben, Raten aus dem laufenden Jahr bekommen bis dahin anteilige Erträge. Kosten werden von der Rendite abgezogen. Die Rendite bleibt jedes Jahr gleich, echte Anlagen schwanken und können Verluste machen. Ergebnisse auf ganze Euro gerundet. <b>Vor Steuern, Beispielrechnung, keine Anlageberatung.</b></p>
+  <p class="zr-weiter" id="zr-weiter" hidden>Mit Tabelle, Kosten und Inflation: <a href="zinseszinsrechner.html">zum großen Zinseszinsrechner</a></p>
+</section>
+<script>
+(function () {
+  var wurzel = document.querySelector('.zr');
+  if (!wurzel) return;
+  var kompakt = wurzel.getAttribute('data-variante') === 'kompakt';
+  var form = wurzel.querySelector('.zr-form');
+  var $ = function (id) { return document.getElementById(id); };
+
+  /*RECHNUNG-START*/
+  // Reine Rechnung, ohne Seite. Raten am Monatsende. Kosten werden von der Rendite abgezogen.
+  function rechne(e) {
+    var r = (e.rendite - e.kosten) / 100, q = r / 12, wert = e.start, ein = e.start, jahre = [];
+    for (var j = 1; j <= e.jahre; j++) {
+      if (e.modus === 'monatlich') {
+        for (var m = 0; m < 12; m++) wert = wert * (1 + q) + e.rate;
+      } else {
+        // Raten am Ende der Monate 1 bis 12 bekommen 11/12, 10/12 ... 0/12 der Jahresrendite: zusammen 5,5 Raten mal r.
+        wert = wert * (1 + r) + 12 * e.rate + e.rate * r * 5.5;
+      }
+      ein += 12 * e.rate;
+      jahre.push({ jahr: j, ein: ein, wert: wert, real: wert / Math.pow(1 + e.inflation / 100, j) });
+    }
+    return jahre;
+  }
+  /*RECHNUNG-ENDE*/
+
+  var GRENZEN = {
+    start: [0, 100000000, 'zwischen 0 und 100.000.000 €'], rate: [0, 1000000, 'zwischen 0 und 1.000.000 €'],
+    rendite: [-20, 30, 'zwischen −20 und 30 %'], jahre: [1, 80, 'zwischen 1 und 80 Jahren, ganze Jahre'],
+    kosten: [0, 5, 'zwischen 0 und 5 %'], inflation: [0, 20, 'zwischen 0 und 20 %']
+  };
+  var VORGABE = kompakt
+    ? { start: 10000, rate: 0, rendite: 7, jahre: 10, kosten: 0, inflation: 0, modus: 'jaehrlich' }
+    : { start: 0, rate: 100, rendite: 7, jahre: 30, kosten: 0, inflation: 0, modus: 'monatlich' };
+
+  var ganz = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 });
+  var komma = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
+  function euro(x) { return ganz.format(Math.round(x)).replace('-', '−') + ' €'; }
+  function kurz(x) {
+    if (Math.abs(x) >= 1e6) return komma.format(Math.round(x / 1e4) / 100) + ' Mio. €';
+    if (Math.abs(x) >= 1e4) return ganz.format(Math.round(x / 1e3)) + ' Tsd. €';
+    return ganz.format(Math.round(x)) + ' €';
+  }
+  function zahl(s) {
+    s = String(s).replace(/[\s€%]/g, '').replace('−', '-');
+    if (s === '') return NaN;
+    if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, '').replace(',', '.');   // 10.000 oder 1.000,50
+    else s = s.replace(',', '.');
+    return /^-?\d*\.?\d+$/.test(s) ? Number(s) : NaN;
+  }
+
+  function lesen() {
+    var e = {}, gut = true;
+    Object.keys(GRENZEN).forEach(function (k) {
+      var feld = $('zr-' + k), fehler = $('zr-' + k + '-f'), g = GRENZEN[k], v = zahl(feld.value);
+      if (k !== 'start' && k !== 'rate' && k !== 'rendite' && k !== 'jahre' && feld.value.trim() === '') v = 0;   // Kosten und Inflation dürfen leer sein
+      var ok = !isNaN(v) && v >= g[0] && v <= g[1] && (k !== 'jahre' || Math.round(v) === v);
+      feld.parentNode.classList.toggle('falsch', !ok);
+      feld.setAttribute('aria-invalid', ok ? 'false' : 'true');
+      fehler.hidden = ok; fehler.textContent = ok ? '' : 'Bitte eine Zahl ' + g[2] + ' eingeben.';
+      if (!ok) gut = false;
+      e[k] = v;
+    });
+    var gewaehlt = form.querySelector('input[name="modus"]:checked');
+    e.modus = gewaehlt ? gewaehlt.value : 'monatlich';
+    return gut ? e : null;
+  }
+
+  function kurve(jahre, e) {
+    var svg = $('zr-svg'), b = Math.max(280, Math.round(svg.parentNode.clientWidth || 600)), h = 230;
+    var links = 76, rechts = 10, oben = 12, unten = 28, pb = b - links - rechts, ph = h - oben - unten;
+    var punkte = [{ jahr: 0, ein: e.start, wert: e.start, real: e.start }].concat(jahre);
+    var max = 0;
+    punkte.forEach(function (p) { max = Math.max(max, p.wert, p.ein); });
+    if (max <= 0) max = 1;
+    var x = function (j) { return links + pb * j / e.jahre; }, y = function (v) { return oben + ph * (1 - v / max); };
+    var linie = function (feld) { return punkte.map(function (p, i) { return (i ? 'L' : 'M') + x(p.jahr).toFixed(1) + ' ' + y(p[feld]).toFixed(1); }).join(' '); };
+    var s = '';
+    [0, 0.5, 1].forEach(function (t) {
+      var yy = y(max * t).toFixed(1);
+      s += '<line class="gitter" x1="' + links + '" x2="' + (b - rechts) + '" y1="' + yy + '" y2="' + yy + '"/>';
+      s += '<text class="achse" x="' + (links - 8) + '" y="' + yy + '" text-anchor="end" dominant-baseline="middle">' + kurz(max * t) + '</text>';
+    });
+    var mitte = Math.round(e.jahre / 2);
+    [0, mitte, e.jahre].filter(function (v, i, a) { return a.indexOf(v) === i; }).forEach(function (j) {
+      var anker = j === 0 ? 'start' : (j === e.jahre ? 'end' : 'middle');
+      s += '<text class="achse" x="' + x(j).toFixed(1) + '" y="' + (h - 6) + '" text-anchor="' + anker + '">' + (j === 0 ? 'Start' : j + ' J.') + '</text>';
+    });
+    s += '<path d="' + linie('wert') + ' L' + x(e.jahre).toFixed(1) + ' ' + y(0).toFixed(1) + ' L' + x(0).toFixed(1) + ' ' + y(0).toFixed(1) + ' Z" fill="var(--violett)" fill-opacity=".12"/>';
+    s += '<path d="' + linie('ein') + '" fill="none" stroke="var(--text-2)" stroke-width="2.5" stroke-dasharray="6 5" stroke-linejoin="round"/>';
+    if (e.inflation > 0) s += '<path d="' + linie('real') + '" fill="none" stroke="var(--gruen)" stroke-width="2.5" stroke-linejoin="round"/>';
+    s += '<path d="' + linie('wert') + '" fill="none" stroke="var(--violett)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>';
+    svg.setAttribute('viewBox', '0 0 ' + b + ' ' + h);
+    svg.setAttribute('width', b); svg.setAttribute('height', h);
+    svg.innerHTML = s;
+  }
+
+  var letzte = null;
+  function zeigen() {
+    var e = lesen();
+    if (!e) return;
+    letzte = e;
+    var jahre = rechne(e), ende = jahre[jahre.length - 1];
+    $('zr-l-wert').textContent = 'Endwert nach ' + e.jahre + (e.jahre === 1 ? ' Jahr' : ' Jahren');
+    $('zr-wert').textContent = euro(ende.wert);
+    $('zr-ein').textContent = euro(ende.ein);
+    var zins = ende.wert - ende.ein;
+    $('zr-l-zins').textContent = zins < 0 ? 'Verlust' : 'Zinsen und Erträge';
+    $('zr-zins').textContent = euro(zins);
+    var zusatz = [];
+    if (e.kosten > 0) {
+      var ohne = rechne({ start: e.start, rate: e.rate, rendite: e.rendite, jahre: e.jahre, kosten: 0, inflation: e.inflation, modus: e.modus });
+      zusatz.push('Ohne Kosten wären es <b>' + euro(ohne[ohne.length - 1].wert) + '</b>. Die Kosten mindern den Endwert um <b>' + euro(ohne[ohne.length - 1].wert - ende.wert) + '</b>.');
+    }
+    if (e.inflation > 0) zusatz.push('In heutigem Geld, bei ' + komma.format(e.inflation) + ' % Inflation pro Jahr: <b>' + euro(ende.real) + '</b>.');
+    $('zr-zusatz').innerHTML = zusatz.join(' ');
+    $('zr-zusatz').hidden = !zusatz.length;
+    $('zr-leg-real').hidden = !(e.inflation > 0);
+    var kopf = '<th scope="col">Jahr</th><th scope="col">Wert am Jahresende</th><th scope="col">Eingezahlt</th><th scope="col">Zinsen gesamt</th>' +
+      (e.inflation > 0 ? '<th scope="col">In heutigem Geld</th>' : '');
+    $('zr-kopf').innerHTML = kopf;
+    $('zr-zeilen').innerHTML = jahre.map(function (p) {
+      return '<tr><td>' + p.jahr + '</td><td>' + euro(p.wert) + '</td><td>' + euro(p.ein) + '</td><td>' + euro(p.wert - p.ein) + '</td>' +
+        (e.inflation > 0 ? '<td>' + euro(p.real) + '</td>' : '') + '</tr>';
+    }).join('');
+    kurve(jahre, e);
+  }
+
+  Object.keys(GRENZEN).forEach(function (k) { $('zr-' + k).value = komma.format(VORGABE[k]); });
+  form.querySelector('input[name="modus"][value="' + VORGABE.modus + '"]').checked = true;
+  if (!kompakt) { wurzel.querySelector('.zr-mehr').open = true; wurzel.querySelector('.zr-tab').open = true; }
+  else { $('zr-weiter').hidden = false; if (VORGABE.modus !== 'monatlich') wurzel.querySelector('.zr-mehr').open = true; }
+  form.addEventListener('input', zeigen);
+  form.addEventListener('change', zeigen);
+  form.addEventListener('submit', function (ev) { ev.preventDefault(); zeigen(); });
+  var breite = 0;
+  window.addEventListener('resize', function () {
+    var b = $('zr-svg').parentNode.clientWidth;
+    if (letzte && Math.abs(b - breite) > 8) { breite = b; kurve(rechne(letzte), letzte); }
+  });
+  zeigen();
+})();
+</script>
+<h2 id="so-benutzt-du-den-rechner">So benutzt du den Rechner</h2>
+<ol><li><strong>Startbetrag:</strong> Geld, das du heute einmal anlegst. Ohne Startbetrag trägst du 0 ein.</li><li><strong>Monatliche Rate:</strong> dein Sparplan. Der Rechner nimmt an, dass die Rate am Ende jedes Monats eingeht.</li><li><strong>Rendite pro Jahr:</strong> deine Annahme, zum Beispiel für einen Zinssatz oder einen breiten Aktienindex.</li><li><strong>Laufzeit:</strong> wie viele Jahre das Geld liegen bleibt.</li><li><strong>Kosten und Inflation (optional):</strong> Kosten werden von der Rendite abgezogen. Mit Inflation siehst du zusätzlich, was der Endwert in heutigem Geld wert ist.</li></ol>
+<p>Darunter zeigt dir die Kurve, wie Wert und Einzahlungen auseinanderlaufen. Die Tabelle listet jedes Jahr einzeln auf.</p>
+<h2 id="drei-beispiele-zum-nachrechnen">Drei Beispiele zum Nachrechnen</h2>
+<p>Alle Beispiele vor Steuern, gerundet auf ganze Euro:</p>
+<ul><li><strong>10.000 € einmal, 7 %, 10 Jahre, jährlich verzinst:</strong> eingezahlt 10.000 €, Endwert 19.672 €, davon 9.672 € Zinsen.</li><li><strong>100 € im Monat, 7 %, 30 Jahre, monatlich verzinst:</strong> eingezahlt 36.000 €, Endwert 121.997 €, davon 85.997 € Zinsen und Erträge.</li><li><strong>5.000 € plus 200 € im Monat, 6 %, 25 Jahre, 0,3 % Kosten:</strong> eingezahlt 65.000 €, Endwert 153.092 €, davon 88.092 € Zinsen und Erträge.</li></ul>
+<p>Im dritten Beispiel ist auch die Inflation interessant: Bei 2 % pro Jahr entsprechen die 153.092 € nach 25 Jahren etwa 93.314 € in heutigem Geld. Trag die Werte oben ein, dann siehst du dieselben Zahlen.</p>
+<h2 id="was-kosten-ueber-30-jahre-ausmachen">Was Kosten über 30 Jahre ausmachen</h2>
+<p>Kosten wirken wie eine geringere Rendite, Jahr für Jahr. Beim Sparplan mit 100 € im Monat, 7 % und 30 Jahren zeigt der Rechner:</p>
+<div class="tabelle"><table><thead><tr><th>Kosten pro Jahr</th><th>Endwert</th><th>Minus durch Kosten</th></tr></thead><tbody><tr><td>0 %</td><td>121.997 €</td><td>–</td></tr><tr><td>0,2 %</td><td>117.290 €</td><td>4.707 €</td></tr><tr><td>1,5 %</td><td>91.361 €</td><td>30.636 €</td></tr></tbody></table></div>
+<p>1,5 % Kosten pro Jahr kosten hier also rund ein Viertel des Endwerts. Was die laufenden Kosten (TER) bei ETFs bedeuten, erklärt der Artikel <a href="etf-einfach-erklaert.html">Was ist ein ETF?</a>.</p>
+<h2 id="die-formeln-hinter-dem-rechner">Die Formeln hinter dem Rechner</h2>
+<p>Für einen <strong>Einmalbetrag</strong> gilt die Zinseszinsformel:</p>
+<p><strong>Endwert = Startbetrag × (1 + r)^n</strong></p>
+<p>Dabei ist r die Rendite pro Jahr als Dezimalzahl (7 % = 0,07) und n die Zahl der Jahre. Für 10.000 € mit 7 % über 10 Jahre: 10.000 × 1,07^10 = 19.671,51 €.</p>
+<p>Für einen <strong>Sparplan</strong> mit monatlicher Verzinsung und Raten am Monatsende gilt:</p>
+<p><strong>Endwert = Rate × ((1 + r/12)^(12 × n) − 1) ÷ (r/12)</strong></p>
+<p>Für 100 € im Monat, 7 % und 30 Jahre ergibt das 121.997,10 €. Hast du Startbetrag und Rate, rechnet der Rechner beide Teile zusammen. Wie der Zinseszins entsteht und was die 72er-Regel ist, steht im Artikel <a href="zinseszins-einfach-erklaert.html">Zinseszins einfach erklärt</a>.</p>
+<h2 id="monatlich-oder-jaehrlich-verzinst">Monatlich oder jährlich verzinst?</h2>
+<p>Bei monatlicher Verzinsung gibt es jeden Monat ein Zwölftel der Jahresrendite, und die Erträge arbeiten sofort mit. Das bringt etwas mehr: Aus 10.000 € werden mit 7 % in zehn Jahren 20.097 € statt 19.672 € bei jährlicher Verzinsung. Bei Aktien und ETFs gibt es keine feste Gutschrift. Hier ist die Einstellung nur ein Modell, wie sich Kursgewinne und Dividenden über das Jahr verteilen.</p>
+<h2 id="was-der-rechner-nicht-weiss">Was der Rechner nicht weiß</h2>
+<ul><li><strong>Schwankungen:</strong> Er rechnet jedes Jahr mit derselben Rendite. Ein Börsenjahr mit minus 20 % kommt darin nicht vor, in der Wirklichkeit schon.</li><li><strong>Steuern:</strong> Kapitalerträge über dem Sparerpauschbetrag von 1.000 € pro Jahr (2.000 € bei Zusammenveranlagung) kosten 25 % Abgeltungsteuer, dazu Solidaritätszuschlag und gegebenenfalls Kirchensteuer.</li><li><strong>Deine Zukunft:</strong> Raten ändern sich, manchmal brauchst du Geld früher. Rechne lieber mit mehreren Szenarien als mit einem Wunschwert.</li></ul>
+<p>Bevor du einen Sparplan startest, sollten Notgroschen und Ziel stehen. Den Fahrplan dazu findest du im Artikel <a href="investieren-lernen.html">Investieren lernen</a>.</p>
+<aside class="hinweis"><p>Der Rechner läuft nur in deinem Browser. Deine Eingaben werden nicht gesendet und nicht gespeichert.</p></aside>
+<h2 id="sparplan-und-zinseszins-in-inquestly-lernen">Sparplan und Zinseszins in InQuestly lernen</h2>
+<p>Die Lektion „Zinseszins &amp; Sparplan“ gehört zum kostenlosen Kurs „Investieren 101“ in InQuestly. In rund fünf Minuten siehst du mit Lernkarten und Quiz, wie Sparrate, Zeit und Rendite zusammenwirken.</p>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Wie berechne ich den Zinseszins?</summary><p>Endwert = Startbetrag × (1 + Zinssatz)^Jahre. Aus 10.000 € werden mit 7 % pro Jahr in 10 Jahren 10.000 × 1,07^10 = 19.671,51 €.</p></details>
+<details><summary>Wie viel bringt ein Sparplan mit 100 € im Monat?</summary><p>Das hängt von der Rendite ab. Bei angenommenen 7 % pro Jahr werden aus 36.000 € Einzahlungen in 30 Jahren rund 122.000 €, vor Kosten und Steuern. Garantiert ist diese Rendite nicht.</p></details>
+<details><summary>Was ist besser, Sparplan oder Einmalanlage?</summary><p>Rechnerisch arbeitet ein Betrag, der früher angelegt ist, länger mit. Ein Sparplan verteilt den Einstieg dafür auf viele Zeitpunkte und passt zu Geld, das du jeden Monat übrig hast. Was für dich passt, ist keine Rechenfrage allein. Das hier ist keine Anlageberatung.</p></details>
+<details><summary>Ab wann ist der Zinseszinseffekt spürbar?</summary><p>Er wirkt ab dem zweiten Jahr, fällt aber erst nach vielen Jahren deutlich ins Gewicht. Beim Sparplan mit 100 € im Monat und 7 % sind nach 10 Jahren 12.000 € eingezahlt und rund 17.300 € angespart, nach 30 Jahren 36.000 € eingezahlt und rund 122.000 € angespart.</p></details>
+<details><summary>Gibt es den Zinseszins auch bei ETFs?</summary><p>Zinsen im engeren Sinn gibt es bei ETFs nicht. Der gleiche Effekt entsteht aber, wenn Kursgewinne und Dividenden angelegt bleiben, zum Beispiel bei einem thesaurierenden ETF. Eine feste Rendite gibt es dabei nicht.</p></details>
+<details><summary>Rechnet der Rechner mit Steuern?</summary><p>Nein. Alle Werte sind vor Steuern. Wie viel Steuer anfällt, hängt unter anderem vom Sparerpauschbetrag und vom Produkt ab.</p></details>
+<details><summary>Werden meine Eingaben gespeichert?</summary><p>Nein. Der Rechner läuft vollständig in deinem Browser, ohne Konto und ohne Tracking.</p></details>
+  </div>
+  <aside class="quizbox" aria-label="Börsen-Quiz">
+  <a href="../quiz.html"><span class="quizbox-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 16 9.5 10.5l3.5 3.5L20 7m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="quizbox-text"><b>Teste dich:</b> Börsen-Quiz im Browser, 2 Minuten</span><svg class="quizbox-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</aside>
+  <section class="quellen" aria-label="Quellen"><h2>Quellen und Stand</h2><ul><li>Rechenweg: Zinseszinsformel und Endwert einer Rate am Monatsende, alle Beispiele selbst gerechnet und mit einer zweiten, unabhängigen Rechnung geprüft</li><li>Einkommensteuergesetz, § 20 Absatz 9 (Sparerpauschbetrag 1.000 € bzw. 2.000 €) und § 32d (Abgeltungsteuer 25 %)</li></ul><p>Stand: 29. Dezember 2026.</p></section>
+  <aside class="autor">
+  <img src="../icon-180.png" alt="" width="48" height="48" loading="lazy">
+  <p><b>Stathis Fotiadis</b> entwickelt InQuestly, eine App zum Börse lernen ohne echtes Geld. Der Blog erklärt die Grundlagen dazu verständlich und mit Beispielen. <a href="ueber-uns.html">Wie die Artikel entstehen</a></p>
+</aside>
+  <p class="hinweis-klein">Dieser Artikel dient der Bildung und ist keine Anlageberatung. Beispiele sind vereinfacht und ohne Steuern dargestellt.</p>
+  <aside class="cta">
+  <img src="../app/drache-lern.svg" alt="" width="104" height="99">
+  <div><h2>Üben statt nur lesen</h2>
+  <p>In <strong>InQuestly</strong> lernst du solche Dinge in 5 Minuten am Tag: kurze Lektionen mit Quiz, Chart-Training und Prognosen gegen Freunde, ohne echtes Geld.</p>
+  <a class="knopf" href="https://apps.apple.com/app/apple-store/id6834527194?pt=129681978&ct=blog&mt=8">Im App Store laden</a> <span class="klein">Gratis für iPhone, mit In-App-Käufen</span></div>
+</aside>
+  <section class="mehr"><h2>Weiterlesen</h2><ul><li><a href="zinseszins-einfach-erklaert.html">Zinseszins einfach erklärt: Formel, Beispiel und die 72er-Regel</a></li><li><a href="dividende-einfach-erklaert.html">Dividende einfach erklärt: Rendite, Ex-Tag und Steuern</a></li><li><a href="geld-anlegen-lernen.html">Geld anlegen lernen: So startest du ohne Vorwissen</a></li></ul></section>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Fotiadis Apps</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../haftungsausschluss.html">Haftungsausschluss</a><a href="../support.html">Support</a><a href="./">Blog</a><a href="lexikon.html">Börsenlexikon</a><a href="ueber-uns.html">Über uns</a><a href="feed.xml">RSS</a><a href="../quiz.html">Börsen-Quiz</a><a href="../presse.html">Presse</a><a href="../schule.html">Für Lehrkräfte</a>
+</div></footer>
+</body>
+</html>
