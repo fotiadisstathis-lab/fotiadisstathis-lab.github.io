@@ -2,7 +2,7 @@
 
 > Alle Ratgeber-Artikel und das Börsenlexikon von fotiadisapps.de als reiner Text, dazu Fakten und häufige Fragen zur iPhone-App InQuestly. Die Kurzfassung steht unter https://fotiadisapps.de/llms.txt. Alle Inhalte dienen der Bildung und sind keine Anlageberatung.
 
-Stand: 29. Dezember 2026
+Stand: 1. Januar 2027
 
 ## Fakten zur App InQuestly
 
@@ -61,7 +61,7 @@ Stand: 29. Dezember 2026
 ## Börse lernen für Anfänger: kostenlos und online in 7 Schritten
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html
-Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 29. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 1. Januar 2027.
 
 Börse lernen heißt: erst Grundbegriffe und Risiko verstehen, dann Kosten, Charts und Kennzahlen. Das geht kostenlos und online. Geld brauchst du dafür nicht, nur die richtige Reihenfolge und ein paar Minuten am Tag.
 
@@ -86,9 +86,9 @@ Dazu gehören die wichtigsten Orderarten: Mit einer **Market-Order** kaufst du s
 
 Kurse schwanken, manchmal stark. Drei Ideen helfen, das einzuordnen:
 
-- **Schwankung ist normal:** Auch breite Indizes verlieren in Krisen deutlich, beim Corona-Crash 2020 rund ein Drittel in wenigen Wochen.
+- **Schwankung ist normal:** Auch breite Indizes verlieren in Krisen deutlich. Beim Corona-Crash 2020 verloren die Aktienmärkte von Ende Februar bis Ende März zwischen 30 und 40 % ([Deutsche Bundesbank, Monatsbericht Mai 2020](https://www.bundesbank.de/resource/blob/832772/e64624a52ea370a67013867b380ffae8/mL/2020-05-finanzmaerkte-data.pdf)).
 - **Streuung senkt das Risiko:** Wer nur eine Aktie besitzt, hängt an einem einzigen Unternehmen. Ein breiter Index verteilt das Risiko auf viele.
-- **Zeit ist ein Faktor:** In einem einzelnen Jahr reichte die Spanne beim DAX von 43,9 % Verlust bis 84,1 % Gewinn. Über 20 Jahre lag sie zwischen 3,3 und 15,2 % pro Jahr (1976 bis 2025, Deutsches Aktieninstitut, vor Kosten und Steuern). Das sind Werte der Vergangenheit, keine Garantie.
+- **Zeit ist ein Faktor:** In einem einzelnen Jahr reichte die Spanne beim DAX von 43,9 % Verlust bis 84,1 % Gewinn. Über 20 Jahre lag sie zwischen 3,3 und 15,2 % pro Jahr, im Schnitt bei 8,4 % (1976 bis 2025, [Deutsches Aktieninstitut, DAX-Rendite-Dreieck](https://www.dai.de/fileadmin/user_upload/251231_DAX-Rendite-Dreieck_50_Jahre_Web.pdf), vor Kosten und Steuern). Das sind Werte der Vergangenheit, keine Garantie.
 
 Wer das Geld in zwei Jahren braucht, sollte deshalb anders anlegen als jemand mit zwanzig Jahren Horizont. Wie du langfristig vorgehst, zeigt der Fahrplan [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html).
 
@@ -103,7 +103,7 @@ Kosten wirken unscheinbar, über viele Jahre aber gewaltig. Ein vereinfachtes Be
 | 0,2 % (Aktien-ETF) | rund 71.970 € |
 | 1,2 % (aktiver Aktienfonds) | rund 54.270 € |
 
-Die beiden Kostensätze entsprechen dem Durchschnitt in der EU im Jahr 2024 (ESMA). Der eine Prozentpunkt Unterschied kostet hier fast 17.700 €. Achte deshalb auf Ordergebühren, Spread und die laufenden Kosten (TER) von Fonds.
+Die beiden Kostensätze entsprechen den durchschnittlichen laufenden Kosten passiver Aktien-ETFs und aktiver Aktienfonds in der EU im Jahr 2024 ([ESMA, Bericht vom 3. März 2026](https://www.esma.europa.eu/sites/default/files/2026-03/ESMA50-1949966494-4065_Market_Report_-_Costs_and_Performance_of_EU_Retail_Investment_Products.pdf)). Der eine Prozentpunkt Unterschied kostet hier fast 17.700 €. Achte deshalb auf Ordergebühren, Spread und die laufenden Kosten (TER) von Fonds.
 
 ### Schritt 5: Charts lesen lernen
 
@@ -142,6 +142,10 @@ Rund fünf Minuten am Tag genügen, an manchen Tagen zehn. Der Plan folgt den vi
 
 Danach weißt du meist, was dich mehr interessiert: langfristig [investieren](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html) oder kurzfristig handeln. Für den zweiten Weg gibt es den Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
+### So übst du die Grundlagen in InQuestly
+
+Woche 1 beginnt mit der Lektion „Was ist eine Aktie?“ im Gratis-Kurs Börsen-Basics: erst ein paar Lernkarten, dann Quizfragen wie diese. Nach jeder Antwort erklärt die App, warum sie stimmt oder nicht. Hier lautet die Erklärung: Der Preis pro Aktie sagt nichts über die Bewertung, entscheidend sind Kennzahlen wie das KGV aus Schritt 6. InQuestly läuft auf dem iPhone, die vier Kurse aus dem Lernplan sind kostenlos.
+
 ### Aktienhandel lernen: So läuft ein Kauf ab
 
 Zum Lernen brauchst du kein Depot. Es hilft aber zu wissen, was bei einem Kauf passiert:
@@ -164,15 +168,27 @@ Ob und wann du wirklich kaufst, entscheidest du selbst. Dieser Artikel ist keine
 
 Am besten ergänzen sich zwei Wege: einer zum Verstehen, einer zum Üben. Woran du eine gute Lern-App erkennst, steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html).
 
-> Vorsicht bei teuren Kursen mit Gewinnversprechen. Die Verbraucherzentrale warnt vor Trading-Coaches, die mit schnellen, hohen Gewinnen werben. „Trader“ und „Trading-Coach“ sind in Deutschland keine anerkannte Ausbildung.
+> Vorsicht bei teuren Kursen mit Gewinnversprechen. Die [Verbraucherzentrale warnt vor Trading-Coaches](https://www.verbraucherzentrale.de/warnungen/trading-coaches-vorsicht-vor-haltlosen-versprechen-85893), die mit schnellen, hohen Gewinnen werben (Stand Oktober 2026). „Trader“ und „Trading-Coach“ sind in Deutschland keine anerkannte Ausbildung.
 
 ### Fünf typische Anfängerfehler
 
 - **Geld anlegen, das du bald brauchst.** Fällt der Kurs im falschen Moment, musst du mit Verlust verkaufen.
 - **Alles auf eine Aktie setzen.** Ein einzelnes Unternehmen kann ganz ausfallen, ein breiter Korb kaum.
-- **Tipps aus Chatgruppen folgen.** Die BaFin hat allein 2025 rund 100 Warnungen vor unseriösen Chatgruppen veröffentlicht.
+- **Tipps aus Chatgruppen folgen.** Die BaFin hat allein 2025 rund 100 Warnungen vor unseriösen oder betrügerischen Chatgruppen veröffentlicht, meist auf WhatsApp ([BaFin, Risiken im Fokus 2026](https://www.bafin.de/DE/die-bafin/publikationen-daten/risiken-im-fokus/Fokusrisiken_2026/RIF_Verbraucher_2/RIF_verbraucher_sozialemedien_node.html)).
 - **Mit Hebelprodukten beginnen.** CFDs und Knock-outs vervielfachen Verluste genauso wie Gewinne.
 - **Zu oft handeln.** Jede Order kostet Gebühren und Spread. Das summiert sich, auch wenn es einzeln wenig ist.
+
+### Kurze Übung
+
+Drei Fragen zum Artikel. Die Lösungen stehen im Kasten darunter.
+
+1. Warum lernst du Risiko und Kosten, bevor du dich mit Chartmustern und Strategien beschäftigst?
+2. Ein einzelnes DAX-Jahr lag zwischen 43,9 % Verlust und 84,1 % Gewinn, über 20 Jahre lag die Rendite zwischen 3,3 und 15,2 % pro Jahr. Was folgt daraus für Geld, das du in zwei Jahren brauchst?
+3. Zwei Fonds bringen vor Kosten 7 % im Jahr, einer kostet 0,2 %, der andere 1,2 %. Wie groß ist der Unterschied bei 10.000 € nach 30 Jahren?
+
+> **Lösungen:** 1. Wer mit Charts und Strategien beginnt, ohne Risiko und Kosten zu kennen, zahlt schnell Lehrgeld. Die Reihenfolge zählt mehr als das Tempo.
+> 2. Über kurze Zeit schwanken Aktien viel stärker als über lange. Geld, das du bald brauchst, legst du deshalb anders an als Geld mit zwanzig Jahren Horizont.
+> 3. Fast 17.700 €: rund 71.970 € gegenüber rund 54.270 €.
 
 ### Häufige Fragen
 
@@ -194,12 +210,12 @@ Am besten ergänzen sich zwei Wege: einer zum Verstehen, einer zum Üben. Woran 
 
 **Kann ich mit einer App wirklich lernen?** Ja, wenn sie erklärt statt nur Kurse zu zeigen. In InQuestly bekommst du kurze Lektionen mit Quiz, Chart-Training und Prognosen ohne echtes Geld. Eine Checkliste für die Auswahl steht im Artikel [Börse lernen App](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-app.html).
 
-Quellen: Deutsches Aktieninstitut, DAX-Rendite-Dreieck, Stand 31. Dezember 2025: Einmalanlage, Dividenden eingerechnet, ohne Kosten und Steuern; ESMA, Costs and Performance of EU Retail Investment Products 2025, 3. März 2026: durchschnittliche laufende Kosten in der EU im Jahr 2024; Verbraucherzentrale, Trading Coaches: Vorsicht vor haltlosen Versprechen, Stand 14. Oktober 2026; BaFin, Risiken im Fokus 2026: rund 100 Warnungen vor unseriösen Chatgruppen im Jahr 2025; Einkommensteuergesetz, § 20 Absatz 9 (Sparerpauschbetrag) und § 32d (Abgeltungsteuer)
+Quellen: [Deutsches Aktieninstitut: DAX-Rendite-Dreieck, 50 Jahre](https://www.dai.de/fileadmin/user_upload/251231_DAX-Rendite-Dreieck_50_Jahre_Web.pdf), Stand 31. Dezember 2025: Einmalanlage, Dividenden eingerechnet, ohne Kosten und Steuern; [ESMA: Costs and Performance of EU Retail Investment Products 2025](https://www.esma.europa.eu/sites/default/files/2026-03/ESMA50-1949966494-4065_Market_Report_-_Costs_and_Performance_of_EU_Retail_Investment_Products.pdf), 3. März 2026: durchschnittliche laufende Kosten in der EU im Jahr 2024; [Deutsche Bundesbank: Monatsbericht Mai 2020, Finanzmärkte](https://www.bundesbank.de/resource/blob/832772/e64624a52ea370a67013867b380ffae8/mL/2020-05-finanzmaerkte-data.pdf): Kursverluste der Aktienmärkte bis Ende März 2020; [Verbraucherzentrale: Trading Coaches: Vorsicht vor haltlosen Versprechen](https://www.verbraucherzentrale.de/warnungen/trading-coaches-vorsicht-vor-haltlosen-versprechen-85893), Stand 14. Oktober 2026; [BaFin: Risiken im Fokus 2026, Einfluss sozialer Medien auf das Anlageverhalten](https://www.bafin.de/DE/die-bafin/publikationen-daten/risiken-im-fokus/Fokusrisiken_2026/RIF_Verbraucher_2/RIF_verbraucher_sozialemedien_node.html): rund 100 Warnungen vor unseriösen Chat-Gruppen im Jahr 2025; Einkommensteuergesetz, § 20 Absatz 9 (Sparer-Pauschbetrag) und § 32d (Abgeltungsteuer)
 
 ## Börsenspiel-App und Börsensimulator im Vergleich: kostenlos üben
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/boersenspiel.html
-Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 29. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 24. November 2026, aktualisiert am 1. Januar 2027.
 
 Ein Börsenspiel ist ein Spiel oder Wettbewerb, in dem du die Börse kennenlernst, ohne echtes Geld zu riskieren. Hier siehst du bekannte Angebote im Vergleich, die Termine 2027 und ein Chart-Spiel, das ohne Anmeldung im Browser läuft.
 
@@ -220,23 +236,26 @@ Fünf bekannte Angebote und unsere eigene App, jeweils mit denselben Eckdaten. D
 - **Für wen:** Schulteams, Azubis und Studierende, je nach Sparkasse
 - **Spiel:** Wettbewerb mit 50.000 € Spielgeld, vom 1. Oktober 2026 bis 25. Januar 2027
 - **Zugang:** kostenlos, mit Code von der Sparkasse, Anmeldung für diese Runde beendet
+- **Offizielle Seite:** [planspiel-boerse.de](https://www.planspiel-boerse.de/)
 
 #### VR-Börsenspiel der Volksbanken und Raiffeisenbanken
 
 - **Für wen:** Schulklassen und Azubis
 - **Spiel:** Wettbewerb mit 50.000 € Spielgeld, die Schulrunde läuft vom 15. Februar bis 14. Mai 2027
 - **Zugang:** App kostenlos, mitspielen nur mit Zugangscode
+- **Offizielle Seite:** [Termine und Spielzeiten](https://info.vr-boersenspiel.de/termine/)
 
 #### Tradity
 
 - **Für wen:** Schülerinnen und Schüler
 - **Spiel:** Wettbewerb einmal im Jahr mit 100.000 Tradity-Coins
 - **Zugang:** kostenlos, mit Konto
+- **Offizielle Seite:** [tradity.de](https://tradity.de/)
 
 #### Trader von Société Générale
 
 - **Für wen:** ab 18 Jahren
-- **Spiel:** Wettbewerb mit zwei Depots zu je 100.000 € Spielgeld, auch mit Hebelprodukten. Einen Termin für 2027 nannte die offizielle Seite am 29. Dezember 2026 noch nicht.
+- **Spiel:** Wettbewerb mit zwei Depots zu je 100.000 € Spielgeld, auch mit Hebelprodukten. Die Runde 2026 lief vom 7. September bis 30. Oktober 2026. Einen Termin für 2027 nannten die [Spielregeln](https://www.trader-boersenspiel.de/web/spielregeln) am 1. Januar 2027 noch nicht.
 - **Zugang:** kostenlos, mit Registrierung
 
 #### Best Brokers
@@ -251,7 +270,7 @@ Fünf bekannte Angebote und unsere eigene App, jeweils mit denselben Eckdaten. D
 - **Spiel:** Lernspiel mit Charts, Quiz und Prognosen, ohne Depot
 - **Zugang:** 32 Lektionen und fünf Trainer gratis, Pro kostet extra, kein Konto nötig
 
-Stand der Angaben ist der 21. Dezember 2026, die Termine haben wir am 29. Dezember 2026 noch einmal geprüft. Grundlage sind die offiziellen Seiten und App-Store-Einträge.
+Stand der Angaben ist der 21. Dezember 2026, die Termine haben wir am 1. Januar 2027 noch einmal auf den offiziellen Seiten geprüft. Grundlage sind die offiziellen Seiten und App-Store-Einträge.
 
 ### Börsenspiele 2027: die Termine
 
@@ -261,9 +280,9 @@ Stand der Angaben ist der 21. Dezember 2026, die Termine haben wir am 29. Dezemb
 | VR-Börsenspiel für Schulen, bundesweit | 15. Februar bis 14. Mai 2027 | seit November 2026, mit Code der örtlichen VR-Bank |
 | VR-Börsenspiel für Azubis (Verbände GV Weser-Ems und Genoverband) | 25. Januar bis 25. Mai 2027 | seit Dezember 2026 |
 | VR-Börsenspiel für Azubis (Verbände in Baden-Württemberg und Bayern) | 21. Juni bis 21. Oktober 2027 | ab Mai 2027 |
-| Trader von Société Générale | Termin 2027 noch nicht genannt | noch nicht genannt |
+| Trader von Société Générale | Termin 2027 noch nicht genannt (Runde 2026: 7. September bis 30. Oktober) | noch nicht genannt |
 
-Stand: 29. Dezember 2026, Grundlage sind die offiziellen Seiten der Spiele. Termine können sich ändern. Üben kannst du schon vorher, zum Beispiel mit dem Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) im Browser.
+Stand: 1. Januar 2027, Grundlage sind die offiziellen Seiten der Spiele. Termine können sich ändern. Üben kannst du schon vorher, zum Beispiel mit dem Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) im Browser.
 
 ### Börsensimulator richtig nutzen: fünf Tipps
 
@@ -317,7 +336,7 @@ Spielgeld fühlt sich anders an als echtes Geld. Im Simulator fällt es leicht, 
 
 > Ein Börsenspiel ersetzt keine Anlageberatung und keine eigene Prüfung. Es ist ein Trainingsplatz: Hier lernst du die Regeln, bevor echtes Geld im Spiel ist.
 
-Vorsicht bei Produkten, die sich wie ein Spiel anfühlen, etwa CFDs oder Hebelzertifikate. Sie vervielfachen Gewinne und Verluste. CFD-Anbieter müssen in der EU angeben, wie viele Privatanleger damit Geld verlieren, und dieser Anteil ist in der Regel hoch.
+Vorsicht bei Produkten, die sich wie ein Spiel anfühlen, etwa CFDs oder Hebelzertifikate. Sie vervielfachen Gewinne und Verluste. CFD-Anbieter müssen in der EU seit einem [Beschluss der Wertpapieraufsicht ESMA von 2018](https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors) in einem Warnhinweis angeben, wie viele ihrer Privatkunden damit Geld verlieren, und dieser Anteil ist in der Regel hoch.
 
 ### So funktioniert das Börsenspiel in InQuestly
 
@@ -340,7 +359,7 @@ Welche Muster du dabei kennen solltest, erklärt der Artikel [Chartmuster](https
 
 **Gibt es ein kostenloses Börsenspiel?** Ja. Planspiel Börse, Tradity und Trader sind kostenlos, dafür brauchst du einen Code oder eine Registrierung. In InQuestly sind zum Beispiel Bulle oder Bär, der Muster-Detektiv und vier Grundkurse gratis.
 
-**Wann startet das nächste Börsenspiel?** Das VR-Börsenspiel für Schulen läuft vom 15. Februar bis 14. Mai 2027, für Azubis je nach Region ab dem 25. Januar oder ab dem 21. Juni 2027. Das Planspiel Börse endet am 25. Januar 2027, die Anmeldung für diese Runde ist beendet. Für Trader war der Termin 2027 noch nicht veröffentlicht (Stand 29. Dezember 2026).
+**Wann startet das nächste Börsenspiel?** Das VR-Börsenspiel für Schulen läuft vom 15. Februar bis 14. Mai 2027, für Azubis je nach Region ab dem 25. Januar oder ab dem 21. Juni 2027. Das Planspiel Börse endet am 25. Januar 2027, die Anmeldung für diese Runde ist beendet. Für Trader war der Termin 2027 noch nicht veröffentlicht (Stand 1. Januar 2027).
 
 **Gibt es einen Aktien-Simulator ohne Anmeldung?** InQuestly funktioniert ohne Konto und ohne E-Mail. Statt freiem Handel mit Spielgeld gibt es Aufgaben mit Erklärung, Chart-Spiele und Prognosen. Im Browser laufen das Chart-Spiel [Bulle oder Bär live](https://fotiadisapps.de/InQuestly/live/) und das [Börsen-Quiz](https://fotiadisapps.de/InQuestly/quiz.html) ebenfalls ohne Anmeldung.
 
@@ -352,7 +371,7 @@ Welche Muster du dabei kennen solltest, erklärt der Artikel [Chartmuster](https
 
 **Was ist der Unterschied zwischen Börsenspiel und Trading-App?** Eine Trading-App führt echte Orders mit echtem Geld aus. Ein Börsenspiel simuliert Entscheidungen oder fragt Wissen ab, ohne dass Geld fließt.
 
-Quellen: Planspiel Börse der Sparkassen, Regeln und Termine auf planspiel-boerse.de und sparkasse.de; VR-Börsenspiel, Termine und Spielzeiten 2027 auf info.vr-boersenspiel.de; Tradity, tradity.de; Trader, Startseite und Teilnahmebedingungen auf trader-boersenspiel.de; Best Brokers Börsenspiel, Eintrag im deutschen App Store; Termine 2027 am 29. Dezember 2026 auf den offiziellen Seiten geprüft, übrige Angaben abgerufen am 21. Dezember 2026. Termine und Bedingungen können sich ändern.
+Quellen: [Planspiel Börse der Sparkassen: Termine der Spielrunde 2026](https://www.planspiel-boerse.de/), geprüft am 1. Januar 2027; [VR-Börsenspiel: Termine und Spielzeiten 2027](https://info.vr-boersenspiel.de/termine/), geprüft am 1. Januar 2027; [Tradity](https://tradity.de/); [Trader von Société Générale: Spielregeln und Zeitplan](https://www.trader-boersenspiel.de/web/spielregeln), geprüft am 1. Januar 2027; Best Brokers Börsenspiel, Eintrag im deutschen App Store, Stand 21. Dezember 2026; [ESMA: Beschränkung von CFDs für Privatanleger, Beschluss von 2018](https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors); Übrige Angaben abgerufen am 21. Dezember 2026. Termine und Bedingungen können sich ändern.
 
 ## Aktien-App für Anfänger: Welche Börsen-App wofür?
 
@@ -506,7 +525,7 @@ Wer erst testen will, wie viel er schon weiß, kann das [Börsen-Quiz im Browser
 ## Bärisch, bullisch, Bulle und Bär: Was heißt das?
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/bulle-und-baer.html
-Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 25. November 2026, aktualisiert am 1. Januar 2027.
 
 Bärisch heißt an der Börse, dass jemand mit fallenden Kursen rechnet, bullisch, dass er steigende erwartet. Dafür stehen der Bär und der Bulle. Hier liest du, ab wann man von einem Bärenmarkt spricht und warum die Bilder so gut passen.
 
@@ -514,11 +533,11 @@ Kaum ein Börsenbegriff ist so bekannt wie **Bulle und Bär**. Der Bulle steht f
 
 ### Woher kommen die Begriffe?
 
-Ganz sicher ist das nicht. Die bekannteste Erklärung führt nach London ins frühe 18. Jahrhundert. Ein Sprichwort warnte davor, das Fell des Bären zu verkaufen, bevor man ihn erlegt hat. Händler, die Aktien verkauften, die sie noch gar nicht besaßen, um sie später billiger zurückzukaufen, hießen deshalb „Bearskin Jobbers“. Sie gewannen, wenn die Kurse fielen. Der Bulle kam wenig später als Gegenstück für diejenigen hinzu, die auf steigende Kurse setzten.
+Ganz sicher ist das nicht. Die bekannteste Erklärung führt nach London ins frühe 18. Jahrhundert. Ein Sprichwort warnte davor, das Fell des Bären zu verkaufen, bevor man ihn erlegt hat. Händler, die Aktien verkauften, die sie noch gar nicht besaßen, um sie später billiger zurückzukaufen, hießen deshalb „Bearskin Jobbers“. Sie gewannen, wenn die Kurse fielen. Der Bulle kam wenig später als Gegenstück für diejenigen hinzu, die auf steigende Kurse setzten. Laut dem Wortforscher Michael Quinion ist „bear“ in diesem Sinn zuerst 1709 belegt, „bull“ erst 1714 ([World Wide Words](https://www.worldwidewords.org/qa-bul1.html)).
 
 ### Bullish und bearish
 
-Wer **bullish** ist, erwartet steigende Kurse, zum Beispiel für eine Aktie, einen Index oder den ganzen Markt. Wer **bearish** ist, rechnet mit fallenden Kursen. Die Begriffe beschreiben eine Erwartung, keine Gewissheit. Auf Deutsch sagt man auch **bullisch** und **bärisch**: Eine bärische Börse ist ein Markt, in dem viele mit fallenden Kursen rechnen. Im Chart spricht man von bullischen oder bärischen Signalen, etwa bei [Kerzenmustern](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html) oder [Chartmustern](https://fotiadisapps.de/InQuestly/blog/chartmuster.html).
+Wer **bullish** ist, erwartet steigende Kurse, zum Beispiel für eine Aktie, einen Index oder den ganzen Markt. Wer **bearish** ist, rechnet mit fallenden Kursen. Die Begriffe beschreiben eine Erwartung, keine Gewissheit. Auf Deutsch sagt man auch **bullisch** und **bärisch**: Eine bärische Börse ist ein Markt, in dem viele mit fallenden Kursen rechnen. Der Duden führt die englischen Formen als Wirtschaftsjargon: [bearish](https://www.duden.de/rechtschreibung/bearish) heißt dort, mit fallenden Börsenkursen zu rechnen, bullish entsprechend mit steigenden. Im Chart spricht man von bullischen oder bärischen Signalen, etwa bei [Kerzenmustern](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html) oder [Chartmustern](https://fotiadisapps.de/InQuestly/blog/chartmuster.html).
 
 ### Bullenmarkt, Bärenmarkt und Korrektur
 
@@ -528,14 +547,14 @@ Wer **bullish** ist, erwartet steigende Kurse, zum Beispiel für eine Aktie, ein
 | Korrektur | Rücksetzer innerhalb eines Trends | Rückgang um 10 bis 20 % vom Hoch |
 | Bärenmarkt | länger anhaltender Abwärtstrend | Rückgang um mindestens 20 % vom letzten Hoch |
 
-Die Grenzen sind Konventionen, keine Naturgesetze. Sie helfen aber, Bewegungen einzuordnen: Nicht jeder Kursrutsch ist gleich ein Bärenmarkt.
+Die Grenzen sind Konventionen, keine Naturgesetze. Die Nachrichtenagentur AP nennt den Bärenmarkt einen [Begriff der Wall Street](https://www.pbs.org/newshour/economy/is-another-bear-market-coming-out-of-hibernation-heres-what-to-know) für einen Index, der mindestens 20 % unter einem jüngeren Hoch liegt, und zwar über längere Zeit. Für das Ende eines Bärenmarkts achten Anleger laut AP auf ein Plus von 20 % vom Tief und auf Gewinne, die mindestens sechs Monate anhalten. Gezählt wird meist der Schlusskurs: Am 7. April 2025 rutschte der S&P 500 im Handelsverlauf kurz mehr als 20 % unter sein Rekordhoch vom Februar, schloss aber darüber ([AP](https://www.pbs.org/newshour/economy/u-s-stocks-dip-at-the-end-of-a-manic-monday-fueled-by-trumps-latest-tariff-threat)) und zählte damit noch nicht als Bärenmarkt. Die Grenzen helfen trotzdem, Bewegungen einzuordnen: Nicht jeder Kursrutsch ist gleich ein Bärenmarkt.
 
 ### Zwei Beispiele aus der Geschichte
 
-- **Finanzkrise:** Der US-Index S&P 500 fiel zwischen Oktober 2007 und März 2009 um rund 57 %, ein klassischer Bärenmarkt über anderthalb Jahre.
-- **Corona-Crash 2020:** Der S&P 500 verlor im Februar und März 2020 in gut einem Monat rund 34 %. Kurz darauf begann ein neuer Bullenmarkt.
+- **Finanzkrise:** Der US-Index S&P 500 fiel zwischen Oktober 2007 und März 2009 um rund 57 %, ein klassischer Bärenmarkt über anderthalb Jahre. Laut AP war das der tiefste Einbruch seit 1945.
+- **Corona-Crash 2020:** Der S&P 500 verlor vom 19. Februar bis zum 23. März 2020 knapp 34 %, laut AP der schnellste Bärenmarkt, der je verzeichnet wurde. Schon am 18. August 2020 schloss er wieder auf einem Rekordhoch ([AP](https://www.pbs.org/newshour/economy/sp-500-closes-at-a-record-erasing-last-of-pandemic-losses)).
 
-Beide Beispiele zeigen: Bärenmärkte können lange dauern oder sehr schnell vorbei sein. Vorhersagen lässt sich das selten. Deshalb planen Anleger ihr Risiko vorher, etwa über die [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html) oder einen langen Anlagehorizont.
+Zum Vergleich: Seit dem Zweiten Weltkrieg dauerte ein Bärenmarkt im S&P 500 laut AP im Schnitt 13 Monate vom Hoch bis zum Tief, bei durchschnittlich 33 % Minus (Stand April 2025). Beide Beispiele zeigen: Bärenmärkte können lange dauern oder sehr schnell vorbei sein. Vorhersagen lässt sich das selten. Deshalb planen Anleger ihr Risiko vorher, etwa über die [Positionsgröße](https://fotiadisapps.de/InQuestly/blog/positionsgroesse-berechnen.html) oder einen langen Anlagehorizont.
 
 ### Bullen- und Bärenmarkt im Chart erkennen
 
@@ -558,9 +577,17 @@ Niemand weiß im Voraus, wann ein Bärenmarkt beginnt oder endet. Wer langfristi
 
 Vor der Frankfurter Wertpapierbörse stehen Bulle und Bär als Bronzefiguren. Sie zeigen das ständige Ringen zwischen Käufern und Verkäufern und sind eines der bekanntesten Fotomotive der Stadt.
 
-### Bulle oder Bär? Als Spiel üben
+### Bulle und Bär in InQuestly üben
 
-Im Gratis-Spiel „Bulle oder Bär?“ in InQuestly siehst du eine Formation oder ein Kerzenmuster und wischst: bullisch oder bärisch? Nach jeder Runde folgt die Erklärung, warum. So trainierst du den Blick für Charts, ohne echtes Geld. Mehr über spielerisches Lernen steht im Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+Die Gratis-Lektion „Marktphasen & Stimmung“ im Kurs Börsen-Basics zeigt die Faustregeln auf dieser Skala. Im Quiz danach ordnest du zum Beispiel einen Rückgang von 12 % vom Hoch ein. Im Gratis-Spiel „Bulle oder Bär?“ siehst du eine Formation oder ein Kerzenmuster und wischst: bullisch oder bärisch? Danach läuft der Chart weiter, und eine Erklärung zeigt, ob das Muster funktioniert hat. So trainierst du den Blick für Charts, ohne echtes Geld. Mehr über spielerisches Lernen steht im Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
+
+### Kurze Übung
+
+1. In einem Marktbericht steht: „Viele Analysten sind für Autowerte bärisch.“ Was erwarten sie?
+2. Ein Index fällt von seinem Hoch bei 20.000 Punkten auf 17.000 Punkte. Korrektur oder Bärenmarkt?
+3. Ein Index fiel von 100 auf 75 Punkte und steigt danach wieder auf 92. Ist das nach der Faustregel ein neuer Bullenmarkt?
+
+> **Lösungen:** **1.** Sie rechnen mit fallenden Kursen für Autowerte. Das ist eine Erwartung, keine Gewissheit. **2.** Eine Korrektur: 15 % Rückgang liegen zwischen 10 und 20 %. **3.** Nach der 20-%-Faustregel ja: 92 liegt rund 23 % über dem Tief von 75, auch wenn das alte Hoch von 100 noch nicht erreicht ist. Viele warten aber zusätzlich ab, ob die Gewinne mindestens sechs Monate halten.
 
 ### Häufige Fragen
 
@@ -570,7 +597,7 @@ Im Gratis-Spiel „Bulle oder Bär?“ in InQuestly siehst du eine Formation ode
 
 **Was bedeutet Bär an der Börse?** Der Bär steht für fallende Kurse und vorsichtige Anleger. Wer bearish ist, erwartet fallende Preise.
 
-**Ab wann spricht man von einem Bärenmarkt?** Meist ab einem Rückgang von mindestens 20 % vom letzten Hoch. Das ist eine Faustregel, keine feste Definition.
+**Ab wann spricht man von einem Bärenmarkt?** Meist ab einem Rückgang von mindestens 20 % vom letzten Hoch, gemessen in der Regel am Schlusskurs. Das ist eine Faustregel, keine feste Definition.
 
 **Was ist der Unterschied zwischen Korrektur und Bärenmarkt?** Eine Korrektur ist ein kürzerer Rücksetzer von etwa 10 bis 20 %. Ein Bärenmarkt ist ein länger anhaltender Abwärtstrend von mindestens 20 %.
 
@@ -578,7 +605,7 @@ Im Gratis-Spiel „Bulle oder Bär?“ in InQuestly siehst du eine Formation ode
 
 **Was ist eine Bullenfalle?** Ein scheinbarer Ausbruch nach oben, der kurz darauf scheitert. Wer auf den Ausbruch gesetzt hat, gerät in Verluste. Das Gegenstück heißt Bärenfalle.
 
-Quellen: S&P Dow Jones Indices, Schlusskurse des S&P 500: Hoch am 9. Oktober 2007, Tief am 9. März 2009; Hoch am 19. Februar 2020, Tief am 23. März 2020; Merriam-Webster, Herkunft von „bear“ und „bull“ im Börsensinn (London, frühes 18. Jahrhundert)
+Quellen: [Duden: bearish](https://www.duden.de/rechtschreibung/bearish), abgerufen am 1. Januar 2027; [Michael Quinion, World Wide Words: Bulls and bears](https://www.worldwidewords.org/qa-bul1.html), Herkunft der Börsenbegriffe, abgerufen am 1. Januar 2027; [Associated Press bei PBS News: Is another bear market coming out of hibernation? Here’s what to know](https://www.pbs.org/newshour/economy/is-another-bear-market-coming-out-of-hibernation-heres-what-to-know), 7. April 2025; [Associated Press bei PBS News: U.S. stocks dip at the end of a manic Monday](https://www.pbs.org/newshour/economy/u-s-stocks-dip-at-the-end-of-a-manic-monday-fueled-by-trumps-latest-tariff-threat), 7. April 2025; [Associated Press bei PBS News: S&P 500 closes at a record, erasing last of pandemic losses](https://www.pbs.org/newshour/economy/sp-500-closes-at-a-record-erasing-last-of-pandemic-losses), 18. August 2020; S&P Dow Jones Indices, Schlusskurse des S&P 500: Hoch am 9. Oktober 2007, Tief am 9. März 2009; Hoch am 19. Februar 2020, Tief am 23. März 2020
 
 ## Finanzbildung: Warum sie fehlt und wie du sie nachholst
 
@@ -717,7 +744,7 @@ Quellen: Bundesregierung, Finanzbildungsstrategie des Bundes, vom Kabinett besch
 ## Was ist eine Aktie? Einfach erklärt für Anfänger
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html
-Rubrik: Einstieg. Veröffentlicht am 14. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 14. Dezember 2026, aktualisiert am 1. Januar 2027.
 
 Eine Aktie ist ein Stück von einem Unternehmen. Hier erfährst du, was du als Aktionär bekommst, wie der Kurs entsteht, wie man mit Aktien Geld verdient und verliert und worin sich Aktie, Anleihe und ETF unterscheiden.
 
@@ -728,7 +755,7 @@ Eine **Aktie** ist ein Anteil an einem Unternehmen. Wer eine Aktie kauft, wird M
 ### Was du als Aktionär bekommst
 
 - **Einen Anteil am Unternehmen:** Steigt der Wert der Firma, steigt meist auch der Wert deiner Aktie.
-- **Ein Stimmrecht:** Mit Stammaktien darfst du auf der Hauptversammlung mitstimmen, etwa über die Höhe der Dividende. Vorzugsaktien haben meist kein Stimmrecht, dafür oft eine etwas höhere Dividende.
+- **Ein Stimmrecht:** Mit Stammaktien darfst du auf der Hauptversammlung mitstimmen, etwa über die Höhe der Dividende. So regeln es [§ 12](https://www.gesetze-im-internet.de/aktg/__12.html) und [§ 174 des Aktiengesetzes](https://www.gesetze-im-internet.de/aktg/__174.html). Vorzugsaktien haben meist kein Stimmrecht, dafür einen [Vorzug beim Gewinn](https://www.gesetze-im-internet.de/aktg/__139.html), oft eine etwas höhere Dividende.
 - **Eine mögliche Gewinnbeteiligung:** Viele Unternehmen schütten einen Teil des Gewinns als Dividende aus. Eine Pflicht dazu gibt es nicht.
 
 Was du nicht bekommst: einen festen Zins oder die Garantie, dein Geld zurückzubekommen. Das unterscheidet die Aktie von einem Sparbuch oder einer Anleihe.
@@ -758,6 +785,8 @@ Daraus folgt eine wichtige Regel: Eine Aktie für 500 € ist nicht automatisch 
 
 ### Die Risiken einer Aktie
 
+Laut [BaFin](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einmaleins-der-geldanlage/einmaleins-der-geldanlage) gehen Anleger mit Aktien im Allgemeinen ein höheres Verlustrisiko ein, können dafür aber auch bessere Ertragsaussichten haben.
+
 - **Kursschwankungen:** Auch gute Unternehmen können an der Börse zeitweise stark fallen, etwa in einer Krise.
 - **Totalverlust:** Geht ein Unternehmen pleite, kann die Aktie wertlos werden.
 - **Klumpenrisiko:** Wer nur eine oder zwei Aktien besitzt, hängt an deren Schicksal. Deshalb verteilen viele Anleger ihr Geld auf viele Unternehmen, zum Beispiel mit einem [ETF](https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html).
@@ -774,11 +803,23 @@ Daraus folgt eine wichtige Regel: Eine Aktie für 500 € ist nicht automatisch 
 
 Du brauchst ein **Depot** bei einer Bank oder einem Broker. Dort gibst du eine Order auf: welche Aktie, wie viele Stück und zu welchem Preis, zum Beispiel mit einem Limit. Bezahlt wird mit Ordergebühren und dem Spread, dem Abstand zwischen Kauf- und Verkaufskurs. Bevor echtes Geld fließt, lohnt es sich, die Grundlagen zu kennen. Einen Fahrplan dafür bietet der Artikel [Aktien lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
-Aktien sind längst kein Nischenthema mehr: Laut Deutschem Aktieninstitut besaßen 2025 rund 14,1 Millionen Menschen in Deutschland Aktien, Aktienfonds oder ETFs, 2 Millionen mehr als im Jahr davor.
+Aktien sind längst kein Nischenthema mehr: Laut den [Aktionärszahlen 2025 des Deutschen Aktieninstituts](https://www.dai.de/aktionaerszahlen-2025-aktienanlage-weiter-im-aufwind), veröffentlicht im Januar 2026, besaßen 2025 rund 14,1 Millionen Menschen in Deutschland Aktien, Aktienfonds oder ETFs, 2 Millionen mehr als im Jahr davor. Einzelne Aktien hielten davon 4,9 Millionen, die übrigen 9,2 Millionen nur Aktienfonds oder ETFs.
 
-### Aktien verstehen mit InQuestly
+### Kurze Übung
 
-In InQuestly ist „Was ist eine Aktie?“ die erste Lektion im Kurs Börsen-Basics, und der ist dauerhaft gratis. Vier Lernkarten erklären Anteil, Kurs, Börsenwert und die zwei Wege, mit Aktien zu verdienen. Danach prüft ein kurzes Quiz, ob alles sitzt, zum Beispiel mit der Rechenfrage zur Marktkapitalisierung. Echtes Geld ist dabei nie im Spiel.
+Drei Fragen zum Mitrechnen, die Lösungen stehen darunter.
+
+1. Ein Unternehmen hat 50 Millionen Aktien ausgegeben, eine Aktie kostet 40 €. Wie hoch ist der Börsenwert?
+2. Du kaufst 20 Aktien zu 25 € und verkaufst sie später zu 30 €. In der Zwischenzeit zahlt das Unternehmen 1 € Dividende je Aktie. Wie viel verdienst du vor Gebühren und Steuern?
+3. Aktie A kostet 500 €, Aktie B 5 €. Ist Aktie A deshalb teurer bewertet?
+
+> **Lösungen:** **1.** 50 Millionen × 40 € = 2 Milliarden € Börsenwert.
+> **2.** Kursgewinn 20 × 5 € = 100 € plus Dividende 20 × 1 € = 20 €, zusammen 120 € vor Gebühren und Steuern.
+> **3.** Nicht automatisch. Der Preis je Aktie sagt nichts über die Bewertung. Entscheidend ist, was du im Verhältnis zum Gewinn bezahlst, etwa gemessen am KGV.
+
+### Aktien-Grundlagen in InQuestly üben
+
+In InQuestly ist „Was ist eine Aktie?“ die erste Lektion im Kurs Börsen-Basics, und der ist dauerhaft gratis. Vier Lernkarten erklären Anteil, Kurs, Börsenwert und die zwei Wege, mit Aktien zu verdienen, die Karte zum Börsenwert mit demselben Beispiel wie dieser Artikel. Danach prüft ein kurzes Quiz, ob alles sitzt, zum Beispiel mit der Frage: „100 Mio. Aktien, Kurs 30 €. Wie hoch ist die Marktkapitalisierung?“ Echtes Geld ist dabei nie im Spiel.
 
 ### Häufige Fragen
 
@@ -794,12 +835,12 @@ In InQuestly ist „Was ist eine Aktie?“ die erste Lektion im Kurs Börsen-Bas
 
 **Ist eine teure Aktie schlechter als eine billige?** Nein. Der Preis je Aktie sagt nichts über die Bewertung. Entscheidend ist, was du im Verhältnis zum Gewinn bezahlst, etwa gemessen am KGV.
 
-Quellen: Deutsches Aktieninstitut, Aktionärszahlen 2025 (Kantar-Befragung von rund 28.000 Personen ab 14 Jahren), veröffentlicht am 13. Januar 2026
+Quellen: [Deutsches Aktieninstitut: Aktionärszahlen 2025, Aktienanlage weiter im Aufwind](https://www.dai.de/aktionaerszahlen-2025-aktienanlage-weiter-im-aufwind), 13. Januar 2026: 14,1 Millionen Menschen mit Aktien, Aktienfonds oder ETFs, 2 Millionen mehr als im Vorjahr, davon 4,9 Millionen mit einzelnen Aktien; Kantar-Befragung von rund 28.000 Personen ab 14 Jahren; [Aktiengesetz § 12: Stimmrecht](https://www.gesetze-im-internet.de/aktg/__12.html); [Aktiengesetz § 139: Vorzugsaktien ohne Stimmrecht](https://www.gesetze-im-internet.de/aktg/__139.html); [Aktiengesetz § 174: Beschluss über die Verwendung des Bilanzgewinns](https://www.gesetze-im-internet.de/aktg/__174.html); [BaFin: Das kleine Einmaleins der Geldanlage](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einmaleins-der-geldanlage/einmaleins-der-geldanlage): Risiken von Wertpapieren wie Aktien, Vermögensstreuung, abgerufen am 1. Januar 2027
 
 ## Wie funktioniert die Börse? Einfach erklärt mit Beispiel
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/wie-funktioniert-die-boerse.html
-Rubrik: Einstieg. Veröffentlicht am 14. Dezember 2026.
+Rubrik: Einstieg. Veröffentlicht am 14. Dezember 2026, aktualisiert am 1. Januar 2027.
 
 Die Börse ist ein Marktplatz, auf dem Käufer und Verkäufer Aktien handeln. Hier siehst du Schritt für Schritt, was mit deiner Order passiert, wie im Orderbuch ein Kurs entsteht, was der Spread kostet und wann in Deutschland gehandelt wird.
 
@@ -813,7 +854,7 @@ Die **Börse** ist ein Marktplatz für Wertpapiere wie Aktien, Anleihen und ETFs
 2. **Der Broker leitet sie an einen Handelsplatz weiter,** etwa an Xetra oder an eine andere Börse, die du auswählst oder die er dir vorgibt.
 3. **Dort landet sie im Orderbuch** und trifft auf Aufträge der Gegenseite.
 4. **Passen Preis und Menge, kommt ein Geschäft zustande.** Der Preis dieses Geschäfts ist der neue Kurs.
-5. **Danach wird abgewickelt:** Geld und Aktien wechseln den Besitzer. In der EU geschieht das bisher zwei Handelstage nach dem Geschäft, ab dem 11. Oktober 2027 schon nach einem Tag.
+5. **Danach wird abgewickelt:** Geld und Aktien wechseln den Besitzer. In der EU geschieht das bisher zwei Handelstage nach dem Geschäft. Ab dem 11. Oktober 2027 reicht laut der EU-Wertpapieraufsicht [ESMA](https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it) ein Handelstag.
 
 ### Das Orderbuch: Hier entsteht der Kurs
 
@@ -838,20 +879,20 @@ Bei großen, viel gehandelten Aktien stehen viele Aufträge dicht beieinander, d
 
 ### Handelszeiten in Deutschland
 
-Der wichtigste Handelsplatz für deutsche Aktien ist **Xetra**, das elektronische Handelssystem der Deutschen Börse in Frankfurt. Laut Deutscher Börse laufen dort mehr als 90 % des Aktienhandels an deutschen Börsen.
+Der wichtigste Handelsplatz für deutsche Aktien ist **Xetra**, das elektronische Handelssystem der Deutschen Börse in Frankfurt. Laut [Deutscher Börse](https://live.deutsche-boerse.com/wissen/handeln/handelsplaetze/xetra) laufen dort weit über 90 % des Aktienhandels an den deutschen Wertpapierbörsen. Laut [Handelskalender der Deutschen Börse](https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender) läuft der Handel auf Xetra montags bis freitags von 8:00 bis 22:00 Uhr (Stand Januar 2027). So teilt sich der Tag auf:
 
-| Zeit (werktags) | Was passiert auf Xetra |
+| Zeit (montags bis freitags) | Was passiert auf Xetra |
 |---|---|
 | 8:00 bis 9:00 Uhr | Handel für Privatanleger über teilnehmende Broker, ab 8:55 Uhr Eröffnungsauktion |
 | 9:00 bis 17:30 Uhr | Haupthandel, die meisten Käufer und Verkäufer sind aktiv |
-| ab 17:30 Uhr | Schlussauktion, sie ergibt den offiziellen Schlusskurs |
+| ab 17:30 Uhr | Schlussauktion, ihr Preis dient Banken und Fonds als Referenz |
 | bis 22:00 Uhr | Handel für Privatanleger über teilnehmende Broker |
 
 Außerhalb des Haupthandels ist weniger los. Der Spread ist dann oft breiter, du zahlst also mehr. In einer **Auktion** werden Aufträge zunächst gesammelt, dann wird der Preis festgelegt, zu dem die meisten Aktien gehandelt werden können.
 
 ### Börsen und andere Handelsplätze
 
-Neben Xetra gibt es weitere Börsen, etwa in Stuttgart, München, Hamburg und Berlin. Seit dem 1. Januar 2026 sind die Tradegate Exchange, eine Börse seit 2010, und die Börse Berlin zusammengelegt. Viele Neo-Broker nutzen Handelsplätze wie LS Exchange oder gettex, auf denen ein Market Maker die Kurse stellt. Daneben gibt es den außerbörslichen Direkthandel mit einer Bank.
+Neben Xetra gibt es weitere Börsen, etwa in Stuttgart, München, Hamburg und Berlin. Seit dem 1. Januar 2026 bilden die Tradegate Exchange, eine Börse seit 2010, und die Börse Berlin zusammen die [Tradegate Berlin Stock Exchange](https://www.berlin.de/sen/wirtschaft/wirtschaftsrecht/boersenaufsicht/artikel.84365.php), den einzigen Börsenplatz in Berlin. Viele Neo-Broker nutzen Handelsplätze wie LS Exchange oder gettex, auf denen ein Market Maker die Kurse stellt. Daneben gibt es den außerbörslichen Direkthandel mit einer Bank.
 
 Für dich als Anleger heißt das: Derselbe Wert kann auf verschiedenen Handelsplätzen leicht unterschiedliche Kurse und Kosten haben. Ein Blick auf Spread und Gebühren lohnt sich.
 
@@ -861,11 +902,23 @@ Wollen mehr Anleger kaufen als verkaufen, müssen Käufer höhere Preise bieten,
 
 ### Wer passt auf?
 
-Jede deutsche Börse hat eine **Handelsüberwachungsstelle**, die den Handel laufend kontrolliert. Darüber wacht die Börsenaufsicht des jeweiligen Bundeslands. Die **BaFin** überwacht unter anderem, ob Insiderwissen ausgenutzt oder Kurse manipuliert werden. Das schützt vor Betrug im Handel, aber nicht vor Kursverlusten.
+Jede deutsche Börse hat eine **Handelsüberwachungsstelle**, die den Handel laufend kontrolliert. Darüber wacht die Börsenaufsicht des jeweiligen Bundeslands. Die **[BaFin](https://www.bafin.de/DE/die-bafin/ueber-die-bafin/aufgaben/wertpapieraufsicht/wertpapieraufsicht_node)** überwacht unter anderem, ob Insiderwissen ausgenutzt oder Kurse manipuliert werden. Das schützt vor Betrug im Handel, aber nicht vor Kursverlusten.
 
-### Die Börse verstehen mit InQuestly
+### Kurze Übung
 
-In InQuestly erklärt die Lektion „Wie funktioniert die Börse?“ im Gratis-Kurs Börsen-Basics Orderbuch, Spread und Handelszeiten auf vier Lernkarten. Danach folgen die Lektionen Orderarten und Indizes, jeweils mit Quiz, zum Beispiel: „Bid 99,90 €, Ask 100,10 €. Wie groß ist der Spread?“ Echtes Geld ist dabei nie im Spiel.
+Drei Fragen zum Orderbuch-Beispiel oben, die Lösungen stehen darunter.
+
+1. Zu welchem Preis kannst du sofort verkaufen, und wie groß ist der Spread?
+2. Du kaufst 500 Aktien ohne Limit. Welche Preise zahlst du, und wie viel im Schnitt?
+3. Warum ist Handeln um 20 Uhr oft teurer als um 11 Uhr?
+
+> **Lösungen:** **1.** Zum Geldkurs (Bid) von 99,90 €. Der Spread beträgt 100,10 € − 99,90 € = 0,20 €.
+> **2.** 200 Stück zu 100,10 € und 300 Stück zu 100,20 €. Das sind 50.080 € für 500 Aktien, im Schnitt 100,16 € je Aktie.
+> **3.** Um 20 Uhr läuft nicht mehr der Haupthandel von 9:00 bis 17:30 Uhr. Dann sind weniger Käufer und Verkäufer aktiv, und der Spread ist oft breiter.
+
+### Orderbuch und Spread in InQuestly üben
+
+In InQuestly ist „Wie funktioniert die Börse?“ die zweite Lektion im Gratis-Kurs Börsen-Basics. Vier Lernkarten erklären Marktplatz, Orderbuch, Spread und Handelszeiten, die Karte zum Spread mit denselben Kursen wie im Beispiel oben. Im Quiz danach rechnest du zum Beispiel: „Bid 99,90 €, Ask 100,10 €. Wie groß ist der Spread?“ Danach folgen die Lektionen Orderarten und Indizes. Echtes Geld ist dabei nie im Spiel.
 
 ### Häufige Fragen
 
@@ -873,17 +926,17 @@ In InQuestly erklärt die Lektion „Wie funktioniert die Börse?“ im Gratis-K
 
 **Wie erklärt man einem Kind die Börse?** Wie einen riesigen Flohmarkt für Firmenanteile: Wer etwas verkaufen will, nennt seinen Preis, wer kaufen will, sein Angebot. Wenn sich beide einig sind, wird gehandelt, und dieser Preis steht dann als Kurs auf der Anzeigetafel.
 
-**Wann ist die Börse in Deutschland geöffnet?** Der Haupthandel auf Xetra läuft werktags von 9:00 bis 17:30 Uhr, danach folgt die Schlussauktion. Über teilnehmende Broker können Privatanleger auf Xetra von 8:00 bis 22:00 Uhr handeln.
+**Wann ist die Börse in Deutschland geöffnet?** Der Haupthandel auf Xetra läuft montags bis freitags von 9:00 bis 17:30 Uhr, danach folgt die Schlussauktion. Über teilnehmende Broker können Privatanleger auf Xetra von 8:00 bis 22:00 Uhr handeln.
 
 **Was ist der Unterschied zwischen Geldkurs und Briefkurs?** Der Geldkurs (Bid) ist der höchste Preis, den ein Käufer bietet, also der Preis, zu dem du sofort verkaufen kannst. Der Briefkurs (Ask) ist der niedrigste Preis eines Verkäufers, zu dem du sofort kaufen kannst.
 
-**Was ist Xetra?** Das elektronische Handelssystem der Deutschen Börse in Frankfurt. Laut Deutscher Börse laufen dort mehr als 90 % des Aktienhandels an deutschen Börsen.
+**Was ist Xetra?** Das elektronische Handelssystem der Deutschen Börse in Frankfurt. Laut Deutscher Börse laufen dort weit über 90 % des Aktienhandels an den deutschen Wertpapierbörsen.
 
 **Was ist ein Market Maker?** Ein Händler, der fortlaufend Kauf- und Verkaufskurse stellt, damit jederzeit gehandelt werden kann. Er verdient am Spread zwischen beiden Kursen.
 
 **Wer überwacht die Börse?** Die Handelsüberwachungsstelle der jeweiligen Börse, die Börsenaufsicht des Bundeslands und die BaFin, die unter anderem Insiderhandel und Marktmanipulation verfolgt.
 
-Quellen: Deutsche Börse, Handelszeiten auf Xetra (live.deutsche-boerse.com, abgerufen Dezember 2026); Deutsche Börse, Handelsplätze: Anteil von Xetra am Aktienhandel an deutschen Börsen (abgerufen Dezember 2026); Senatsverwaltung für Wirtschaft Berlin, Börsenaufsicht: Tradegate Exchange und Börse Berlin; Europäische Union, Änderung der Zentralverwahrer-Verordnung (CSDR): Abwicklung nach einem Handelstag (T+1) ab 11. Oktober 2027
+Quellen: [Deutsche Börse: Handelszeiten und -kalender](https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender): Xetra montags bis freitags von 8:00 bis 22:00 Uhr, Eröffnungsauktion ab 8:55 Uhr, Schlussauktion ab 17:30 Uhr, abgerufen am 1. Januar 2027; [Deutsche Börse: Xetra](https://live.deutsche-boerse.com/wissen/handeln/handelsplaetze/xetra): weit über 90 Prozent des Aktienhandels an den Wertpapierbörsen in Deutschland, Auktionspreise als Referenz, abgerufen am 1. Januar 2027; [Senatsverwaltung Berlin, Börsenaufsicht: Tradegate Berlin Stock Exchange](https://www.berlin.de/sen/wirtschaft/wirtschaftsrecht/boersenaufsicht/artikel.84365.php): erster Handelstag der Tradegate Exchange am 4. Januar 2010, Fusion mit der Börse Berlin zum 1. Januar 2026, abgerufen am 1. Januar 2027; [ESMA: One year to go for T+1 settlement](https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it) (englisch), 16. Oktober 2026: Die EU stellt am 11. Oktober 2027 auf Abwicklung nach einem Handelstag (T+1) um; [BaFin: Wertpapieraufsicht](https://www.bafin.de/DE/die-bafin/ueber-die-bafin/aufgaben/wertpapieraufsicht/wertpapieraufsicht_node): Börsenaufsicht der Länder mit den Handelsüberwachungsstellen, Bekämpfung von Insiderhandel und Marktmanipulation, abgerufen am 1. Januar 2027
 
 ## Börsen-Wissenstest: 30 Fragen in drei Stufen
 
@@ -1013,7 +1066,7 @@ Wie du Schritt für Schritt startest, vom Kassensturz über den Notgroschen bis 
 ## Was ist der DAX 40? Der Aktienindex einfach erklärt
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/dax-einfach-erklaert.html
-Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
+Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 1. Januar 2027.
 
 Der DAX ist der wichtigste deutsche Aktienindex: eine Zahl für die Kursentwicklung der 40 größten Unternehmen an der Frankfurter Börse. Was dahintersteckt, wie er berechnet wird und was er nicht zeigt.
 
@@ -1025,13 +1078,15 @@ Der **DAX** (Deutscher Aktienindex) ist der wichtigste Aktienindex Deutschlands.
 |---|---|
 | Start | 1. Juli 1988 mit 1.163,52 Punkten (Basis: 1.000 Punkte am 30. Dezember 1987) |
 | Unternehmen | 40, seit dem 20. September 2021 (vorher 30) |
-| Berechnung | sekündlich aus den Xetra-Kursen, an Börsentagen von 9:00 bis 17:30 Uhr |
+| Berechnung | sekündlich aus den Xetra-Kursen, an Börsentagen während des [Xetra-Handels](https://www.cashmarket.deutsche-boerse.com/cash-de/Handelskalender-und-zeiten-4302078) von 9:00 bis 17:30 Uhr |
 | Art | Performanceindex: Dividenden werden rechnerisch wieder angelegt |
 | Gewichtung | nach dem Börsenwert der frei handelbaren Aktien, vierteljährlich auf höchstens 15 % je Unternehmen gekappt (seit März 2024) |
 
 ### Wie kommt ein Unternehmen in den DAX?
 
-In den DAX kommen die größten Unternehmen, die im Regulierten Markt der Frankfurter Börse notiert sind und Mindestanforderungen an Qualität und Rentabilität erfüllen. Entscheidend für die Größe ist der **Streubesitz**, also der Börsenwert der Aktien, die frei gehandelt werden. Pakete von Großaktionären zählen dabei nicht mit. Die Zusammensetzung wird regelmäßig überprüft. Wer zu klein wird, steigt ab, meist in den MDAX.
+In den DAX kommen die größten Unternehmen, die im Regulierten Markt der Frankfurter Börse notiert sind und Mindestanforderungen an Qualität und Rentabilität erfüllen. Dazu gehören laut [STOXX](https://stoxx.com/index/dax/), der Indextochter der Deutschen Börse, mindestens 10 % Streubesitz, fortlaufender Handel auf Xetra sowie pünktliche Jahres-, Halbjahres- und Quartalsberichte. Neue Mitglieder brauchen nach dem [Regelwerk](https://www.stoxx.com/document/Indices/Common/Indexguide/DAX_Equity_Index_Methodology_Guide.pdf) außerdem in den zwei letzten Geschäftsjahren ein positives Ergebnis vor Zinsen, Steuern und Abschreibungen (EBITDA).
+
+Entscheidend für die Größe ist der **Streubesitz**, also der Börsenwert der Aktien, die frei gehandelt werden. Pakete von Großaktionären zählen dabei nicht mit. STOXX prüft die Zusammensetzung jedes Quartal: regulär im März und September, im Juni und Dezember nur bei großen Verschiebungen. Wer zu klein wird, steigt ab, meist in den MDAX. Bei der Überprüfung im Dezember 2026 blieb der DAX unverändert, die nächste planmäßige Überprüfung ist am 3. März 2027 ([Deutsche Börse, 4.12.2026](https://live.deutsche-boerse.com/nachrichten/auswahlindizes-befesa-steigt-in-den-mdax-auf)).
 
 Unter dem DAX gibt es weitere Indizes der Deutschen Börse:
 
@@ -1043,7 +1098,7 @@ Unter dem DAX gibt es weitere Indizes der Deutschen Börse:
 
 Der DAX ist auf 1.000 Punkte zum Jahresende 1987 normiert. Steht er heute bei einem Vielfachen davon, ist der Wert des gedachten DAX-Portfolios entsprechend gestiegen, Dividenden eingerechnet. Die Punktzahl allein sagt also nichts über „teuer“ oder „billig“. Wichtig ist die Veränderung in Prozent.
 
-Weil große Unternehmen stärker gewichtet sind, bewegen sie den Index auch stärker. Fällt eine Aktie mit hohem Gewicht deutlich, kann der DAX sinken, obwohl die Mehrheit der 40 Werte im Plus liegt. Damit kein einzelnes Unternehmen den Index dominiert, wird sein Gewicht vierteljährlich auf höchstens 15 % gekappt. Dazwischen kann es kurzzeitig darüber liegen.
+Weil große Unternehmen stärker gewichtet sind, bewegen sie den Index auch stärker. Vereinfacht gilt: Kursänderung mal Gewicht ergibt den Beitrag zum Index. Steigt eine Aktie mit 10 % Gewicht um 2 %, hebt sie den DAX um 0,2 %. Fällt eine Aktie mit hohem Gewicht deutlich, kann der DAX sinken, obwohl die Mehrheit der 40 Werte im Plus liegt. Damit kein einzelnes Unternehmen den Index dominiert, wird sein Gewicht vierteljährlich auf höchstens 15 % gekappt. Zwischen den Terminen kann es darüber steigen. Überschreitet es 20 %, wird es außerplanmäßig wieder auf 15 % gekappt.
 
 ### Performanceindex: Warum der DAX „mehr“ zeigt
 
@@ -1059,9 +1114,19 @@ Den DAX selbst kann man nicht kaufen, nur Produkte, die ihn nachbilden. Am bekan
 
 > 40 Unternehmen aus einem Land sind eine schmale Basis. Wer breit streuen will, schaut sich zusätzlich Welt-Indizes an. Warum Streuung wichtig ist, steht im Artikel [Investieren lernen](https://fotiadisapps.de/InQuestly/blog/investieren-lernen.html). Keine Anlageberatung.
 
+### Kurze Übung
+
+1. Wie viele Unternehmen sind im DAX, und wonach richtet sich ihr Gewicht?
+2. Eine DAX-Aktie mit 10 % Gewicht steigt um 3 %, alle anderen Werte bleiben unverändert. Um wie viel steigt der DAX?
+3. Der DAX steht bei einem Vielfachen von 1.000 Punkten. Ist er deshalb teuer?
+
+> **Lösungen:** **1.** 40 Unternehmen, gewichtet nach dem Börsenwert ihrer frei handelbaren Aktien und vierteljährlich auf höchstens 15 % gekappt. **2.** Um 0,3 % (3 % Kursänderung mal 10 % Gewicht). **3.** Das verrät die Punktzahl nicht. Sie zeigt nur die Entwicklung seit Ende 1987, Dividenden eingerechnet.
+
 ### Den DAX verstehen lernen
 
-In InQuestly erklären die Gratis-Kurse „Börsen-Basics“ und „Investieren 101“, wie Indizes, Aktien und ETFs zusammenhängen. Die **Tagesprognose** stellt an jedem Börsentag eine neue Frage, an einigen Tagen auch zum DAX: Steigt er bis zum nächsten Schlusskurs oder fällt er? Gewertet wird mit echten Schlusskursen (beim DAX über den Schlusskurs eines ETF, der den Index abbildet), ohne echtes Geld. Warum solche Prognosen schwer sind und was man trotzdem daraus lernt, steht im Artikel [Kann man Aktienkurse vorhersagen?](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html).
+In InQuestly erklären die Gratis-Kurse „Börsen-Basics“ und „Investieren 101“, wie Indizes, Aktien und ETFs zusammenhängen. Die Lektion „Indizes“ in den Börsen-Basics endet mit einem Rechenbeispiel zur Gewichtung:
+
+Dieselbe Regel gilt im DAX, nur werden die Gewichte dort bei 15 % gekappt. Im Quiz zur Lektion rechnest du so ein Beispiel selbst und beantwortest Fragen zur Zahl der DAX-Werte und zum Performanceindex. Die **Tagesprognose** stellt an jedem Börsentag eine neue Frage, an einigen Tagen auch zum DAX: Steigt er bis zum nächsten Schlusskurs oder fällt er? Gewertet wird mit echten Schlusskursen (beim DAX über den Schlusskurs eines ETF, der den Index abbildet), ohne echtes Geld. Warum solche Prognosen schwer sind und was man trotzdem daraus lernt, steht im Artikel [Kann man Aktienkurse vorhersagen?](https://fotiadisapps.de/InQuestly/blog/aktienkurse-vorhersagen.html).
 
 ### Häufige Fragen
 
@@ -1073,11 +1138,11 @@ In InQuestly erklären die Gratis-Kurse „Börsen-Basics“ und „Investieren 
 
 **Wie viele Unternehmen sind im DAX?** Seit dem 20. September 2021 sind es 40. Vorher bestand der DAX 33 Jahre lang aus 30 Unternehmen.
 
-**Wann wird der DAX berechnet?** An jedem Börsentag sekündlich von 9:00 bis 17:30 Uhr auf Basis der Kurse im elektronischen Handelssystem Xetra.
+**Wann wird der DAX berechnet?** An jedem Börsentag sekündlich auf Basis der Kurse im elektronischen Handelssystem Xetra, in dem von 9:00 bis 17:30 Uhr gehandelt wird. Die Berechnung beginnt, sobald alle 40 Werte einen Eröffnungskurs haben, spätestens um 9:06 Uhr.
 
 **Was bedeutet es, wenn der DAX um 1 Prozent steigt?** Die 40 DAX-Aktien haben im Schnitt um 1 Prozent zugelegt, gewichtet nach dem Börsenwert ihrer frei handelbaren Aktien. Einzelne Werte können trotzdem gefallen sein.
 
-**Ist der DAX ein Kursindex oder ein Performanceindex?** Der bekannte DAX ist ein Performanceindex: Dividenden werden rechnerisch wieder angelegt. Daneben berechnet die Deutsche Börse auch einen DAX-Kursindex.
+**Ist der DAX ein Kursindex oder ein Performanceindex?** Der bekannte DAX ist ein Performanceindex: Dividenden werden rechnerisch wieder angelegt. Daneben berechnet STOXX, die Indextochter der Deutschen Börse, auch einen DAX-Kursindex.
 
 **Was ist der Unterschied zwischen DAX, MDAX und SDAX?** Der DAX umfasst die 40 größten Unternehmen, der MDAX die 50 folgenden mittelgroßen und der SDAX 70 kleinere Unternehmen.
 
@@ -1085,12 +1150,12 @@ In InQuestly erklären die Gratis-Kurse „Börsen-Basics“ und „Investieren 
 
 **Wo kann ich den DAX ohne Risiko kennenlernen?** Zum Beispiel in InQuestly: Die Gratis-Kurse erklären Indizes und ETFs, und mit der Tagesprognose übst du ohne echtes Geld, Kursbewegungen einzuschätzen.
 
-Quellen: Deutsche Börse und STOXX (Indexanbieter), Leitfaden zu den DAX-Indizes: Start am 1. Juli 1988, Erweiterung auf 40 Werte am 20. September 2021, Kappungsgrenze von 15 % je Unternehmen seit März 2024 (vierteljährlich angewendet); Deutsche Börse, „Fakten aus gut 35 Jahren DAX“: Basis 1.000 Punkte am 30. Dezember 1987, erster Stand am 1. Juli 1988 bei 1.163,52 Punkten (abgerufen am 12. Dezember 2026)
+Quellen: [STOXX: DAX, Indexbeschreibung](https://stoxx.com/index/dax/): die 40 größten Unternehmen im Regulierten Markt der Frankfurter Wertpapierbörse, die Mindestanforderungen an Qualität und Rentabilität erfüllen, 40 Werte seit 20. September 2021, Kappung bei 15 % seit 18. März 2024 (vorher 10 %), abgerufen am 1. Januar 2027; [STOXX: DAX Equity Index Methodology Guide](https://www.stoxx.com/document/Indices/Common/Indexguide/DAX_Equity_Index_Methodology_Guide.pdf) (englisch): Basis 1.000 Punkte am 30. Dezember 1987, MDAX 50, SDAX 70 und TecDAX 30 Werte, Aufnahmeregeln, vierteljährliche und außerplanmäßige Kappung; [Deutsche Börse: Fakten aus gut 35 Jahren DAX](https://live.deutsche-boerse.com/wissen/ueber/geschichte-der-frankfurter-wertpapierboerse/fakten-aus-gut-35-jahren-dax): erster Stand am 1. Juli 1988 bei 1.163,52 Punkten; [Deutsche Börse: DAX – Benchmark and Barometer for the German Stock Market](https://www.deutsche-boerse.com/dbg-en/media/news-stories/explainers/spotlight/DAX-Benchmark-and-Barometer-for-the-German-Stock-Market-139948) (englisch): sekündliche Berechnung aus Xetra-Kursen, Beginn spätestens um 9:06 Uhr, Überprüfung jedes Quartal; [Deutsche Börse: Handelskalender und -zeiten](https://www.cashmarket.deutsche-boerse.com/cash-de/Handelskalender-und-zeiten-4302078): Xetra-Handel montags bis freitags von 9:00 bis 17:30 Uhr; [Deutsche Börse: Befesa steigt in den MDAX auf](https://live.deutsche-boerse.com/nachrichten/auswahlindizes-befesa-steigt-in-den-mdax-auf), 4. Dezember 2026: keine Änderung im DAX, nächste planmäßige Überprüfung am 3. März 2027
 
 ## Was ist ein ETF und wie funktioniert er?
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/etf-einfach-erklaert.html
-Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
+Rubrik: Geldanlage. Veröffentlicht am 25. November 2026, aktualisiert am 1. Januar 2027.
 
 Ein ETF ist ein Fonds, den du wie eine Aktie an der Börse kaufst. Die meisten ETFs bilden einen Index nach: Mit einem Anteil bist du an vielen Unternehmen beteiligt. Vor Kursverlusten schützt das nicht.
 
@@ -1098,7 +1163,7 @@ Ein ETF ist ein Fonds, den du wie eine Aktie an der Börse kaufst. Die meisten E
 
 ### So funktioniert ein ETF
 
-Ein Index ist eine Liste von Unternehmen nach festen Regeln. Der MSCI World enthält zum Beispiel rund 1.250 große und mittelgroße Unternehmen aus 23 Industrieländern (MSCI, Stand 30.11.2026). Ein ETF auf diesen Index kauft diese Aktien in passender Gewichtung. Steigt der Index, steigt der ETF, fällt der Index, fällt auch der ETF.
+Ein Index ist eine Liste von Unternehmen nach festen Regeln. Der MSCI World enthält zum Beispiel rund 1.250 große und mittelgroße Unternehmen aus 23 Industrieländern ([MSCI-Factsheet](https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb), Stand 30.11.2026). Ein ETF auf diesen Index kauft diese Aktien in passender Gewichtung. Steigt der Index, steigt der ETF, fällt der Index, fällt auch der ETF.
 
 Anders als bei aktiven Fonds sucht bei einem Index-ETF niemand gezielt Aktien aus. Deshalb sind ETFs meist deutlich günstiger. Und weil sie an der Börse gehandelt werden, kannst du sie wie eine Aktie über deinen Broker kaufen und verkaufen.
 
@@ -1110,7 +1175,7 @@ Anders als bei aktiven Fonds sucht bei einem Index-ETF niemand gezielt Aktien au
 | Aktie | Anteile an einem einzigen Unternehmen | Das Unternehmen scheitert. |
 | Aktiver Fonds | einen Korb, den Profis auswählen | Der Markt fällt oder die Auswahl enttäuscht. |
 
-Auch die Kosten unterscheiden sich: Aktien-ETFs kosteten in der EU 2024 im Schnitt rund 0,2 % pro Jahr, aktive Aktienfonds rund 1,2 % (ESMA, März 2026). Bei einzelnen Aktien fallen keine Fondskosten an. Was hinter einer Aktie steckt, erklärt der Artikel [Was ist eine Aktie?](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html).
+Auch die Kosten unterscheiden sich: Aktien-ETFs kosteten in der EU 2024 im Schnitt rund 0,2 % pro Jahr, aktive Aktienfonds rund 1,2 % ([ESMA, März 2026](https://www.esma.europa.eu/sites/default/files/2026-03/ESMA50-1949966494-4065_Market_Report_-_Costs_and_Performance_of_EU_Retail_Investment_Products.pdf)). Bei einzelnen Aktien fallen keine Fondskosten an. Was hinter einer Aktie steckt, erklärt der Artikel [Was ist eine Aktie?](https://fotiadisapps.de/InQuestly/blog/was-ist-eine-aktie.html).
 
 ### Welche Arten von ETFs gibt es?
 
@@ -1136,7 +1201,7 @@ Auch die Kosten unterscheiden sich: Aktien-ETFs kosteten in der EU 2024 im Schni
 
 ### Was kostet ein ETF?
 
-Die laufenden Kosten (TER) liegen bei Aktien-ETFs im Schnitt bei rund 0,2 % pro Jahr. Bei 10.000 € sind das 20 €. Die Spanne ist aber groß: Allein die ETFs auf den MSCI World kosten zwischen 0,05 und 0,50 % (justETF, Stand 20.12.2026).
+Die laufenden Kosten (TER) liegen bei Aktien-ETFs im Schnitt bei rund 0,2 % pro Jahr. Bei 10.000 € sind das 20 €. Die Spanne ist aber groß: Allein die ETFs auf den MSCI World kosten zwischen 0,05 und 0,50 % (justETF, abgerufen am 1.1.2027).
 
 Dazu kommen die Kosten deines Brokers: Ordergebühren, der Spread zwischen Kauf- und Verkaufskurs und eventuell Gebühren für Sparpläne. Wie stark sich Kosten über Jahrzehnte auswirken, zeigt eine Tabelle im Artikel [Börse lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/boerse-lernen-einstieg.html).
 
@@ -1144,8 +1209,8 @@ Dazu kommen die Kosten deines Brokers: Ordergebühren, der Spread zwischen Kauf-
 
 | Vorteile | Nachteile |
 |---|---|
-| **Günstig:** niedrige laufende Kosten | **Kursverluste möglich:** Auch weltweit gestreute Aktien fielen schon um bis zu 50 %. |
-| **Breit gestreut:** mit einem Kauf oft Hunderte Unternehmen | **Klumpen im Index:** Der MSCI World besteht zu über 70 % aus US-Unternehmen. |
+| **Günstig:** niedrige laufende Kosten | **Kursverluste möglich:** Der MSCI World fiel von Oktober 2007 bis März 2009 um rund 57 % (in US-Dollar). |
+| **Breit gestreut:** mit einem Kauf oft Hunderte Unternehmen | **Klumpen im Index:** Der MSCI World besteht zu knapp 73 % aus US-Unternehmen (Stand 30.11.2026). |
 | **Flexibel:** Kauf und Verkauf an jedem Börsentag | **Kein Vorsprung vor dem Markt:** Du bekommst die Rendite des Index, abzüglich Kosten. |
 | **Geschützt, wenn der Anbieter pleitegeht:** Fonds sind Sondervermögen | **Große Auswahl:** Themen-ETFs wirken einfach, setzen aber alles auf einen Bereich. |
 
@@ -1164,7 +1229,7 @@ Wie viel die Haltedauer ausmacht, zeigt der DAX von 1976 bis 2025. Die Tabelle n
 | 20 Jahre | 3,3 % | 15,2 % |
 | 30 Jahre | 6,8 % | 10,3 % |
 
-Im Durchschnitt brachten diese Haltedauern 8,4 bis 11,2 % pro Jahr. Die Zahlen stammen vom Deutschen Aktieninstitut (Stand Ende 2025), mit Dividenden, aber ohne Kosten und Steuern. Aus 10.000 € wären nach zehn Jahren im schlechtesten Fall rund 8.600 € geworden, im besten rund 46.000 €. Das sind Werte der Vergangenheit, keine Vorhersage.
+Im Durchschnitt brachten diese Haltedauern 8,4 bis 11,2 % pro Jahr. Die Zahlen stammen aus dem [DAX-Rendite-Dreieck des Deutschen Aktieninstituts](https://www.dai.de/fileadmin/user_upload/251231_DAX-Rendite-Dreieck_50_Jahre_Web.pdf) (Stand Ende 2025), mit Dividenden, aber ohne Kosten und Steuern. Aus 10.000 € wären nach zehn Jahren im schlechtesten Fall rund 8.600 € geworden, im besten rund 46.000 €. Das sind Werte der Vergangenheit, keine Vorhersage.
 
 > Wer einen ETF kauft, sollte das Geld möglichst lange nicht brauchen. Je länger der Anlagehorizont, desto eher lassen sich Schwankungen aussitzen. Eine Garantie gibt es nicht.
 
@@ -1173,7 +1238,7 @@ Im Durchschnitt brachten diese Haltedauern 8,4 bis 11,2 % pro Jahr. Die Zahlen s
 1. **Depot eröffnen:** bei einer Bank oder einem Broker.
 2. **ETFs vergleichen:** Index, laufende Kosten, Fondsgröße und Umgang mit Erträgen. Das Basisinformationsblatt nennt Kosten und Risiko auf höchstens drei Seiten.
 3. **Kaufen:** einmalig als Order oder regelmäßig als Sparplan.
-4. **Freistellungsauftrag stellen:** Damit bleiben Kapitalerträge bis 1.000 € im Jahr steuerfrei.
+4. **Freistellungsauftrag stellen:** Damit bleiben Kapitalerträge bis 1.000 € im Jahr steuerfrei, bei zusammen veranlagten Ehepaaren bis 2.000 €.
 
 Das beschreibt nur den Ablauf und ist keine Empfehlung für einen bestimmten ETF.
 
@@ -1196,17 +1261,33 @@ Bei einem **thesaurierenden** ETF bleiben Erträge im Fonds und wachsen mit, der
 
 ### ETF und Steuern: die Vorabpauschale 2026
 
-Auf Gewinne und Ausschüttungen fällt in Deutschland Abgeltungsteuer an. Bei Aktienfonds sind 30 % der Erträge davon befreit. Dazu kommt die **Vorabpauschale**, eine Art Vorauszahlung, die beim späteren Verkauf angerechnet wird. Sie betrifft vor allem thesaurierende ETFs, kann aber auch ausschüttende treffen. Sie fällt nur an, wenn der Basiszins positiv ist und der Fonds im Jahr an Wert gewonnen hat, und ist nie höher als dieser Wertzuwachs.
+Auf Gewinne und Ausschüttungen fällt in Deutschland Abgeltungsteuer an. Bei Aktienfonds sind 30 % der Erträge davon befreit. Dazu kommt die **Vorabpauschale** ([§ 18 Investmentsteuergesetz](https://www.gesetze-im-internet.de/invstg_2018/__18.html)), eine Art Vorauszahlung, die beim späteren Verkauf angerechnet wird. Sie betrifft vor allem thesaurierende ETFs, kann aber auch ausschüttende treffen. Sie fällt nur an, wenn der Basiszins positiv ist und der Fonds im Jahr an Wert gewonnen hat, und ist nie höher als dieser Wertzuwachs.
 
-Ein Beispiel: Du hattest zu Jahresbeginn 2026 genau 10.000 € in einem thesaurierenden Aktien-ETF, und er ist im Jahr deutlich gestiegen. Der Basiszins für 2026 beträgt 3,20 %, davon zählen 70 %. Das ergibt 224 €, von denen 156,80 € steuerpflichtig sind. Reicht dein Freistellungsauftrag, zahlst du nichts. Sonst wären es rund 41 € ohne Kirchensteuer, fällig im Januar 2027.
+Ein Beispiel: Du hattest zu Jahresbeginn 2026 genau 10.000 € in einem thesaurierenden Aktien-ETF, und er ist im Jahr deutlich gestiegen. Der Basiszins für 2026 beträgt laut [Bundesfinanzministerium](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Investmentsteuer/2026-01-13-basiszins-berechnung-vorabpauschale.pdf?__blob=publicationFile) 3,20 %, davon zählen 70 %. Das ergibt 224 €, von denen 156,80 € steuerpflichtig sind. Reicht dein Freistellungsauftrag, zahlst du nichts. Sonst wären es rund 41 € ohne Kirchensteuer, fällig Anfang 2027: Die Vorabpauschale für 2026 gilt am 4. Januar 2027 als zugeflossen.
+
+Den Basiszins für 2027 hatte das Bundesfinanzministerium am 1. Januar 2027 noch nicht veröffentlicht. Maßgeblich ist der Zinssatz, den die Bundesbank für den ersten Börsentag des Jahres errechnet, und zwar für Bundeswertpapiere mit 15 Jahren Restlaufzeit.
 
 ### Altersvorsorgedepot ab 2027
 
-Ab dem 1. Januar 2027 sollen Anbieter ein staatlich gefördertes Altersvorsorgedepot anbieten, in dem auch ETFs möglich sind. Der Staat gibt für die ersten 360 € Eigenbeitrag im Jahr 50 Cent je Euro dazu und für weitere Beiträge bis 1.800 € noch 25 Cent je Euro. Zusammen sind das höchstens 540 € Grundzulage. Ob sich ein Angebot für dich lohnt, hängt von seinen Kosten und deinem Zeitraum ab (Bundesregierung, Stand 16.11.2026).
+Das staatlich geförderte Altersvorsorgedepot wird seit dem 1. Januar 2027 angeboten, auch ETFs sind darin möglich. Die Reform hat der Bundestag am 27. März 2026 beschlossen, der Bundesrat stimmte am 8. Mai 2026 zu. Der Staat gibt für die ersten 360 € Eigenbeitrag im Jahr 50 Cent je Euro dazu und für weitere Beiträge bis 1.800 € noch 25 Cent je Euro. Zusammen sind das höchstens 540 € Grundzulage, dazu kommen bis zu 300 € je Kind und Jahr. Im Standarddepot sind die Kosten auf 1 % begrenzt. Neue Riester-Verträge lassen sich seit 2027 nicht mehr abschließen, bestehende laufen weiter. Ob sich ein Angebot für dich lohnt, hängt von seinen Kosten und deinem Zeitraum ab ([Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072), Stand 30.12.2026).
+
+Seit dem 1. Januar 2027 gibt es außerdem die Frühstartrente: Für Kinder ab dem Geburtsjahrgang 2020 zahlt der Staat vom 6. bis zum 18. Geburtstag monatlich 10 € in ein eigenes Altersvorsorgedepot, zusammen 1.440 €. Los geht es mit den Jahrgängen 2020 und 2021 ([Bundesfinanzministerium, Fragen und Antworten zur Frühstartrente](https://www.bundesfinanzministerium.de/Content/DE/FAQ/fruehstart-rente.html)).
+
+### Kurze Übung
+
+1. Du hast 10.000 € in einem ETF mit 0,2 % laufenden Kosten (TER). Wie viel kostet er dich im Jahr?
+2. Der ETF-Anbieter geht pleite. Ist dein Geld weg, und schützt dich der ETF vor einem Börsencrash?
+3. Was macht ein thesaurierender ETF mit den Dividenden, was ein ausschüttender?
+
+> **Lösungen:** **1.** Rund 20 € im Jahr, dazu kommen die Kosten deines Brokers. **2.** Dein Geld ist nicht weg, denn ein ETF ist Sondervermögen. Vor Kursverlusten schützt das aber nicht: Fällt der Markt, fällt auch der ETF. **3.** Der thesaurierende ETF legt sie automatisch wieder an, der ausschüttende zahlt sie regelmäßig auf dein Konto aus.
 
 ### ETFs in InQuestly lernen
 
-Im Gratis-Kurs „Investieren 101“ geht es in acht Lektionen um Sparplan, Streuung, ETFs, Depotkosten und Altersvorsorge, jeweils in rund fünf Minuten mit Quiz. Wer erst einmal wissen will, welche Apps es für Anleger überhaupt gibt, findet einen Überblick im Artikel [Aktien-App für Anfänger](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html).
+Im Gratis-Kurs „Investieren 101“ geht es in acht Lektionen um Sparplan, Streuung, ETFs, Depotkosten und Altersvorsorge, jeweils in rund fünf Minuten mit Quiz. Die Lektion „ETFs verstehen“ erklärt auf fünf Lernkarten unter anderem, wie ein ETF einen Index nachbildet und was mit den Dividenden passiert:
+
+Im Quiz danach prüfst du, ob es sitzt: was ein thesaurierender ETF mit Dividenden macht, wofür die TER steht und wie ein synthetischer ETF den Index nachbildet. Geübt wird ohne echtes Geld.
+
+Wer erst einmal wissen will, welche Apps es für Anleger überhaupt gibt, findet einen Überblick im Artikel [Aktien-App für Anfänger](https://fotiadisapps.de/InQuestly/blog/aktien-app-anfaenger.html).
 
 Was vor dem ersten ETF-Sparplan kommt, etwa der Notgroschen und eine Sparrate, die du durchhältst, erklärt der Artikel [Geld anlegen lernen](https://fotiadisapps.de/InQuestly/blog/geld-anlegen-lernen.html).
 
@@ -1228,7 +1309,7 @@ Was vor dem ersten ETF-Sparplan kommt, etwa der Notgroschen und eine Sparrate, d
 
 **Wie viel kostet ein ETF-Sparplan?** Laufende Kosten (TER) plus mögliche Ausführungsgebühren beim Broker. Viele Broker bieten ETF-Sparpläne günstig oder ganz ohne Ordergebühr an.
 
-Quellen: MSCI, Factsheet MSCI World Index, Stand 30. November 2026: 1.249 Werte aus 23 Industrieländern; ESMA, Costs and Performance of EU Retail Investment Products 2025, 3. März 2026: durchschnittliche laufende Kosten in der EU im Jahr 2024; justETF, laufende Kosten der ETFs auf den MSCI World, Stand 20. Dezember 2026; Deutsches Aktieninstitut, DAX-Rendite-Dreieck, Stand 31. Dezember 2025: Einmalanlage, Dividenden eingerechnet, ohne Kosten und Steuern; Verbraucherzentrale, Welche Vorteile und Nachteile haben ETFs?, Stand 21. Juli 2025; BaFin, ETFs: Was Sie wissen sollten (Zusammensetzung des MSCI World); Investmentsteuergesetz, § 18 (Vorabpauschale) und § 20 (Teilfreistellung), Basiszins 2026 laut BMF-Schreiben vom 13. Januar 2026; Bundesregierung, Reform der privaten Altersvorsorge, Stand 16. November 2026
+Quellen: [MSCI: MSCI World Index, Factsheet](https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb) (englisch), Stand 30. November 2026: 1.249 Werte aus 23 Industrieländern, USA 72,85 %, größter Rückgang 57,46 % von Oktober 2007 bis März 2009 (in US-Dollar); [ESMA: Costs and Performance of EU Retail Investment Products 2025](https://www.esma.europa.eu/sites/default/files/2026-03/ESMA50-1949966494-4065_Market_Report_-_Costs_and_Performance_of_EU_Retail_Investment_Products.pdf) (englisch), 3. März 2026: laufende Kosten 2024, passive Aktien-ETFs 0,2 %, aktive Aktienfonds 1,2 %; justETF, laufende Kosten der ETFs auf den MSCI World, abgerufen am 1. Januar 2027; [Deutsches Aktieninstitut: DAX-Rendite-Dreieck](https://www.dai.de/fileadmin/user_upload/251231_DAX-Rendite-Dreieck_50_Jahre_Web.pdf), Stand 31. Dezember 2025: Einmalanlage, Dividenden eingerechnet, ohne Kosten und Steuern; Verbraucherzentrale, Welche Vorteile und Nachteile haben ETFs?, Stand 21. Juli 2025; BaFin, ETFs: Was Sie wissen sollten (Zusammensetzung des MSCI World); [Investmentsteuergesetz, § 18](https://www.gesetze-im-internet.de/invstg_2018/__18.html) (Vorabpauschale) und § 20 (Teilfreistellung von 30 % bei Aktienfonds), Einkommensteuergesetz § 20 Abs. 9 (Sparer-Pauschbetrag 1.000 €); [BMF-Schreiben vom 13. Januar 2026: Basiszins zur Berechnung der Vorabpauschale](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Investmentsteuer/2026-01-13-basiszins-berechnung-vorabpauschale.pdf?__blob=publicationFile): 3,20 % für 2026, Zufluss am 4. Januar 2027; ein Schreiben zum Basiszins 2027 war am 1. Januar 2027 noch nicht veröffentlicht; [Bundesregierung: Private Altersvorsorge wird attraktiver](https://www.bundesregierung.de/breg-de/aktuelles/reform-private-altersvorsorge-2400072), Stand 30. Dezember 2026; [Bundesfinanzministerium: Fragen und Antworten zur Frühstartrente](https://www.bundesfinanzministerium.de/Content/DE/FAQ/fruehstart-rente.html), abgerufen am 1. Januar 2027: 10 € im Monat vom 6. bis 18. Lebensjahr, Start am 1. Januar 2027 mit den Jahrgängen 2020 und 2021
 
 ## Geld anlegen lernen: So startest du ohne Vorwissen
 
@@ -1915,11 +1996,13 @@ Die Lektion „Kurslücken (Gaps)“ in InQuestly zeigt die vier Typen im Überb
 ## Kerzenmuster für Anfänger: Die 8 wichtigsten Candlesticks
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html
-Rubrik: Charttechnik. Veröffentlicht am 25. November 2026, aktualisiert am 29. Dezember 2026.
+Rubrik: Charttechnik. Veröffentlicht am 25. November 2026, aktualisiert am 1. Januar 2027.
 
 Eine einzelne Kerze erzählt, wie ein Handelstag verlief. Wer die wichtigsten Kerzenmuster kennt, erkennt Stimmungswechsel früher. Mit Bildern aus der App und einer Übersicht aller 34 Muster.
 
-Kerzencharts, englisch Candlesticks, sind die beliebteste Art, Kurse darzustellen. Jede Kerze fasst einen Zeitraum zusammen, etwa einen Tag. Bestimmte Formen aus einer, zwei oder drei Kerzen tauchen immer wieder auf. Diese **Kerzenmuster** verraten, ob Käufer oder Verkäufer gerade die Oberhand gewinnen.
+Kerzencharts, englisch Candlesticks, gehören zu den verbreitetsten Arten, Kurse darzustellen. Jede Kerze fasst einen Zeitraum zusammen, etwa einen Tag. Bestimmte Formen aus einer, zwei oder drei Kerzen tauchen immer wieder auf. Diese **Kerzenmuster** verraten, ob Käufer oder Verkäufer gerade die Oberhand gewinnen.
+
+Die Wurzeln liegen in Japan: Dort nutzten Reishändler schon im 17. Jahrhundert eine frühe Form der technischen Analyse. Die Kerzencharts selbst entstanden laut dem Fachautor Steve Nison aber erst nach 1850 ([StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/chart-analysis/candlestick-charts/introduction-to-candlesticks)).
 
 ### So liest du eine Kerze
 
@@ -1962,7 +2045,7 @@ Zwei besondere Doji-Formen: Beim **Libellen-Doji** (Dragonfly) liegen Eröffnung
 
 ### 4. Engulfing
 
-Beim Engulfing („Verschlucken“) umschließt der Körper der zweiten Kerze den Körper der ersten vollständig. Ein **bullisches Engulfing** entsteht nach einem Abwärtstrend: Auf eine kleine rote folgt eine große grüne Kerze. Ein **bärisches Engulfing** ist das Spiegelbild nach einem Aufwärtstrend. Je größer die zweite Kerze und je höher das Volumen, desto stärker das Signal.
+Beim Engulfing („Verschlucken“) umschließt der Körper der zweiten Kerze den Körper der ersten vollständig. Ein **bullisches Engulfing** entsteht nach einem Abwärtstrend: Auf eine kleine rote folgt eine große grüne Kerze. Ein **bärisches Engulfing** ist das Spiegelbild nach einem Aufwärtstrend. Je größer die zweite Kerze, desto deutlicher gilt die Umkehr ([StockCharts](https://chartschool.stockcharts.com/table-of-contents/chart-analysis/candlestick-charts/candlestick-bearish-reversal-patterns)), hohes Volumen stützt das Signal zusätzlich.
 
 ### 5. Harami
 
@@ -1990,7 +2073,7 @@ Die acht Muster oben sind die wichtigsten für den Anfang. Die Tabelle zeigt all
 | [Umgekehrter Hammer](https://fotiadisapps.de/InQuestly/blog/shooting-star-kerze.html) | 1 | bullisch, nach Abwärtstrend | Kleiner Körper unten, langer oberer Docht |
 | [Hängender Mann](https://fotiadisapps.de/InQuestly/blog/hammer-kerze.html) | 1 | bärisch, nach Anstieg | Hammer-Form nach einem Anstieg |
 | [Sternschnuppe (Shooting Star)](https://fotiadisapps.de/InQuestly/blog/shooting-star-kerze.html) | 1 | bärisch, nach Anstieg | Langer oberer Docht nach Anstieg |
-| [Doji](https://fotiadisapps.de/InQuestly/blog/doji-kerze.html) | 1 | neutral, Unentschlossenheit | Eröffnung = Schluss bis Unentschlossenheit |
+| [Doji](https://fotiadisapps.de/InQuestly/blog/doji-kerze.html) | 1 | neutral, Unentschlossenheit | Eröffnung und Schluss fast gleich |
 | [Libellen-Doji](https://fotiadisapps.de/InQuestly/blog/doji-kerze.html) | 1 | bullisch, nach Abwärtstrend | Doji mit langem unterem Docht |
 | [Grabstein-Doji](https://fotiadisapps.de/InQuestly/blog/doji-kerze.html) | 1 | bärisch, nach Anstieg | Doji mit langem oberem Docht |
 | Bullischer Marubozu | 1 | bullisch, im Aufwärtstrend | Große grüne Kerze ohne Dochte |
@@ -2008,8 +2091,8 @@ Die acht Muster oben sind die wichtigsten für den Anfang. Die Tabelle zeigt all
 | Pinzetten-Top | 2 | bärisch, nach Anstieg | Zwei Kerzen mit identischem Hoch |
 | Bullischer Kicker | 2 | bullisch, nach Abwärtstrend | Rote Kerze, dann Lücke nach oben |
 | Bärischer Kicker | 2 | bärisch, nach Anstieg | Grüne Kerze, dann Lücke nach unten |
-| Morgenstern | 3 | bullisch, nach Abwärtstrend | Rot bis klein bis grün |
-| Abendstern | 3 | bärisch, nach Anstieg | Grün bis klein bis rot |
+| Morgenstern | 3 | bullisch, nach Abwärtstrend | Rot, dann klein, dann grün |
+| Abendstern | 3 | bärisch, nach Anstieg | Grün, dann klein, dann rot |
 | Drei weiße Soldaten | 3 | bullisch, nach Abwärtstrend | Drei starke grüne Kerzen |
 | Drei schwarze Krähen | 3 | bärisch, nach Anstieg | Drei starke rote Kerzen |
 | Three Inside Up | 3 | bullisch, nach Abwärtstrend | Bullish Harami + Bestätigung |
@@ -2024,9 +2107,9 @@ Die acht Muster oben sind die wichtigsten für den Anfang. Die Tabelle zeigt all
 ### Typische Fehler beim Erkennen
 
 - **Ohne Zusammenhang handeln:** Ein Hammer mitten in einer Seitwärtsphase sagt wenig. Wichtig ist, wo im Trend das Muster steht.
-- **Nicht auf Bestätigung warten:** Viele Muster gelten erst, wenn die nächste Kerze in die erwartete Richtung läuft.
+- **Nicht auf Bestätigung warten:** Viele Muster gelten erst, wenn die nächste Kerze in die erwartete Richtung läuft. Laut der [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/chart-analysis/candlestick-charts/candlestick-bullish-reversal-patterns) sollte die Bestätigung innerhalb von ein bis drei Tagen folgen, weil Kerzenmuster kurzfristig sind und meist nur ein bis zwei Wochen wirken.
 - **Zu kleine Zeiteinheiten:** Im Minutenchart entstehen Muster ständig und sind oft Zufall. Tages- und Wochenkerzen sind aussagekräftiger.
-- **Volumen ignorieren:** Ein Umkehrmuster mit hohem Volumen ist glaubwürdiger als eines ohne.
+- **Volumen ignorieren:** Ein Umkehrmuster mit hohem Volumen gilt als glaubwürdiger als eines ohne.
 - **Kein Plan fürs Risiko:** Auch das schönste Muster kann scheitern. Stop und Positionsgröße gehören dazu, siehe [Chance-Risiko-Verhältnis](https://fotiadisapps.de/InQuestly/blog/chance-risiko-verhaeltnis.html).
 
 ### Kerzenmuster und Chartmuster
@@ -2035,7 +2118,17 @@ Kerzenmuster zeigen die Stimmung weniger Tage, Chartmuster wie Schulter-Kopf-Sch
 
 ### Kerzenmuster üben
 
-Muster prägen sich ein, wenn du sie oft siehst. In InQuestly erklärt die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster den Aufbau einer Kerze. Alle hier gezeigten Muster behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Im Gratis-Spiel „Bulle oder Bär?“ übst du Formationen und Kerzen per Wischen, mit Erklärung nach jeder Runde. Ein Kerzenmuster allein ist noch kein Plan: Was sonst dazugehört, steht im Artikel [Trading lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html). Wie die Muster in den Lernweg der Charttechnik passen, zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
+Muster prägen sich ein, wenn du sie oft siehst. Im Lexikon von InQuestly stehen alle 34 Muster aus der Tabelle oben, jedes mit einem kleinen Beispielchart, in dem das Muster markiert ist. So siehst du, an welcher Stelle im Trend das Muster zählt. Einträge mit dem Schild „Pro“ gehören zu InQuestly Pro, die übrigen sind gratis.
+
+Die Gratis-Lektion „Kerzen lesen“ im Kurs Charttechnik & Muster erklärt den Aufbau einer Kerze. Alle hier gezeigten Muster behandelt der Kurs „Kerzenmuster“ mit InQuestly Pro. Im Gratis-Spiel „Bulle oder Bär?“ übst du Formationen und Kerzen per Wischen: Danach läuft der Chart weiter, und du siehst, ob das Muster funktioniert hat oder ein Fehlausbruch war. Ein Kerzenmuster allein ist noch kein Plan: Was sonst dazugehört, steht im Artikel [Trading lernen für Anfänger](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html). Wie die Muster in den Lernweg der Charttechnik passen, zeigt der Fahrplan [Chartanalyse lernen](https://fotiadisapps.de/InQuestly/blog/chartanalyse-lernen.html).
+
+### Kurze Übung
+
+1. Nach einem Aufwärtstrend erscheint eine Kerze mit kleinem Körper oben und langem unterem Docht. Wie heißt sie, und was signalisiert sie?
+2. Die zweite Kerze liegt vollständig im Körper der ersten, großen Kerze. Engulfing oder Harami?
+3. Mitten in einer Seitwärtsphase taucht ein Hammer auf. Wie viel sagt er aus?
+
+> **Lösungen:** **1.** Ein Hanging Man (Hängender Mann). Er sieht aus wie ein Hammer, gilt nach einem Aufwärtstrend aber als Warnsignal. **2.** Ein Harami. Beim Engulfing umschließt die zweite Kerze die erste, beim Harami liegt sie in der ersten. **3.** Wenig. Ein Hammer zählt vor allem nach einem Abwärtstrend, und auch dann erst, wenn die nächste Kerze steigt.
 
 ### Häufige Fragen
 
@@ -2053,7 +2146,7 @@ Muster prägen sich ein, wenn du sie oft siehst. In InQuestly erklärt die Grati
 
 **Gelten Kerzenmuster auch für Kryptowährungen und ETFs?** Ja, Kerzencharts gibt es für alle frei gehandelten Märkte. Bei Kryptowährungen ohne festen Handelsschluss hängt die Tageskerze von der gewählten Zeitzone ab.
 
-Quellen: Steve Nison, Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991; StockCharts ChartSchool, Candlestick-Muster (Introduction to Candlesticks, Bullish und Bearish Reversal Patterns), abgerufen am 12. Dezember 2026
+Quellen: Steve Nison, Japanese Candlestick Charting Techniques, New York Institute of Finance, 1991; [StockCharts ChartSchool: Introduction to Candlesticks](https://chartschool.stockcharts.com/table-of-contents/chart-analysis/candlestick-charts/introduction-to-candlesticks), abgerufen am 1. Januar 2027; [StockCharts ChartSchool: Candlestick Bullish Reversal Patterns](https://chartschool.stockcharts.com/table-of-contents/chart-analysis/candlestick-charts/candlestick-bullish-reversal-patterns), abgerufen am 1. Januar 2027; [StockCharts ChartSchool: Candlestick Bearish Reversal Patterns](https://chartschool.stockcharts.com/table-of-contents/chart-analysis/candlestick-charts/candlestick-bearish-reversal-patterns), abgerufen am 1. Januar 2027
 
 ## Doji-Kerze: Bedeutung und die 4 wichtigsten Arten
 
@@ -3497,11 +3590,11 @@ In InQuestly erklärt die Lektion „Indikatoren: erster Überblick“ im Gratis
 ## Gleitender Durchschnitt (Moving Average): SMA, EMA und 200-Tage-Linie einfach erklärt
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/gleitender-durchschnitt.html
-Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 28. November 2026, aktualisiert am 19. Dezember 2026.
+Rubrik: Indikatoren & Kennzahlen. Veröffentlicht am 28. November 2026, aktualisiert am 1. Januar 2027.
 
 Der gleitende Durchschnitt glättet den Kursverlauf und macht Trends sichtbar. Wie er berechnet wird, was die 200-Tage-Linie bedeutet und wo seine Grenzen liegen.
 
-Ein **gleitender Durchschnitt** (englisch **Moving Average**, kurz MA, im Deutschen oft GD) ist der Durchschnittskurs der letzten Tage, der jeden Tag neu berechnet wird. Er „gleitet“ mit dem Chart mit und glättet die täglichen Schwankungen. So wird sichtbar, in welche Richtung sich ein Kurs im Mittel bewegt. Er gehört zu den ältesten und am weitesten verbreiteten Indikatoren der Charttechnik.
+Ein **gleitender Durchschnitt** (englisch **Moving Average**, kurz MA, im Deutschen oft GD) ist der Durchschnittskurs der letzten Tage, der jeden Tag neu berechnet wird. Er „gleitet“ mit dem Chart mit und glättet die täglichen Schwankungen. So wird sichtbar, in welche Richtung sich ein Kurs im Mittel bewegt. Er gehört zu den bekanntesten Indikatoren der Charttechnik.
 
 ### Einfacher gleitender Durchschnitt (SMA)
 
@@ -3516,13 +3609,13 @@ Der **SMA** (Simple Moving Average) addiert die Schlusskurse der letzten n Tage 
 | 5 | 103 € | (100 + 102 + 101 + 104 + 103) / 5 = 102,00 € |
 | 6 | 107 € | (102 + 101 + 104 + 103 + 107) / 5 = 103,40 € |
 
-Am sechsten Tag fällt der älteste Kurs (100 €) heraus, und der neue (107 €) kommt hinzu. Deshalb steigt der Durchschnitt nur um 1,40 €, obwohl der Kurs an diesem Tag um 4 € gestiegen ist. Genau das ist die Glättung.
+Am sechsten Tag fällt der älteste Kurs (100 €) heraus, und der neue (107 €) kommt hinzu. Deshalb steigt der Durchschnitt nur um 1,40 €, obwohl der Kurs an diesem Tag um 4 € gestiegen ist. Genau das ist die Glättung. Nach demselben Prinzip entsteht die 200-Tage-Linie aus den letzten 200 Schlusskursen, so beschreibt es auch das [Börsenlexikon der Deutschen Börse](https://live.deutsche-boerse.com/wissen/lexikon/gleitender-durchschnitt).
 
 ### Exponentieller gleitender Durchschnitt (EMA)
 
 Der **EMA** (Exponential Moving Average) gewichtet die jüngsten Kurse stärker. Er reagiert dadurch schneller auf Trendwechsel, schlägt aber auch öfter falsch an. Aus zwei EMAs besteht auch der [MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html).
 
-> **So wird der EMA berechnet:** EMA heute = Schlusskurs heute × k + EMA gestern × (1 − k), mit k = 2 / (n + 1). Bei 10 Tagen ist k = 2 / 11 ≈ 0,18. Der heutige Kurs zählt also mit rund 18 %, der bisherige Durchschnitt mit rund 82 %.
+> **So wird der EMA berechnet:** EMA heute = Schlusskurs heute × k + EMA gestern × (1 − k), mit k = 2 / (n + 1). Bei 10 Tagen ist k = 2 / 11 ≈ 0,18. Der heutige Kurs zählt also mit rund 18 %, der bisherige Durchschnitt mit rund 82 %. Dieselbe Formel nutzt die [ChartSchool von StockCharts](https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/moving-averages-simple-and-exponential) (englisch).
 
 | | SMA | EMA |
 |---|---|---|
@@ -3531,9 +3624,11 @@ Der **EMA** (Exponential Moving Average) gewichtet die jüngsten Kurse stärker.
 | Fehlsignale | seltener | häufiger |
 | Typische Zeiträume | 50 und 200 Tage für den großen Trend | 10 bis 20 Tage für kurzfristige Signale |
 
+Das passt zum [Börsenlexikon der Deutschen Börse zum EMA](https://live.deutsche-boerse.com/wissen/lexikon/ema): Kurze Durchschnitte wie 10 oder 20 Tage zeigen kurzfristige Trends, längere wie 50, 100 oder 200 Tage längerfristige.
+
 ### Die 50- und die 200-Tage-Linie
 
-Die bekanntesten Durchschnitte sind die **50-Tage-Linie** und die **200-Tage-Linie**, oft „GD 200“ genannt. Die 200-Tage-Linie umfasst rund zehn Monate Börsenhandel, denn ein Jahr hat etwa 250 Handelstage. Viele Anleger lesen sie als groben Trendfilter:
+Die bekanntesten Durchschnitte sind die **50-Tage-Linie** und die **200-Tage-Linie**, oft „GD 200“ genannt. Die 200-Tage-Linie umfasst gut neun Monate Börsenhandel, denn ein Jahr hat gut 250 Handelstage. 2027 sind es auf Xetra 256, also Montag bis Freitag ohne die handelsfreien Tage im [Handelskalender der Deutschen Börse](https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender). Viele Anleger lesen die Linie als groben Trendfilter:
 
 - **Kurs über einer steigenden 200-Tage-Linie:** langfristiger Aufwärtstrend.
 - **Kurs unter einer fallenden 200-Tage-Linie:** langfristiger Abwärtstrend.
@@ -3555,9 +3650,21 @@ Beide Signale kommen spät, weil Durchschnitte der Vergangenheit hinterherlaufen
 
 Kombiniert wird der Durchschnitt deshalb oft mit anderen Werkzeugen, etwa dem [RSI](https://fotiadisapps.de/InQuestly/blog/rsi-einfach-erklaert.html) für überkaufte und überverkaufte Phasen oder mit [Kerzenmustern](https://fotiadisapps.de/InQuestly/blog/kerzenmuster.html) direkt an der Linie.
 
-### Trends und Indikatoren üben
+### Kurze Übung
 
-In InQuestly lernst du im Gratis-Kurs Charttechnik & Muster, wie Trends und Indikatoren funktionieren. Weitere Indikatoren wie [MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html) und [Bollinger-Bänder](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html) vertieft der Kurs „Indikatoren lesen“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Welche Risiken Trendfolge als Strategie hat, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
+Drei Fragen zum Mitrechnen, die Lösungen stehen darunter.
+
+1. Die letzten fünf Schlusskurse sind 50, 52, 51, 53 und 54 €. Am sechsten Tag schließt die Aktie bei 60 €. Wie hoch ist jetzt der SMA über 5 Tage?
+2. Welcher Durchschnitt reagiert schneller auf einen Trendwechsel, der SMA oder der EMA? Und was ist der Nachteil?
+3. Die 50-Tage-Linie kreuzt die 200-Tage-Linie von unten nach oben. Wie heißt das Signal, und warum kommt es spät?
+
+> **Lösungen:** **1.** 54,00 €. Der älteste Kurs (50 €) fällt heraus, der neue (60 €) kommt hinzu: (52 + 51 + 53 + 54 + 60) / 5 = 54,00 €. Am Vortag lag der SMA bei 52,00 €. Der Kurs stieg also um 6 €, der Durchschnitt nur um 2 €.
+> **2.** Der EMA, weil er die jüngsten Kurse stärker gewichtet. Dafür erzeugt er mehr Fehlsignale.
+> **3.** Ein Golden Cross. Es kommt spät, weil beide Linien aus vergangenen Kursen berechnet werden. Oft ist ein großer Teil der Bewegung schon gelaufen, wenn sich die Linien kreuzen.
+
+### Gleitende Durchschnitte in InQuestly üben
+
+In InQuestly behandelt die Lektion „Indikatoren: erster Überblick“ im Gratis-Kurs Charttechnik & Muster gleitende Durchschnitte, RSI, Volumen und Divergenz auf vier Lernkarten. Im Quiz danach fragt die App zum Beispiel, was ein Golden Cross ist. Im Spiel „Markt-Charts“ gibst du eine Prognose ab, ob ein Kursverlauf in den nächsten 20 Tagen steigt oder fällt, und siehst danach, ob sich der Trend gemessen an der SMA 50 fortgesetzt hat. SMA und EMA im Vergleich sowie [MACD](https://fotiadisapps.de/InQuestly/blog/macd-einfach-erklaert.html) und [Bollinger-Bänder](https://fotiadisapps.de/InQuestly/blog/bollinger-baender.html) vertieft der Kurs „Indikatoren lesen“ mit InQuestly Pro. Die Kursverläufe zum Üben sind nachgebildet, echtes Geld ist nie im Spiel. Welche Risiken Trendfolge als Strategie hat, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Häufige Fragen
 
@@ -3567,13 +3674,15 @@ In InQuestly lernst du im Gratis-Kurs Charttechnik & Muster, wie Trends und Indi
 
 **Was ist der Unterschied zwischen SMA und EMA?** Der SMA gewichtet alle Tage gleich. Der EMA gewichtet die jüngsten Kurse stärker und reagiert dadurch schneller, erzeugt aber auch mehr Fehlsignale.
 
-**Was bedeutet die 200-Tage-Linie?** Der Durchschnitt der letzten 200 Schlusskurse, rund zehn Monate Börsenhandel. Viele Anleger nutzen sie als Filter für den langfristigen Trend.
+**Was bedeutet die 200-Tage-Linie?** Der Durchschnitt der letzten 200 Schlusskurse, gut neun Monate Börsenhandel. Viele Anleger nutzen sie als Filter für den langfristigen Trend.
 
 **Was ist ein Golden Cross?** Die 50-Tage-Linie kreuzt die 200-Tage-Linie von unten nach oben. Das gilt als Zeichen für einen beginnenden Aufwärtstrend, kommt aber meist spät.
 
 **Was ist ein Death Cross?** Die 50-Tage-Linie kreuzt die 200-Tage-Linie von oben nach unten. Das gilt als Warnsignal für einen Abwärtstrend.
 
 **Welcher gleitende Durchschnitt ist der beste?** Es gibt keinen besten Zeitraum. Lange Durchschnitte zeigen den großen Trend, kurze reagieren schneller. Wichtig ist, den Zeitraum vorher festzulegen.
+
+Quellen: [Deutsche Börse, Börsenlexikon: Gleitender Durchschnitt](https://live.deutsche-boerse.com/wissen/lexikon/gleitender-durchschnitt): einfacher gleitender Durchschnitt als arithmetisches Mittel der Kurse, häufig als 200-Tage-Linie veröffentlicht, der älteste Kurs fällt jeweils heraus, abgerufen am 1. Januar 2027; [Deutsche Börse, Börsenlexikon: EMA](https://live.deutsche-boerse.com/wissen/lexikon/ema): kurze Durchschnitte (10, 20, 38) für kurzfristige, längere (50, 90, 100, 200) für längerfristige Trends, abgerufen am 1. Januar 2027; [StockCharts ChartSchool: Moving Averages, Simple and Exponential](https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/moving-averages-simple-and-exponential) (englisch): EMA-Faktor 2 / (n + 1), Golden Cross und Death Cross, späte Signale und Fehlsignale in Seitwärtsphasen, abgerufen am 1. Januar 2027; [Deutsche Börse: Handelszeiten und -kalender](https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender): handelsfreie Tage 2027, daraus 256 Handelstage auf Xetra, abgerufen am 1. Januar 2027
 
 ## Bollinger-Bänder einfach erklärt: Squeeze, %B und Strategie
 
@@ -4168,13 +4277,13 @@ In InQuestly gibst du Prognosen ab, ohne Geld einzusetzen. Gewertet wird mit ech
 ## Trading üben ohne echtes Geld: 10 Trading-Übungen mit Lösungen
 
 Adresse: https://fotiadisapps.de/InQuestly/blog/trading-ueben.html
-Rubrik: Trading & Risiko. Veröffentlicht am 14. Dezember 2026, aktualisiert am 29. Dezember 2026.
+Rubrik: Trading & Risiko. Veröffentlicht am 14. Dezember 2026, aktualisiert am 1. Januar 2027.
 
 Wer Trading lernen will, sollte zuerst ohne echtes Geld üben. Hier findest du drei Wege dazu und zehn Übungen mit Lösungen, von der Kerze über den Stop-Loss bis zur Positionsgröße. Rechne erst selbst, dann schau in die Lösung.
 
-In Videos sieht Trading leicht aus: Chart öffnen, Linie ziehen, kaufen. In Wirklichkeit entscheiden Kleinigkeiten wie Spread, Orderart und Positionsgröße darüber, ob ein Fehler 20 € kostet oder 2.000 €. Das Gute daran: Genau diese Kleinigkeiten kannst du komplett ohne Geld üben.
+In Videos sieht Trading leicht aus: Chart öffnen, Linie ziehen, kaufen. In Wirklichkeit entscheiden Kleinigkeiten wie Spread, Orderart und Positionsgröße darüber, ob ein Fehler 20 € kostet oder 2.000 €. Das Gute daran: Genau diese Kleinigkeiten kannst du komplett ohne Geld üben. Hier geht es nur ums Üben, den Einstieg von Grund auf erklärt der Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
-> Die meisten privaten Trader verlieren Geld. 74,2 % der Privatanleger, die mit Turbo-Zertifikaten handelten, machten Verlust, im Schnitt lag das Ergebnis je Anleger bei minus 6.358 € (BaFin, Auswertung 2019–2023, veröffentlicht 2025). Üben ist keine Erfolgsgarantie, aber es macht Anfängerfehler billig. Weitere Zahlen von Aufsichtsbehörden und Forschern stehen im Artikel [Daytrading: Wie viele verlieren Geld?](https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html).
+> Die meisten privaten Trader verlieren Geld. 74,2 % der Privatanleger, die mit Turbo-Zertifikaten handelten, machten Verlust, im Schnitt lag das Ergebnis je Anleger bei minus 6.358 € ([BaFin, Auswertung 2019–2023, veröffentlicht 2025](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2025/Studie_250521_Turbo_Zertifikate.html)). Üben ist keine Erfolgsgarantie, aber es macht Anfängerfehler billig. Weitere Zahlen von Aufsichtsbehörden und Forschern stehen im Artikel [Daytrading: Wie viele verlieren Geld?](https://fotiadisapps.de/InQuestly/blog/daytrading-verluste.html).
 
 ### Drei Wege, Trading ohne Geld zu üben
 
@@ -4210,13 +4319,13 @@ Der Geldkurs (Bid) liegt bei 99,90 €, der Briefkurs (Ask) bei 100,10 €. Wie 
 
 a) Du willst eine Aktie kaufen, aber höchstens 50 € zahlen. b) Du willst erst kaufen, wenn der Kurs über 100 € ausbricht. Welche Orderart passt jeweils?
 
-**Lösung:** a) Eine Limit-Order mit Limit 50 €: Sie wird nur zu 50 € oder günstiger ausgeführt. b) Ein Stop-Buy bei 100 €: Die Order wird erst aktiv, wenn der Kurs über diese Marke steigt.
+**Lösung:** a) Eine Limit-Order mit Limit 50 €: Sie wird nur zu 50 € oder günstiger ausgeführt. b) Ein Stop-Buy bei 100 €: Die Order wird erst aktiv, wenn der Kurs diese Marke erreicht, und dann als Market-Order ausgeführt ([Deutsche Börse: Ordertypen](https://live.deutsche-boerse.com/wissen/handeln/ortypen-und-zusaetze)).
 
 #### Übung 4: Stop-Loss bei einer Kurslücke
 
 Du hältst eine Aktie zu 100 €, dein Stop-Loss liegt bei 90 €. Über Nacht kommen schlechte Nachrichten, die Aktie eröffnet bei 80 €. Was passiert? Und was wäre mit einem Stop-Limit (Stop 90 €, Limit 88 €)?
 
-**Lösung:** Der Stop-Loss wird zur Market-Order und verkauft zu rund 80 €, nicht zu 90 €. Das Stop-Limit wird zwar ausgelöst, findet bei 80 € aber keinen Käufer, der mindestens 88 € zahlt. Du hältst die Aktie weiter. Warum solche Lücken entstehen, erklärt der Artikel [Kurslücken und Gap-Typen](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html).
+**Lösung:** Der Stop-Loss wird zur Market-Order und verkauft zu rund 80 €, nicht zu 90 €. Das Stop-Limit wird zwar ausgelöst, findet bei 80 € aber keinen Käufer, der mindestens 88 € zahlt. Die Order wird nicht ausgeführt, du hältst die Aktie weiter ([BaFin: Wertpapiergeschäfte](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/wertpapiere/wertpapiergeschaefte/wertpapiergeschaefte_node.html)). Warum solche Lücken entstehen, erklärt der Artikel [Kurslücken und Gap-Typen](https://fotiadisapps.de/InQuestly/blog/kursluecken-gap-typen.html).
 
 #### Übung 5: Das Chance-Risiko-Verhältnis
 
@@ -4261,7 +4370,7 @@ Du riskierst pro Trade 200 €, das ist 1 R. Trade A bringt 500 € Gewinn, Trad
 3. **Woche 3:** Risiko: Stop, CRV und Positionsgröße für jeden Übungs-Trade aufschreiben, wie in den Übungen 5 bis 8.
 4. **Ab Woche 4:** Paper-Trading mit festen Regeln und Journal. Nach etwa 50 Übungs-Trades siehst du, was bei dir funktioniert und was nicht.
 
-Erst danach entscheidest du, ob du überhaupt mit echtem Geld handeln willst. Ein Plan aus vier Wochen ist kein Ausweis, dass du bereit bist. Er zeigt dir aber, wo deine Fehler liegen. Wie es danach weitergeht, vom Trading-Plan bis zur Strategie, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
+Erst danach entscheidest du, ob du überhaupt mit echtem Geld handeln willst. Für Turbo-Zertifikate gilt seit dem 16. Juni 2026: Vor dem Kauf musst du bei deiner Depotbank Testfragen zum Turbo-Basiswissen erfolgreich beantworten und den Test alle sechs Monate wiederholen ([BaFin, Juni 2026](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_06_16_turbo_zertifikate_mehr_transparenz.html)). Ein Plan aus vier Wochen ist kein Ausweis, dass du bereit bist. Er zeigt dir aber, wo deine Fehler liegen. Wie es danach weitergeht, vom Trading-Plan bis zur Strategie, steht im Artikel [Trading lernen](https://fotiadisapps.de/InQuestly/blog/trading-lernen.html).
 
 ### Typische Fehler beim Üben
 
@@ -4270,12 +4379,26 @@ Erst danach entscheidest du, ob du überhaupt mit echtem Geld handeln willst. Ei
 - **Nach zwei Verlusten die Strategie wechseln.** Zwei Trades sagen nichts, fünfzig schon eher.
 - **Gebühren und Spread weglassen.** Gerade bei vielen kleinen Trades fressen sie den Gewinn.
 
+### Kurze Übung
+
+Drei Fragen dazu, wie du sinnvoll übst. Die Lösungen stehen im Kasten darunter.
+
+1. Was bildet ein Demokonto nicht ab?
+2. Welche vier Angaben schreibst du zu jedem Übungs-Trade auf, und in welcher Einheit vergleichst du die Ergebnisse?
+3. Was übst du zuerst, und ab wann machst du Paper-Trading?
+
+> **Lösungen:** 1. Das Gefühl bei echtem Geld und eine realistische Ausführung: Mit Spielgeld handelt man oft zu große Positionen, und Aufträge laufen glatter als im echten Markt.
+> 2. Einstieg, Stop, Ziel und Positionsgröße. Die Ergebnisse vergleichst du in R, also als Vielfaches deines Risikos pro Trade.
+> 3. Zuerst Kerzen, Orderarten und Spread, danach Charts und Risiko. Paper-Trading mit festen Regeln und Journal folgt ab Woche 4. Nach etwa 50 Übungs-Trades siehst du, was bei dir funktioniert.
+
 ### Trading üben mit InQuestly
 
 InQuestly ist eine Lern-App fürs iPhone. Ein klassischer Simulator mit freiem Kaufen und Verkaufen ist sie nicht: Du trainierst die Fähigkeiten, die du für jeden Trade brauchst. Simulatoren mit Spielgeld vergleicht der Artikel [Börsenspiel-App und Börsensimulator](https://fotiadisapps.de/InQuestly/blog/boersenspiel.html).
 
+Übung 4 gibt es in der App als Quizfrage, einmal mit Stop-Loss und einmal mit Stop-Limit (Stop 90 €, Limit 88 €). Sie steht in der Gratis-Lektion „Orderarten“ im Kurs Börsen-Basics. Der Spread aus Übung 2 und die Verlust-Mathematik aus Übung 8 kommen in weiteren Lektionen dieses Kurses vor. Nach jeder Antwort erklärt die App, warum sie stimmt oder nicht.
+
 - **Gratis:** vier Kurse, darunter Börsen-Basics und Charttechnik & Muster, mit Lernkarten und Quizfragen. Dazu fünf Trainer: Markt-Charts, Bulle oder Bär, Muster-Detektiv, Blitzrunde und Fehler-Training. Im Prognose-Duell trittst du mit einer Kursprognose gegen Freunde an, gewertet wird mit echten Schlusskursen.
-- **Pro:** unter anderem der Trade-Planer, in dem du Stop, Ziel und Positionsgröße übst, der Strategie-Backtest und die Kurse zu Kerzenmustern, Indikatoren und Risikomanagement.
+- **InQuestly Pro:** unter anderem der Trade-Planer, in dem du Stop, Ziel und Positionsgröße übst, der Strategie-Backtest und die Kurse zu Kerzenmustern, Indikatoren und Risikomanagement.
 
 Die Kursverläufe in den Trainern sind nachgebildet. Gespielt wird um Punkte, nie um Geld.
 
@@ -4293,7 +4416,7 @@ Die Kursverläufe in den Trainern sind nachgebildet. Gespielt wird um Punkte, ni
 
 **Ist InQuestly ein Trading-Simulator?** Nein. InQuestly ist eine Lern-App mit Lektionen, Quiz und Chart-Spielen an nachgebildeten Kursverläufen. Freies Kaufen und Verkaufen mit Spielgeld gibt es nicht.
 
-Quellen: BaFin, Auswertung zu Turbo-Zertifikaten für die Jahre 2019 bis 2023, veröffentlicht 2025
+Quellen: [BaFin-Studie: Vertrieb von Turbo-Zertifikaten an deutsche Kleinanlegerinnen und Kleinanleger](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2025/Studie_250521_Turbo_Zertifikate.html), Auswertung 2019 bis 2023, veröffentlicht 21. Mai 2025; [BaFin: Turbo-Zertifikate: Mehr Transparenz](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_06_16_turbo_zertifikate_mehr_transparenz.html), 16. Juni 2026: Testfragen zum Turbo-Basiswissen vor dem Kauf; [BaFin: Wertpapiergeschäfte](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/wertpapiere/wertpapiergeschaefte/wertpapiergeschaefte_node.html): warum eine Stop-Limit-Order nicht ausgeführt wird; [Deutsche Börse: Orderzusätze und Ordertypen](https://live.deutsche-boerse.com/wissen/handeln/ortypen-und-zusaetze): Stop-Order und Stop-Buy
 
 ## Daytrading: Wie viele verlieren Geld?
 
